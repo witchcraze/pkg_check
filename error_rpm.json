@@ -1375,6 +1375,298 @@
             "vsftpd": [
                 "kojiPackages"
             ]
+        },
+        "44": {
+            "bind": [
+                "kojiPackages"
+            ],
+            "dotnet-sdk-10.0": [
+                "kojiPackages"
+            ],
+            "dotnet-sdk-11.0": [
+                "kojiPackages"
+            ],
+            "dotnet-sdk-8.0": [
+                "kojiPackages"
+            ],
+            "dotnet-sdk-9.0": [
+                "kojiPackages"
+            ],
+            "gcc": [
+                "kojiPackages"
+            ],
+            "golang": [
+                "kojiPackages"
+            ],
+            "grafana": [
+                "kojiPackages"
+            ],
+            "haproxy": [
+                "kojiPackages"
+            ],
+            "httpd": [
+                "kojiPackages"
+            ],
+            "java-25-openjdk": [
+                "kojiPackages"
+            ],
+            "mariadb": [
+                "kojiPackages"
+            ],
+            "mariadb-server": [
+                "kojiPackages"
+            ],
+            "mariadb10.11": [
+                "kojiPackages"
+            ],
+            "mariadb12.3": [
+                "kojiPackages"
+            ],
+            "memcached": [
+                "kojiPackages"
+            ],
+            "mysql": [
+                "kojiPackages"
+            ],
+            "mysql-server": [
+                "kojiPackages"
+            ],
+            "mysql8.0": [
+                "kojiPackages"
+            ],
+            "mysql9.7": [
+                "kojiPackages"
+            ],
+            "nginx": [
+                "kojiPackages"
+            ],
+            "nodejs20": [
+                "kojiPackages"
+            ],
+            "nodejs22": [
+                "kojiPackages"
+            ],
+            "nodejs24": [
+                "kojiPackages"
+            ],
+            "openssl": [
+                "kojiPackages"
+            ],
+            "perl": [
+                "kojiPackages"
+            ],
+            "php": [
+                "kojiPackages"
+            ],
+            "postgresql": [
+                "kojiPackages"
+            ],
+            "postgresql-server": [
+                "kojiPackages"
+            ],
+            "postgresql16": [
+                "kojiPackages"
+            ],
+            "postgresql17": [
+                "kojiPackages"
+            ],
+            "proftpd": [
+                "kojiPackages"
+            ],
+            "python3": [
+                "kojiPackages"
+            ],
+            "python3-django": [
+                "kojiPackages"
+            ],
+            "python3.10": [
+                "kojiPackages"
+            ],
+            "python3.11": [
+                "kojiPackages"
+            ],
+            "python3.12": [
+                "kojiPackages"
+            ],
+            "python3.13": [
+                "kojiPackages"
+            ],
+            "python3.15": [
+                "kojiPackages"
+            ],
+            "python3.16": [
+                "kojiPackages"
+            ],
+            "python3.6": [
+                "kojiPackages"
+            ],
+            "python3.9": [
+                "kojiPackages"
+            ],
+            "ruby": [
+                "kojiPackages"
+            ],
+            "squid": [
+                "kojiPackages"
+            ],
+            "tomcat": [
+                "kojiPackages"
+            ],
+            "valkey": [
+                "kojiPackages"
+            ],
+            "varnish": [
+                "kojiPackages"
+            ],
+            "vsftpd": [
+                "kojiPackages"
+            ]
+        },
+        "45": {
+            "bind": [
+                "kojiPackages"
+            ],
+            "dotnet-sdk-10.0": [
+                "kojiPackages"
+            ],
+            "dotnet-sdk-11.0": [
+                "kojiPackages"
+            ],
+            "gcc": [
+                "kojiPackages"
+            ],
+            "golang": [
+                "kojiPackages"
+            ],
+            "grafana": [
+                "kojiPackages"
+            ],
+            "haproxy": [
+                "kojiPackages"
+            ],
+            "httpd": [
+                "kojiPackages"
+            ],
+            "java-25-openjdk": [
+                "kojiPackages"
+            ],
+            "mariadb": [
+                "kojiPackages"
+            ],
+            "mariadb-server": [
+                "kojiPackages"
+            ],
+            "mariadb10.11": [
+                "kojiPackages"
+            ],
+            "mariadb11.8": [
+                "kojiPackages"
+            ],
+            "memcached": [
+                "kojiPackages"
+            ],
+            "mysql": [
+                "kojiPackages"
+            ],
+            "mysql-server": [
+                "kojiPackages"
+            ],
+            "mysql8.4": [
+                "kojiPackages"
+            ],
+            "mysql8.4-server": [
+                "kojiPackages"
+            ],
+            "nginx": [
+                "kojiPackages"
+            ],
+            "nodejs": [
+                "kojiPackages"
+            ],
+            "nodejs22": [
+                "kojiPackages"
+            ],
+            "nodejs24": [
+                "kojiPackages"
+            ],
+            "nodejs26": [
+                "kojiPackages"
+            ],
+            "openssl": [
+                "kojiPackages"
+            ],
+            "perl": [
+                "kojiPackages"
+            ],
+            "php": [
+                "kojiPackages"
+            ],
+            "postgresql": [
+                "kojiPackages"
+            ],
+            "postgresql-server": [
+                "kojiPackages"
+            ],
+            "postgresql16": [
+                "kojiPackages"
+            ],
+            "postgresql17": [
+                "kojiPackages"
+            ],
+            "postgresql19": [
+                "kojiPackages"
+            ],
+            "proftpd": [
+                "kojiPackages"
+            ],
+            "python3": [
+                "kojiPackages"
+            ],
+            "python3-django": [
+                "kojiPackages"
+            ],
+            "python3.10": [
+                "kojiPackages"
+            ],
+            "python3.11": [
+                "kojiPackages"
+            ],
+            "python3.12": [
+                "kojiPackages"
+            ],
+            "python3.13": [
+                "kojiPackages"
+            ],
+            "python3.14": [
+                "kojiPackages"
+            ],
+            "python3.16": [
+                "kojiPackages"
+            ],
+            "python3.6": [
+                "kojiPackages"
+            ],
+            "python3.9": [
+                "kojiPackages"
+            ],
+            "ruby": [
+                "kojiPackages"
+            ],
+            "squid": [
+                "kojiPackages"
+            ],
+            "tomcat": [
+                "kojiPackages"
+            ],
+            "valkey": [
+                "kojiPackages"
+            ],
+            "varnish": [
+                "kojiPackages"
+            ],
+            "vsftpd": [
+                "kojiPackages"
+            ]
         }
     }
 }

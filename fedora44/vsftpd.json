@@ -1,0 +1,21 @@
+{
+    "info": {
+        "Name": "vsftpd",
+        "Epoch": "0",
+        "Version": "3.0.5",
+        "Release": "15.fc44",
+        "Architecture": "x86_64",
+        "Download size": "170.1 KiB",
+        "Installed size": "347.5 KiB",
+        "Source": "vsftpd-3.0.5-15.fc44.src.rpm",
+        "Repository": "fedora",
+        "Summary": "Very Secure Ftp Daemon",
+        "URL": "https://security.appspot.com/vsftpd.html",
+        "License": "GPL-2.0-only WITH vsftpd-openssl-exception",
+        "Description": "vsftpd is a Very Secure FTP daemon. It was written completely from",
+        "Vendor": "Fedora Project"
+    },
+    "list": [
+        "vsftpd.x86_64 3.0.5-15.fc44 fedora"
+    ]
+}

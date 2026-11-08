@@ -3,10 +3,10 @@
         "Name": "mariadb118",
         "Epoch": "3",
         "Version": "11.8.9",
-        "Release": "1.amzn2023.0.1",
+        "Release": "1.amzn2023.0.2",
         "Architecture": "x86_64",
         "Size": "2.0 M",
-        "Source": "mariadb118-11.8.9-1.amzn2023.0.1.src.rpm",
+        "Source": "mariadb118-11.8.9-1.amzn2023.0.2.src.rpm",
         "Repository": "amazonlinux",
         "Summary": "A very fast and robust SQL database server",
         "URL": "http://mariadb.org",
@@ -15,6 +15,7 @@
     },
     "list": [
         "mariadb118.x86_64              3:11.8.8-1.amzn2023.0.1               amazonlinux",
-        "mariadb118.x86_64              3:11.8.9-1.amzn2023.0.1               amazonlinux"
+        "mariadb118.x86_64              3:11.8.9-1.amzn2023.0.1               amazonlinux",
+        "mariadb118.x86_64              3:11.8.9-1.amzn2023.0.2               amazonlinux"
     ]
 }

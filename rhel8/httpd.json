@@ -2,10 +2,10 @@
     "info": {
         "Name": "httpd",
         "Version": "2.4.37",
-        "Release": "65.module+el8.10.0+24755+06195b95.10",
+        "Release": "65.module+el8.10.0+25092+6f3ea0dd.13",
         "Architecture": "x86_64",
         "Size": "1.4 M",
-        "Source": "httpd-2.4.37-65.module+el8.10.0+24755+06195b95.10.src.rpm",
+        "Source": "httpd-2.4.37-65.module+el8.10.0+25092+6f3ea0dd.13.src.rpm",
         "Repository": "rhel-8-for-x86_64-appstream-rpms",
         "Summary": "Apache HTTP Server",
         "URL": "https://httpd.apache.org/",
@@ -47,6 +47,7 @@
         "httpd.x86_64                          2.4.37-65.module+el8.10.0+23815+1b5e1c66.7                            rhel-8-for-x86_64-appstream-rpms",
         "httpd.x86_64                          2.4.37-65.module+el8.10.0+24281+ea10630c.8                            rhel-8-for-x86_64-appstream-rpms",
         "httpd.x86_64                          2.4.37-65.module+el8.10.0+24521+219dcfc5.9                            rhel-8-for-x86_64-appstream-rpms",
-        "httpd.x86_64                          2.4.37-65.module+el8.10.0+24755+06195b95.10                           rhel-8-for-x86_64-appstream-rpms"
+        "httpd.x86_64                          2.4.37-65.module+el8.10.0+24755+06195b95.10                           rhel-8-for-x86_64-appstream-rpms",
+        "httpd.x86_64                          2.4.37-65.module+el8.10.0+25092+6f3ea0dd.13                           rhel-8-for-x86_64-appstream-rpms"
     ]
 }

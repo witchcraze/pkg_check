@@ -3,10 +3,10 @@
         "Name": "mariadb123",
         "Epoch": "3",
         "Version": "12.3.3",
-        "Release": "2.amzn2023.0.1",
+        "Release": "2.amzn2023.0.2",
         "Architecture": "x86_64",
         "Size": "2.0 M",
-        "Source": "mariadb123-12.3.3-2.amzn2023.0.1.src.rpm",
+        "Source": "mariadb123-12.3.3-2.amzn2023.0.2.src.rpm",
         "Repository": "amazonlinux",
         "Summary": "A very fast and robust SQL database server",
         "URL": "http://mariadb.org",
@@ -15,6 +15,7 @@
     },
     "list": [
         "mariadb123.x86_64              3:12.3.2-2.amzn2023.0.1               amazonlinux",
-        "mariadb123.x86_64              3:12.3.3-2.amzn2023.0.1               amazonlinux"
+        "mariadb123.x86_64              3:12.3.3-2.amzn2023.0.1               amazonlinux",
+        "mariadb123.x86_64              3:12.3.3-2.amzn2023.0.2               amazonlinux"
     ]
 }

@@ -1,0 +1,24 @@
+{
+    "info": {
+        "Name": "python3.12",
+        "Epoch": "0",
+        "Version": "3.12.16",
+        "Release": "2.fc44",
+        "Architecture": "x86_64",
+        "Download size": "26.6 KiB",
+        "Installed size": "27.1 KiB",
+        "Source": "python3.12-3.12.16-2.fc44.src.rpm",
+        "Repository": "updates",
+        "Summary": "Version 3.12 of the Python interpreter",
+        "URL": "https://www.python.org/",
+        "License": "Python-2.0.1",
+        "Description": "Python 3.12 is an accessible, high-level, dynamically typed, interpreted",
+        "Vendor": "Fedora Project"
+    },
+    "list": [
+        "python3.12.i686   3.12.13-2.fc44 fedora",
+        "python3.12.x86_64 3.12.13-2.fc44 fedora",
+        "python3.12.i686   3.12.16-2.fc44 updates",
+        "python3.12.x86_64 3.12.16-2.fc44 updates"
+    ]
+}

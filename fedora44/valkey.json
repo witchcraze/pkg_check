@@ -1,0 +1,22 @@
+{
+    "info": {
+        "Name": "valkey",
+        "Epoch": "0",
+        "Version": "9.0.7",
+        "Release": "1.fc44",
+        "Architecture": "x86_64",
+        "Download size": "1.8 MiB",
+        "Installed size": "6.3 MiB",
+        "Source": "valkey-9.0.7-1.fc44.src.rpm",
+        "Repository": "updates",
+        "Summary": "A persistent key-value database",
+        "URL": "https://valkey.io",
+        "License": "BSD-3-Clause AND BSD-2-Clause AND MIT AND BSL-1.0",
+        "Description": "Valkey is an advanced key-value store. It is often referred to as a data",
+        "Vendor": "Fedora Project"
+    },
+    "list": [
+        "valkey.x86_64 9.0.3-2.fc44 fedora",
+        "valkey.x86_64 9.0.7-1.fc44 updates"
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "info": {
+        "Name": "httpd",
+        "Epoch": "0",
+        "Version": "2.4.69",
+        "Release": "1.fc44",
+        "Architecture": "x86_64",
+        "Download size": "46.5 KiB",
+        "Installed size": "56.6 KiB",
+        "Source": "httpd-2.4.69-1.fc44.src.rpm",
+        "Repository": "updates",
+        "Summary": "Apache HTTP Server",
+        "URL": "https://httpd.apache.org/",
+        "License": "Apache-2.0 AND (BSD-3-Clause AND metamail AND HPND-sell-variant AND Spencer-94)",
+        "Description": "The Apache HTTP Server is a powerful, efficient, and extensible",
+        "Vendor": "Fedora Project"
+    },
+    "list": [
+        "httpd.x86_64 2.4.66-4.fc44 fedora",
+        "httpd.x86_64 2.4.69-1.fc44 updates"
+    ]
+}

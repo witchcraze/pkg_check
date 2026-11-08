@@ -1,0 +1,24 @@
+{
+    "info": {
+        "Name": "python3.9",
+        "Epoch": "0",
+        "Version": "3.9.25",
+        "Release": "15.fc45",
+        "Architecture": "x86_64",
+        "Download size": "26.0 KiB",
+        "Installed size": "28.2 KiB",
+        "Source": "python3.9-3.9.25-15.fc45.src.rpm",
+        "Repository": "updates",
+        "Summary": "Version 3.9 of the Python interpreter",
+        "URL": "https://www.python.org/",
+        "License": "Python-2.0.1 AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND MIT AND MPL-2.0 AND PSF-2.0 AND (Apache-2.0 OR BSD-2-Clause)",
+        "Description": "Python 3.9 is an accessible, high-level, dynamically typed, interpreted",
+        "Vendor": "Fedora Project"
+    },
+    "list": [
+        "python3.9.i686   3.9.25-13.fc45 fedora",
+        "python3.9.x86_64 3.9.25-13.fc45 fedora",
+        "python3.9.i686   3.9.25-15.fc45 updates",
+        "python3.9.x86_64 3.9.25-15.fc45 updates"
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "info": {
+        "Name": "postgresql",
+        "Epoch": "0",
+        "Version": "18.3",
+        "Release": "12.fc45",
+        "Architecture": "x86_64",
+        "Download size": "2.0 MiB",
+        "Installed size": "8.3 MiB",
+        "Source": "postgresql18-18.3-12.fc45.src.rpm",
+        "Repository": "fedora",
+        "Summary": "PostgreSQL client programs",
+        "URL": "http://www.postgresql.org/",
+        "License": "PostgreSQL",
+        "Description": "PostgreSQL is an advanced Object-Relational database management system (DBMS).",
+        "Vendor": "Fedora Project"
+    },
+    "list": [
+        "postgresql.i686   18.3-12.fc45 fedora",
+        "postgresql.x86_64 18.3-12.fc45 fedora"
+    ]
+}

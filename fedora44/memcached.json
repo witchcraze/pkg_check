@@ -1,0 +1,22 @@
+{
+    "info": {
+        "Name": "memcached",
+        "Epoch": "0",
+        "Version": "1.6.45",
+        "Release": "1.fc44",
+        "Architecture": "x86_64",
+        "Download size": "200.4 KiB",
+        "Installed size": "497.7 KiB",
+        "Source": "memcached-1.6.45-1.fc44.src.rpm",
+        "Repository": "updates",
+        "Summary": "High Performance, Distributed Memory Object Cache",
+        "URL": "https://www.memcached.org/",
+        "License": "BSD-3-clause AND Zlib AND BSD-2-Clause AND LicenseRef-Fedora-Public-Domain",
+        "Description": "memcached is a high-performance, distributed memory object caching",
+        "Vendor": "Fedora Project"
+    },
+    "list": [
+        "memcached.x86_64 1.6.40-2.fc44 fedora",
+        "memcached.x86_64 1.6.45-1.fc44 updates"
+    ]
+}

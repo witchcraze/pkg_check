@@ -1,0 +1,24 @@
+{
+    "info": {
+        "Name": "python3",
+        "Epoch": "0",
+        "Version": "3.14.10",
+        "Release": "1.fc44",
+        "Architecture": "x86_64",
+        "Download size": "29.5 KiB",
+        "Installed size": "28.7 KiB",
+        "Source": "python3.14-3.14.10-1.fc44.src.rpm",
+        "Repository": "updates",
+        "Summary": "Python 3.14 interpreter",
+        "URL": "https://www.python.org/",
+        "License": "Python-2.0.1",
+        "Description": "Python 3.14 is an accessible, high-level, dynamically typed, interpreted",
+        "Vendor": "Fedora Project"
+    },
+    "list": [
+        "python3.i686   3.14.3-2.fc44  fedora",
+        "python3.x86_64 3.14.3-2.fc44  fedora",
+        "python3.i686   3.14.10-1.fc44 updates",
+        "python3.x86_64 3.14.10-1.fc44 updates"
+    ]
+}

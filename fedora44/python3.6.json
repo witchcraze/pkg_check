@@ -1,0 +1,24 @@
+{
+    "info": {
+        "Name": "python3.6",
+        "Epoch": "0",
+        "Version": "3.6.15",
+        "Release": "58.fc44",
+        "Architecture": "x86_64",
+        "Download size": "26.0 KiB",
+        "Installed size": "26.6 KiB",
+        "Source": "python3.6-3.6.15-58.fc44.src.rpm",
+        "Repository": "updates",
+        "Summary": "Version 3.6 of the Python interpreter",
+        "URL": "https://www.python.org/",
+        "License": "LicenseRef-Callaway-Python AND LicenseRef-Callaway-MIT AND Apache-2.0 AND LicenseRef-Callaway-BSD AND ISC AND LicenseRef-Callaway-LGPLv2 AND MPL-2.0 AND (Apache-2.0 OR LicenseRef-Callaway-BSD)",
+        "Description": "Python is an accessible, high-level, dynamically typed, interpreted programming",
+        "Vendor": "Fedora Project"
+    },
+    "list": [
+        "python3.6.i686   3.6.15-55.fc44 fedora",
+        "python3.6.x86_64 3.6.15-55.fc44 fedora",
+        "python3.6.i686   3.6.15-58.fc44 updates",
+        "python3.6.x86_64 3.6.15-58.fc44 updates"
+    ]
+}

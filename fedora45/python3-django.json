@@ -1,0 +1,22 @@
+{
+    "info": {
+        "Name": "python3-django",
+        "Epoch": "0",
+        "Version": "6.1.2",
+        "Release": "1.fc45",
+        "Architecture": "noarch",
+        "Download size": "6.1 MiB",
+        "Installed size": "22.2 MiB",
+        "Source": "python-django6-6.1.2-1.fc45.src.rpm",
+        "Repository": "updates",
+        "Summary": "A high-level Python Web framework",
+        "URL": "https://www.djangoproject.com/",
+        "License": "BSD-3-Clause AND PSF-2.0 AND MIT AND OFL-1.1",
+        "Description": "Django is a high-level Python Web framework that encourages rapid",
+        "Vendor": "Fedora Project"
+    },
+    "list": [
+        "python3-django.noarch 6.1.1-2.fc45 fedora",
+        "python3-django.noarch 6.1.2-1.fc45 updates"
+    ]
+}

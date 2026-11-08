@@ -1,0 +1,21 @@
+{
+    "info": {
+        "Name": "perl",
+        "Epoch": "4",
+        "Version": "5.44.0",
+        "Release": "527.fc45",
+        "Architecture": "x86_64",
+        "Download size": "13.3 KiB",
+        "Installed size": "0.0   B",
+        "Source": "perl-5.44.0-527.fc45.src.rpm",
+        "Repository": "fedora",
+        "Summary": "Practical Extraction and Report Language",
+        "URL": "https://www.perl.org/",
+        "License": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+        "Description": "Perl is a high-level programming language with roots in C, sed, awk and shell",
+        "Vendor": "Fedora Project"
+    },
+    "list": [
+        "perl.x86_64 4:5.44.0-527.fc45 fedora"
+    ]
+}

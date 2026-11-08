@@ -1,0 +1,24 @@
+{
+    "info": {
+        "Name": "python3.15",
+        "Epoch": "0",
+        "Version": "3.15.2",
+        "Release": "1.fc44",
+        "Architecture": "x86_64",
+        "Download size": "27.3 KiB",
+        "Installed size": "28.6 KiB",
+        "Source": "python3.15-3.15.2-1.fc44.src.rpm",
+        "Repository": "updates",
+        "Summary": "Version 3.15 of the Python interpreter",
+        "URL": "https://www.python.org/",
+        "License": "Python-2.0.1",
+        "Description": "Python 3.15 is an accessible, high-level, dynamically typed, interpreted",
+        "Vendor": "Fedora Project"
+    },
+    "list": [
+        "python3.15.i686   3.15.0~a7-1.fc44 fedora",
+        "python3.15.x86_64 3.15.0~a7-1.fc44 fedora",
+        "python3.15.i686   3.15.2-1.fc44    updates",
+        "python3.15.x86_64 3.15.2-1.fc44    updates"
+    ]
+}

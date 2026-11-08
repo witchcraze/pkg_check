@@ -1,0 +1,22 @@
+{
+    "info": {
+        "Name": "tomcat",
+        "Epoch": "1",
+        "Version": "10.1.60",
+        "Release": "1.fc45",
+        "Architecture": "noarch",
+        "Download size": "53.1 KiB",
+        "Installed size": "273.6 KiB",
+        "Source": "tomcat-10.1.60-1.fc45.src.rpm",
+        "Repository": "updates",
+        "Summary": "Apache Tomcat - Servlet and JSP engine for system-wide deployment",
+        "URL": "http://tomcat.apache.org/",
+        "License": "Apache-2.0",
+        "Description": "Apache Tomcat is an open-source implementation of the Java Servlet, JavaServer Pages (JSP), and WebSocket technologies.",
+        "Vendor": "Fedora Project"
+    },
+    "list": [
+        "tomcat.noarch 1:10.1.59-1.fc45 fedora",
+        "tomcat.noarch 1:10.1.60-1.fc45 updates"
+    ]
+}

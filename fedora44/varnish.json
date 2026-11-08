@@ -1,0 +1,24 @@
+{
+    "info": {
+        "Name": "varnish",
+        "Epoch": "0",
+        "Version": "8.0.2",
+        "Release": "1.fc44",
+        "Architecture": "x86_64",
+        "Download size": "1.2 MiB",
+        "Installed size": "3.4 MiB",
+        "Source": "varnish-8.0.2-1.fc44.src.rpm",
+        "Repository": "updates",
+        "Summary": "High-performance HTTP accelerator",
+        "URL": "https://www.varnish-cache.org/",
+        "License": "BSD-2-Clause AND (BSD-2-Clause-FreeBSD AND BSD-3-Clause AND LicenseRef-Fedora-Public-Domain AND Zlib)",
+        "Description": "This is Varnish Cache, a high-performance HTTP accelerator.",
+        "Vendor": "Fedora Project"
+    },
+    "list": [
+        "varnish.i686   8.0.0-2.fc44 fedora",
+        "varnish.x86_64 8.0.0-2.fc44 fedora",
+        "varnish.i686   8.0.2-1.fc44 updates",
+        "varnish.x86_64 8.0.2-1.fc44 updates"
+    ]
+}
