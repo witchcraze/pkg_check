@@ -2,10 +2,10 @@
     "info": {
         "Name": "postgresql",
         "Version": "16.15",
-        "Release": "1.module+el9.8.0+24803+9dca000b",
+        "Release": "1.module+el9.9.0+24998+448a67e8",
         "Architecture": "x86_64",
         "Size": "2.0 M",
-        "Source": "postgresql-16.15-1.module+el9.8.0+24803+9dca000b.src.rpm",
+        "Source": "postgresql-16.15-1.module+el9.9.0+24998+448a67e8.src.rpm",
         "Repository": "rhel-9-for-x86_64-appstream-rpms",
         "Summary": "PostgreSQL client programs",
         "URL": "http://www.postgresql.org/",
@@ -25,6 +25,8 @@
         "postgresql.x86_64                           16.13-1.module+el9.7.0+24031+188c384c                           rhel-9-for-x86_64-appstream-rpms",
         "postgresql.x86_64                           16.13-1.module+el9.8.0+24096+5a959ed6                           rhel-9-for-x86_64-appstream-rpms",
         "postgresql.x86_64                           16.14-1.module+el9.8.0+24360+ff98e86a                           rhel-9-for-x86_64-appstream-rpms",
-        "postgresql.x86_64                           16.15-1.module+el9.8.0+24803+9dca000b                           rhel-9-for-x86_64-appstream-rpms"
+        "postgresql.x86_64                           16.15-1.module+el9.8.0+24803+9dca000b                           rhel-9-for-x86_64-appstream-rpms",
+        "postgresql.x86_64                           16.15-1.module+el9.9.0+24997+2c0a9c31                           rhel-9-for-x86_64-appstream-rpms",
+        "postgresql.x86_64                           16.15-1.module+el9.9.0+24998+448a67e8                           rhel-9-for-x86_64-appstream-rpms"
     ]
 }

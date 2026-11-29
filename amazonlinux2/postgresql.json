@@ -2,7 +2,7 @@
     "info": {
         "Name": "postgresql",
         "Arch": "x86_64",
-        "Version": "14.24",
+        "Version": "14.25",
         "Release": "1.amzn2.0.1",
         "Size": "1.6 M",
         "Repo": "amzn2extra-postgresql14/2/x86_64",
@@ -69,6 +69,7 @@
         "postgresql.x86_64                                        14.20-1.amzn2.0.1                                           amzn2extra-postgresql14",
         "postgresql.x86_64                                        14.21-1.amzn2.0.1                                           amzn2extra-postgresql14",
         "postgresql.x86_64                                        14.23-1.amzn2.0.1                                           amzn2extra-postgresql14",
-        "postgresql.x86_64                                        14.24-1.amzn2.0.1                                           amzn2extra-postgresql14"
+        "postgresql.x86_64                                        14.24-1.amzn2.0.1                                           amzn2extra-postgresql14",
+        "postgresql.x86_64                                        14.25-1.amzn2.0.1                                           amzn2extra-postgresql14"
     ]
 }

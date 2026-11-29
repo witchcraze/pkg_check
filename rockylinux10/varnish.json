@@ -6,7 +6,7 @@
         "Architecture": "x86_64",
         "Size": "1.4 M",
         "Source": "varnish-7.6.1-5.el10.src.rpm",
-        "Repository": "appstream",
+        "Repository": "dl.rockylinux.org_vault_rocky_10.2_AppStream_x86_64_os_",
         "Summary": "High-performance HTTP accelerator",
         "URL": "https://www.varnish-cache.org/",
         "License": "BSD-2-Clause AND (BSD-2-Clause-FreeBSD AND BSD-3-Clause AND LicenseRef-Fedora-Public-Domain AND Zlib)",
@@ -16,6 +16,7 @@
         "varnish.x86_64                           7.6.1-2.el10                                dl.rockylinux.org_vault_rocky_10.0_AppStream_x86_64_os_",
         "varnish.x86_64                           7.6.1-2.el10_0.1                            dl.rockylinux.org_vault_rocky_10.0_AppStream_x86_64_os_",
         "varnish.x86_64                           7.6.1-4.el10                                dl.rockylinux.org_vault_rocky_10.1_AppStream_x86_64_os_",
+        "varnish.x86_64                           7.6.1-5.el10                                dl.rockylinux.org_vault_rocky_10.2_AppStream_x86_64_os_",
         "varnish.x86_64                           7.6.1-5.el10                                appstream"
     ]
 }

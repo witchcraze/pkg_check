@@ -6,15 +6,16 @@
         "Architecture": "x86_64",
         "Size": "2.0 M",
         "Source": "postgresql-18.6-1.module+el9.8.0+40321+a908ab5d.src.rpm",
-        "Repository": "appstream",
+        "Repository": "dl.rockylinux.org_vault_rocky_9.8_AppStream_x86_64_os_",
         "Summary": "PostgreSQL client programs",
         "URL": "http://www.postgresql.org/",
         "License": "PostgreSQL",
         "Description": "PostgreSQL is an advanced Object-Relational database management system (DBMS)."
     },
     "list": [
-        "postgresql.x86_64                                       18.3-2.module+el9.8.0+40158+490b3c67                                       appstream",
-        "postgresql.x86_64                                       18.4-2.module+el9.8.0+40213+f1e225a4                                       appstream",
-        "postgresql.x86_64                                       18.6-1.module+el9.8.0+40321+a908ab5d                                       appstream"
+        "postgresql.x86_64                18.3-2.module+el9.8.0+40158+490b3c67                 dl.rockylinux.org_vault_rocky_9.8_AppStream_x86_64_os_",
+        "postgresql.x86_64                18.4-2.module+el9.8.0+40213+f1e225a4                 dl.rockylinux.org_vault_rocky_9.8_AppStream_x86_64_os_",
+        "postgresql.x86_64                18.6-1.module+el9.8.0+40321+a908ab5d                 dl.rockylinux.org_vault_rocky_9.8_AppStream_x86_64_os_",
+        "postgresql.x86_64                18.6-1.module+el9.8.0+40321+a908ab5d                 appstream"
     ]
 }

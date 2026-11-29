@@ -3,10 +3,10 @@
         "Name": "nginx",
         "Epoch": "1",
         "Version": "1.24.0",
-        "Release": "3.module_el8.10.0+4275+5756017d.5.alma.1",
+        "Release": "3.module_el8.10.0+4384+8a1ec6ac.9.alma.2",
         "Architecture": "x86_64",
-        "Size": "603 k",
-        "Source": "nginx-1.24.0-3.module_el8.10.0+4275+5756017d.5.alma.1.src.rpm",
+        "Size": "604 k",
+        "Source": "nginx-1.24.0-3.module_el8.10.0+4384+8a1ec6ac.9.alma.2.src.rpm",
         "Repository": "appstream",
         "Summary": "A high performance web server and reverse proxy server",
         "URL": "http://nginx.org/",
@@ -22,6 +22,10 @@
         "nginx.x86_64                                   1:1.24.0-3.module_el8.10.0+4200+fea3b4c7.2.alma.1                                   appstream",
         "nginx.x86_64                                   1:1.24.0-3.module_el8.10.0+4215+c88f2fa5.3.alma.1                                   appstream",
         "nginx.x86_64                                   1:1.24.0-3.module_el8.10.0+4259+e9485ae5.4.alma.1                                   appstream",
-        "nginx.x86_64                                   1:1.24.0-3.module_el8.10.0+4275+5756017d.5.alma.1                                   appstream"
+        "nginx.x86_64                                   1:1.24.0-3.module_el8.10.0+4275+5756017d.5.alma.1                                   appstream",
+        "nginx.x86_64                                   1:1.24.0-3.module_el8.10.0+4360+5035a360.6.alma.2                                   appstream",
+        "nginx.x86_64                                   1:1.24.0-3.module_el8.10.0+4367+1e93d4ff.6.alma.3                                   appstream",
+        "nginx.x86_64                                   1:1.24.0-3.module_el8.10.0+4373+4291aaad.6.alma.4                                   appstream",
+        "nginx.x86_64                                   1:1.24.0-3.module_el8.10.0+4384+8a1ec6ac.9.alma.2                                   appstream"
     ]
 }

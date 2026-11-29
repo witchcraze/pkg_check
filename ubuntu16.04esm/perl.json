@@ -1,14 +1,14 @@
 {
     "show": {
         "Package": "perl",
-        "Version": "5.22.1-9ubuntu0.9+esm2",
+        "Version": "5.22.1-9ubuntu0.9+esm5",
         "Priority": "standard",
         "Section": "perl",
         "Maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
         "Original-Maintainer": "Niko Tyni <ntyni@debian.org>",
         "Installed-Size": "685 kB",
         "Pre-Depends": "dpkg (>= 1.17.17)",
-        "Depends": "perl-base (= 5.22.1-9ubuntu0.9+esm2), perl-modules-5.22 (>= 5.22.1-9ubuntu0.9+esm2), libperl5.22 (= 5.22.1-9ubuntu0.9+esm2)",
+        "Depends": "perl-base (= 5.22.1-9ubuntu0.9+esm5), perl-modules-5.22 (>= 5.22.1-9ubuntu0.9+esm5), libperl5.22 (= 5.22.1-9ubuntu0.9+esm5)",
         "Recommends": "netbase, rename",
         "Suggests": "perl-doc, libterm-readline-gnu-perl | libterm-readline-perl-perl, make",
         "Conflicts": "libjson-pp-perl (<< 2.27200-2)",
@@ -19,13 +19,16 @@
         "Description": "Larry Wall's Practical Extraction and Report Language"
     },
     "list": [
-        "perl/xenial-infra-security 5.22.1-9ubuntu0.9+esm2 amd64",
+        "perl/xenial-infra-security 5.22.1-9ubuntu0.9+esm5 amd64",
         "perl/xenial-updates,xenial-security 5.22.1-9ubuntu0.9 amd64",
         "perl/xenial 5.22.1-9 amd64"
     ],
     "changelog": [
-        "perl (5.22.1-9ubuntu0.9+esm2) xenial-security; urgency=medium",
-        "perl (5.22.1-9ubuntu0.9+esm1) xenial-security; urgency=medium",
+        "perl (5.22.1-9ubuntu0.9+esm5) xenial-security; urgency=medium",
+        "perl (5.22.1-9ubuntu0.9+esm4) xenial-security; urgency=medium",
+        "perl (5.22.1-9ubuntu0.9+esm3) xenial-security; urgency=high",
+        "perl (5.22.1-9ubuntu0.9+esm2) xenial-security; urgency=high",
+        "perl (5.22.1-9ubuntu0.9+esm1) xenial-security; urgency=high",
         "perl (5.22.1-9ubuntu0.9) xenial-security; urgency=medium",
         "perl (5.22.1-9ubuntu0.6) xenial-security; urgency=medium",
         "perl (5.22.1-9ubuntu0.5) xenial-security; urgency=medium",

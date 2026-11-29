@@ -1,11 +1,11 @@
 {
     "info": {
         "Name": "python3.14",
-        "Version": "3.14.8",
+        "Version": "3.14.10",
         "Release": "1.amzn2023.0.1",
         "Architecture": "x86_64",
         "Size": "30 k",
-        "Source": "python3.14-3.14.8-1.amzn2023.0.1.src.rpm",
+        "Source": "python3.14-3.14.10-1.amzn2023.0.1.src.rpm",
         "Repository": "amazonlinux",
         "Summary": "Version 3.14 of the Python interpreter",
         "URL": "https://www.python.org/",
@@ -22,6 +22,7 @@
         "python3.14.x86_64               3.14.6-1.amzn2023.0.2                amazonlinux",
         "python3.14.x86_64               3.14.6-1.amzn2023.0.3                amazonlinux",
         "python3.14.x86_64               3.14.7-1.amzn2023.0.1                amazonlinux",
-        "python3.14.x86_64               3.14.8-1.amzn2023.0.1                amazonlinux"
+        "python3.14.x86_64               3.14.8-1.amzn2023.0.1                amazonlinux",
+        "python3.14.x86_64               3.14.10-1.amzn2023.0.1               amazonlinux"
     ]
 }

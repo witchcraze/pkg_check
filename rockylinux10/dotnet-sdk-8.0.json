@@ -1,11 +1,11 @@
 {
     "info": {
         "Name": "dotnet-sdk-8.0",
-        "Version": "8.0.133",
-        "Release": "1.el10_2",
+        "Version": "8.0.134",
+        "Release": "1.el10_3",
         "Architecture": "x86_64",
         "Size": "87 M",
-        "Source": "dotnet8.0-8.0.133-1.el10_2.src.rpm",
+        "Source": "dotnet8.0-8.0.134-1.el10_3.src.rpm",
         "Repository": "appstream",
         "Summary": ".NET 8.0 Software Development Kit",
         "URL": "https://github.com/dotnet/",
@@ -24,13 +24,15 @@
         "dotnet-sdk-8.0.x86_64                        8.0.124-1.el10_1                        dl.rockylinux.org_vault_rocky_10.1_AppStream_x86_64_os_",
         "dotnet-sdk-8.0.x86_64                        8.0.125-1.el10_1                        dl.rockylinux.org_vault_rocky_10.1_AppStream_x86_64_os_",
         "dotnet-sdk-8.0.x86_64                        8.0.126-1.el10_1                        dl.rockylinux.org_vault_rocky_10.1_AppStream_x86_64_os_",
-        "dotnet-sdk-8.0.x86_64                        8.0.126-2.el10_2                        appstream",
-        "dotnet-sdk-8.0.x86_64                        8.0.127-1.el10_2                        appstream",
-        "dotnet-sdk-8.0.x86_64                        8.0.128-1.el10_2                        appstream",
-        "dotnet-sdk-8.0.x86_64                        8.0.129-1.el10_2                        appstream",
-        "dotnet-sdk-8.0.x86_64                        8.0.130-1.el10_2                        appstream",
-        "dotnet-sdk-8.0.x86_64                        8.0.131-1.el10_2                        appstream",
-        "dotnet-sdk-8.0.x86_64                        8.0.132-1.el10_2                        appstream",
-        "dotnet-sdk-8.0.x86_64                        8.0.133-1.el10_2                        appstream"
+        "dotnet-sdk-8.0.x86_64                        8.0.126-2.el10_2                        dl.rockylinux.org_vault_rocky_10.2_AppStream_x86_64_os_",
+        "dotnet-sdk-8.0.x86_64                        8.0.127-1.el10_2                        dl.rockylinux.org_vault_rocky_10.2_AppStream_x86_64_os_",
+        "dotnet-sdk-8.0.x86_64                        8.0.128-1.el10_2                        dl.rockylinux.org_vault_rocky_10.2_AppStream_x86_64_os_",
+        "dotnet-sdk-8.0.x86_64                        8.0.129-1.el10_2                        dl.rockylinux.org_vault_rocky_10.2_AppStream_x86_64_os_",
+        "dotnet-sdk-8.0.x86_64                        8.0.130-1.el10_2                        dl.rockylinux.org_vault_rocky_10.2_AppStream_x86_64_os_",
+        "dotnet-sdk-8.0.x86_64                        8.0.131-1.el10_2                        dl.rockylinux.org_vault_rocky_10.2_AppStream_x86_64_os_",
+        "dotnet-sdk-8.0.x86_64                        8.0.132-1.el10_2                        dl.rockylinux.org_vault_rocky_10.2_AppStream_x86_64_os_",
+        "dotnet-sdk-8.0.x86_64                        8.0.133-1.el10_2                        dl.rockylinux.org_vault_rocky_10.2_AppStream_x86_64_os_",
+        "dotnet-sdk-8.0.x86_64                        8.0.133-2.el10_3                        appstream",
+        "dotnet-sdk-8.0.x86_64                        8.0.134-1.el10_3                        appstream"
     ]
 }

@@ -1,11 +1,11 @@
 {
     "info": {
         "Name": "ruby",
-        "Version": "3.3.12",
-        "Release": "15.el10_2",
+        "Version": "3.3.14",
+        "Release": "17.el10_3",
         "Architecture": "x86_64",
         "Size": "103 k",
-        "Source": "ruby-3.3.12-15.el10_2.src.rpm",
+        "Source": "ruby-3.3.14-17.el10_3.src.rpm",
         "Repository": "ol10_appstream",
         "Summary": "An interpreter of object-oriented scripting language",
         "URL": "https://www.ruby-lang.org/",
@@ -26,6 +26,10 @@
         "ruby.src                                                    3.3.12-14.el10_2                                                  ol10_appstream",
         "ruby.x86_64                                                 3.3.12-14.el10_2                                                  ol10_appstream",
         "ruby.src                                                    3.3.12-15.el10_2                                                  ol10_appstream",
-        "ruby.x86_64                                                 3.3.12-15.el10_2                                                  ol10_appstream"
+        "ruby.x86_64                                                 3.3.12-15.el10_2                                                  ol10_appstream",
+        "ruby.src                                                    3.3.13-16.el10_2                                                  ol10_appstream",
+        "ruby.x86_64                                                 3.3.13-16.el10_2                                                  ol10_appstream",
+        "ruby.src                                                    3.3.14-17.el10_3                                                  ol10_appstream",
+        "ruby.x86_64                                                 3.3.14-17.el10_3                                                  ol10_appstream"
     ]
 }

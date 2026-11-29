@@ -1,26 +1,28 @@
 {
     "show": {
         "Package": "nginx",
-        "Version": "1.18.0-6ubuntu14.22",
+        "Version": "1.18.0-6ubuntu14.24",
         "Priority": "optional",
         "Section": "web",
         "Origin": "Ubuntu",
         "Maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
         "Original-Maintainer": "Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>",
         "Bugs": "https://bugs.launchpad.net/ubuntu/+filebug",
-        "Installed-Size": "52.2 kB",
-        "Depends": "nginx-core (<< 1.18.0-6ubuntu14.22.1~) | nginx-full (<< 1.18.0-6ubuntu14.22.1~) | nginx-light (<< 1.18.0-6ubuntu14.22.1~) | nginx-extras (<< 1.18.0-6ubuntu14.22.1~), nginx-core (>= 1.18.0-6ubuntu14.22) | nginx-full (>= 1.18.0-6ubuntu14.22) | nginx-light (>= 1.18.0-6ubuntu14.22) | nginx-extras (>= 1.18.0-6ubuntu14.22)",
+        "Installed-Size": "53.2 kB",
+        "Depends": "nginx-core (<< 1.18.0-6ubuntu14.24.1~) | nginx-full (<< 1.18.0-6ubuntu14.24.1~) | nginx-light (<< 1.18.0-6ubuntu14.24.1~) | nginx-extras (<< 1.18.0-6ubuntu14.24.1~), nginx-core (>= 1.18.0-6ubuntu14.24) | nginx-full (>= 1.18.0-6ubuntu14.24) | nginx-light (>= 1.18.0-6ubuntu14.24) | nginx-extras (>= 1.18.0-6ubuntu14.24)",
         "Breaks": "libnginx-mod-http-lua (<< 1.18.0-6ubuntu5)",
         "Homepage": "https://nginx.net",
-        "Download-Size": "3886 B",
+        "Download-Size": "3880 B",
         "APT-Sources": "http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages",
         "Description": "small, powerful, scalable web/proxy server"
     },
     "list": [
-        "nginx/jammy-updates,jammy-security 1.18.0-6ubuntu14.22 amd64",
+        "nginx/jammy-updates,jammy-security 1.18.0-6ubuntu14.24 amd64",
         "nginx/jammy 1.18.0-6ubuntu14 amd64"
     ],
     "changelog": [
+        "nginx (1.18.0-6ubuntu14.24) jammy-security; urgency=medium",
+        "nginx (1.18.0-6ubuntu14.23) jammy-security; urgency=medium",
         "nginx (1.18.0-6ubuntu14.22) jammy-security; urgency=medium",
         "nginx (1.18.0-6ubuntu14.21) jammy-security; urgency=medium",
         "nginx (1.18.0-6ubuntu14.20) jammy-security; urgency=medium",

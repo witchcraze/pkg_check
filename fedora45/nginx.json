@@ -2,13 +2,13 @@
     "info": {
         "Name": "nginx",
         "Epoch": "2",
-        "Version": "1.30.5",
+        "Version": "1.30.7",
         "Release": "2.fc45",
         "Architecture": "x86_64",
-        "Download size": "36.8 KiB",
+        "Download size": "37.3 KiB",
         "Installed size": "123.6 KiB",
-        "Source": "nginx-1.30.5-2.fc45.src.rpm",
-        "Repository": "fedora",
+        "Source": "nginx-1.30.7-2.fc45.src.rpm",
+        "Repository": "updates",
         "Summary": "A high performance web server and reverse proxy server",
         "URL": "https://nginx.org",
         "License": "BSD-2-Clause",
@@ -16,6 +16,7 @@
         "Vendor": "Fedora Project"
     },
     "list": [
-        "nginx.x86_64 2:1.30.5-2.fc45 fedora"
+        "nginx.x86_64 2:1.30.5-2.fc45 fedora",
+        "nginx.x86_64 2:1.30.7-2.fc45 updates"
     ]
 }

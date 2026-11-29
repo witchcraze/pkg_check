@@ -1,11 +1,11 @@
 {
     "info": {
         "Name": "golang",
-        "Version": "1.26.10",
-        "Release": "1.el10_2",
+        "Version": "1.27.4",
+        "Release": "3.el10_3",
         "Architecture": "x86_64",
         "Size": "1.4 M",
-        "Source": "golang-1.26.10-1.el10_2.src.rpm",
+        "Source": "golang-1.27.4-3.el10_3.src.rpm",
         "Repository": "appstream",
         "Summary": "The Go Programming Language",
         "URL": "https://go.dev",
@@ -23,12 +23,14 @@
         "golang.x86_64                            1.25.7-1.el10_1                             dl.rockylinux.org_vault_rocky_10.1_AppStream_x86_64_os_",
         "golang.x86_64                            1.25.8-1.el10_1                             dl.rockylinux.org_vault_rocky_10.1_AppStream_x86_64_os_",
         "golang.x86_64                            1.25.9-3.el10_1                             dl.rockylinux.org_vault_rocky_10.1_AppStream_x86_64_os_",
-        "golang.x86_64                            1.26.2-2.el10_2                             appstream",
-        "golang.x86_64                            1.26.3-4.el10_2                             appstream",
-        "golang.x86_64                            1.26.4-1.el10_2                             appstream",
-        "golang.x86_64                            1.26.5-1.el10_2                             appstream",
-        "golang.x86_64                            1.26.7-1.el10_2                             appstream",
-        "golang.x86_64                            1.26.7-2.el10_2                             appstream",
-        "golang.x86_64                            1.26.10-1.el10_2                            appstream"
+        "golang.x86_64                            1.26.2-2.el10_2                             dl.rockylinux.org_vault_rocky_10.2_AppStream_x86_64_os_",
+        "golang.x86_64                            1.26.3-4.el10_2                             dl.rockylinux.org_vault_rocky_10.2_AppStream_x86_64_os_",
+        "golang.x86_64                            1.26.4-1.el10_2                             dl.rockylinux.org_vault_rocky_10.2_AppStream_x86_64_os_",
+        "golang.x86_64                            1.26.5-1.el10_2                             dl.rockylinux.org_vault_rocky_10.2_AppStream_x86_64_os_",
+        "golang.x86_64                            1.26.7-1.el10_2                             dl.rockylinux.org_vault_rocky_10.2_AppStream_x86_64_os_",
+        "golang.x86_64                            1.26.7-2.el10_2                             dl.rockylinux.org_vault_rocky_10.2_AppStream_x86_64_os_",
+        "golang.x86_64                            1.26.10-1.el10_2                            dl.rockylinux.org_vault_rocky_10.2_AppStream_x86_64_os_",
+        "golang.x86_64                            1.27.3-1.el10_3                             appstream",
+        "golang.x86_64                            1.27.4-3.el10_3                             appstream"
     ]
 }

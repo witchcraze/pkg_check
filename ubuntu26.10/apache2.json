@@ -1,28 +1,33 @@
 {
     "show": {
         "Package": "apache2",
-        "Version": "2.4.68-1ubuntu4",
+        "Version": "2.4.68-1ubuntu6.2",
         "Priority": "optional",
         "Section": "web",
         "Origin": "Ubuntu",
         "Maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
         "Original-Maintainer": "Debian Apache Maintainers <debian-apache@lists.debian.org>",
         "Bugs": "https://bugs.launchpad.net/ubuntu/+filebug",
-        "Installed-Size": "473 kB",
+        "Installed-Size": "474 kB",
         "Provides": "httpd, httpd-cgi",
-        "Depends": "apache2-bin (= 2.4.68-1ubuntu4), apache2-data (= 2.4.68-1ubuntu4), apache2-utils (= 2.4.68-1ubuntu4), media-types, procps, perl:any",
+        "Depends": "apache2-bin (= 2.4.68-1ubuntu6.2), apache2-data (= 2.4.68-1ubuntu6.2), apache2-utils (= 2.4.68-1ubuntu6.2), media-types, procps, perl:any",
         "Recommends": "ssl-cert",
         "Suggests": "apache2-doc, apache2-suexec-pristine | apache2-suexec-custom, ufw, www-browser",
         "Homepage": "https://httpd.apache.org/",
         "Task": "lamp-server",
-        "Download-Size": "101 kB",
-        "APT-Sources": "http://archive.ubuntu.com/ubuntu stonking/main amd64 Packages",
+        "Download-Size": "103 kB",
+        "APT-Sources": "http://archive.ubuntu.com/ubuntu stonking-updates/main amd64 Packages",
         "Description": "Apache HTTP Server"
     },
     "list": [
+        "apache2/stonking-updates,stonking-security 2.4.68-1ubuntu6.2 amd64",
         "apache2/stonking 2.4.68-1ubuntu4 amd64"
     ],
     "changelog": [
+        "apache2 (2.4.68-1ubuntu6.2) stonking-security; urgency=medium",
+        "apache2 (2.4.68-1ubuntu6.1) stonking-security; urgency=medium",
+        "apache2 (2.4.68-1ubuntu6) stonking; urgency=medium",
+        "apache2 (2.4.68-1ubuntu5) stonking; urgency=medium",
         "apache2 (2.4.68-1ubuntu4) stonking; urgency=medium",
         "apache2 (2.4.68-1ubuntu3) stonking; urgency=medium",
         "apache2 (2.4.68-1ubuntu2) stonking; urgency=medium",
@@ -512,6 +517,8 @@
         "apache2 (2.0.18-1) unstable; urgency=low"
     ],
     "publishinghistory": [
+        "2.4.68-1ubuntu6.2",
+        "2.4.68-1ubuntu6.1",
         "2.4.68-1ubuntu4",
         "2.4.68-1ubuntu3",
         "2.4.68-1ubuntu2",

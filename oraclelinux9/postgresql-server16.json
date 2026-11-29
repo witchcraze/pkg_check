@@ -2,10 +2,10 @@
     "info": {
         "Name": "postgresql-server",
         "Version": "16.15",
-        "Release": "1.module+el9.8.0+91070+9d37edeb",
+        "Release": "1.module+el9.9.0+91115+d8b59d13",
         "Architecture": "x86_64",
         "Size": "7.3 M",
-        "Source": "postgresql-16.15-1.module+el9.8.0+91070+9d37edeb.src.rpm",
+        "Source": "postgresql-16.15-1.module+el9.9.0+91115+d8b59d13.src.rpm",
         "Repository": "ol9_appstream",
         "Summary": "The programs needed to create and run a PostgreSQL server",
         "URL": "http://www.postgresql.org/",
@@ -26,6 +26,7 @@
         "postgresql-server.x86_64                                 16.13-1.module+el9.8.0+90854+ac92c115                                 ol9_appstream",
         "postgresql-server.x86_64                                 16.14-1.module+el9.8.0+90925+e22a792e                                 ol9_appstream",
         "postgresql-server.x86_64                                 16.15-1.module+el9.8.0+91036+1d936f05                                 ol9_appstream",
-        "postgresql-server.x86_64                                 16.15-1.module+el9.8.0+91070+9d37edeb                                 ol9_appstream"
+        "postgresql-server.x86_64                                 16.15-1.module+el9.8.0+91070+9d37edeb                                 ol9_appstream",
+        "postgresql-server.x86_64                                 16.15-1.module+el9.9.0+91115+d8b59d13                                 ol9_appstream"
     ]
 }

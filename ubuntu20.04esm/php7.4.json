@@ -1,24 +1,25 @@
 {
     "show": {
         "Package": "php7.4",
-        "Version": "7.4.3-4ubuntu2.29+esm5",
+        "Version": "7.4.3-4ubuntu2.29+esm6",
         "Priority": "optional",
         "Section": "php",
         "Maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
         "Original-Maintainer": "Debian PHP Maintainers <team+pkg-php@tracker.debian.org>",
-        "Installed-Size": "79.9 kB",
+        "Installed-Size": "80.9 kB",
         "Provides": "php",
         "Depends": "libapache2-mod-php7.4 | php7.4-fpm | php7.4-cgi, php7.4-common",
-        "Download-Size": "44.0 kB",
+        "Download-Size": "44.7 kB",
         "APT-Sources": "https://esm.ubuntu.com/infra/ubuntu focal-infra-security/main amd64 Packages",
         "Description": "server-side, HTML-embedded scripting language (metapackage)"
     },
     "list": [
-        "php7.4/focal-infra-security 7.4.3-4ubuntu2.29+esm5 all",
+        "php7.4/focal-infra-security 7.4.3-4ubuntu2.29+esm6 all",
         "php7.4/focal-updates,focal-security 7.4.3-4ubuntu2.29 all",
         "php7.4/focal 7.4.3-4ubuntu1 all"
     ],
     "changelog": [
+        "php7.4 (7.4.3-4ubuntu2.29+esm6) focal-security; urgency=medium",
         "php7.4 (7.4.3-4ubuntu2.29+esm5) focal-security; urgency=medium",
         "php7.4 (7.4.3-4ubuntu2.29+esm4) focal-security; urgency=medium",
         "php7.4 (7.4.3-4ubuntu2.29+esm3) focal-security; urgency=medium",

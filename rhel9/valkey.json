@@ -1,11 +1,11 @@
 {
     "info": {
         "Name": "valkey",
-        "Version": "8.0.10",
-        "Release": "1.el9_8",
+        "Version": "8.1.10",
+        "Release": "1.el9_9",
         "Architecture": "x86_64",
         "Size": "1.6 M",
-        "Source": "valkey-8.0.10-1.el9_8.src.rpm",
+        "Source": "valkey-8.1.10-1.el9_9.src.rpm",
         "Repository": "rhel-9-for-x86_64-appstream-rpms",
         "Summary": "A persistent key-value database",
         "URL": "https://valkey.io",
@@ -17,6 +17,7 @@
         "valkey.x86_64                                        8.0.6-2.el9_7                                          rhel-9-for-x86_64-appstream-rpms",
         "valkey.x86_64                                        8.0.7-1.el9_7                                          rhel-9-for-x86_64-appstream-rpms",
         "valkey.x86_64                                        8.0.9-1.el9_8                                          rhel-9-for-x86_64-appstream-rpms",
-        "valkey.x86_64                                        8.0.10-1.el9_8                                         rhel-9-for-x86_64-appstream-rpms"
+        "valkey.x86_64                                        8.0.10-1.el9_8                                         rhel-9-for-x86_64-appstream-rpms",
+        "valkey.x86_64                                        8.1.10-1.el9_9                                         rhel-9-for-x86_64-appstream-rpms"
     ]
 }

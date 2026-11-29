@@ -2,11 +2,11 @@
     "info": {
         "Name": "nodejs",
         "Epoch": "1",
-        "Version": "26.8.2",
-        "Release": "2.module_el9+1444+554f3837",
+        "Version": "26.12.1",
+        "Release": "2.module_el9+1460+22e07ecc",
         "Architecture": "x86_64",
-        "Size": "88 k",
-        "Source": "nodejs-26.8.2-2.module_el9+1444+554f3837.src.rpm",
+        "Size": "92 k",
+        "Source": "nodejs-26.12.1-2.module_el9+1460+22e07ecc.src.rpm",
         "Repository": "appstream",
         "Summary": "JavaScript runtime",
         "URL": "https://nodejs.org",
@@ -14,6 +14,7 @@
         "Description": "Node.js is a platform built on Chrome's JavaScript runtime"
     },
     "list": [
-        "nodejs.x86_64           1:26.8.2-2.module_el9+1444+554f3837            appstream"
+        "nodejs.x86_64           1:26.8.2-2.module_el9+1444+554f3837            appstream",
+        "nodejs.x86_64           1:26.12.1-2.module_el9+1460+22e07ecc           appstream"
     ]
 }

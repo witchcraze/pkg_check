@@ -1,27 +1,34 @@
 {
     "show": {
         "Package": "openjdk-27-jdk",
-        "Version": "27+35-1",
+        "Version": "27.0.1.1+4-1~26.10.1",
         "Priority": "optional",
         "Section": "universe/java",
         "Source": "openjdk-27",
         "Origin": "Ubuntu",
         "Maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
         "Bugs": "https://bugs.launchpad.net/ubuntu/+filebug",
-        "Installed-Size": "1924 kB",
+        "Installed-Size": "1923 kB",
         "Provides": "java-compiler, java-sdk (= 27)",
-        "Depends": "openjdk-27-jre (= 27+35-1), openjdk-27-jdk-headless (= 27+35-1), libc6 (>= 2.34)",
+        "Depends": "openjdk-27-jre (= 27.0.1.1+4-1~26.10.1), openjdk-27-jdk-headless (= 27.0.1.1+4-1~26.10.1), libc6 (>= 2.34)",
         "Recommends": "libxt-dev",
         "Suggests": "openjdk-27-demo, openjdk-27-source, visualvm",
         "Homepage": "https://openjdk.java.net/",
-        "Download-Size": "1850 kB",
-        "APT-Sources": "http://archive.ubuntu.com/ubuntu stonking/universe amd64 Packages",
+        "Download-Size": "1863 kB",
+        "APT-Sources": "http://archive.ubuntu.com/ubuntu stonking-updates/universe amd64 Packages",
         "Description": "OpenJDK Development Kit (JDK)"
     },
     "list": [
+        "openjdk-27-jdk/stonking-updates,stonking-security 27.0.1.1+4-1~26.10.1 amd64",
         "openjdk-27-jdk/stonking 27+35-1 amd64"
     ],
     "changelog": [
+        "openjdk-27 (27.0.1.1+4-1~26.10.1) stonking-security; urgency=medium",
+        "openjdk-27 (27.0.1.1+4-1) unstable; urgency=medium",
+        "openjdk-27 (27.0.1.0.3+1-1) unstable; urgency=medium",
+        "openjdk-27 (27.0.1.0.2+1-1) unstable; urgency=medium",
+        "openjdk-27 (27.0.1+9-1) unstable; urgency=medium",
+        "openjdk-27 (27+35-2) unstable; urgency=medium",
         "openjdk-27 (27+35-1) unstable; urgency=medium",
         "openjdk-27 (27~34ea-1) unstable; urgency=medium",
         "openjdk-27 (27~33ea-1) unstable; urgency=medium",
@@ -617,6 +624,8 @@
         "icedtea (7~b14-20070704-1) unstable; urgency=low"
     ],
     "publishinghistory": [
+        "27.0.1.1+4-1~26.10.1",
+        "27.0.1.0.3+1-1~26.10.1",
         "27+35-1",
         "27~34ea-1",
         "27~33ea-1",

@@ -2,11 +2,11 @@
     "info": {
         "Name": "mariadb",
         "Epoch": "3",
-        "Version": "11.8.8",
-        "Release": "1.module_el9.8.0+316+b057ba82.alma.1",
+        "Version": "11.8.9",
+        "Release": "2.module_el9.9.0+372+04010ccf",
         "Architecture": "x86_64",
-        "Size": "2.1 M",
-        "Source": "mariadb-11.8.8-1.module_el9.8.0+316+b057ba82.alma.1.src.rpm",
+        "Size": "2.0 M",
+        "Source": "mariadb-11.8.9-2.module_el9.9.0+372+04010ccf.src.rpm",
         "Repository": "appstream",
         "Summary": "A very fast and robust SQL database server",
         "URL": "http://mariadb.org",
@@ -14,8 +14,10 @@
         "Description": "MariaDB is a community developed fork from MySQL - a multi-user, multi-threaded"
     },
     "list": [
-        "mariadb.x86_64                                    3:11.8.6-2.module_el9.8.0+250+9d6fedc5                                           appstream",
-        "mariadb.x86_64                                    3:11.8.8-1.module_el9.8.0+274+ad8c02e7                                           appstream",
-        "mariadb.x86_64                                    3:11.8.8-1.module_el9.8.0+316+b057ba82.alma.1                                    appstream"
+        "mariadb.x86_64                3:11.8.6-2.module_el9.8.0+250+9d6fedc5                       repo.almalinux.org_vault_9.8_AppStream_x86_64_os_",
+        "mariadb.x86_64                3:11.8.8-1.module_el9.8.0+274+ad8c02e7                       repo.almalinux.org_vault_9.8_AppStream_x86_64_os_",
+        "mariadb.x86_64                3:11.8.8-1.module_el9.8.0+316+b057ba82.alma.1                appstream",
+        "mariadb.x86_64                3:11.8.8-1.module_el9.8.0+316+b057ba82.alma.1                repo.almalinux.org_vault_9.8_AppStream_x86_64_os_",
+        "mariadb.x86_64                3:11.8.9-2.module_el9.9.0+372+04010ccf                       appstream"
     ]
 }

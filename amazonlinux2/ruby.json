@@ -3,8 +3,8 @@
         "Name": "ruby",
         "Arch": "x86_64",
         "Version": "2.0.0.648",
-        "Release": "36.amzn2.0.20",
-        "Size": "76 k",
+        "Release": "36.amzn2.0.22",
+        "Size": "77 k",
         "Repo": "amzn2-core/2/x86_64",
         "Summary": "An interpreter of object-oriented scripting language",
         "URL": "http://ruby-lang.org/",
@@ -35,6 +35,8 @@
         "ruby.x86_64                                                2.0.0.648-36.amzn2.0.16                                                amzn2-core",
         "ruby.x86_64                                                2.0.0.648-36.amzn2.0.17                                                amzn2-core",
         "ruby.x86_64                                                2.0.0.648-36.amzn2.0.18                                                amzn2-core",
-        "ruby.x86_64                                                2.0.0.648-36.amzn2.0.20                                                amzn2-core"
+        "ruby.x86_64                                                2.0.0.648-36.amzn2.0.20                                                amzn2-core",
+        "ruby.x86_64                                                2.0.0.648-36.amzn2.0.21                                                amzn2-core",
+        "ruby.x86_64                                                2.0.0.648-36.amzn2.0.22                                                amzn2-core"
     ]
 }

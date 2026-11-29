@@ -6,7 +6,7 @@
         "Architecture": "x86_64",
         "Size": "54 k",
         "Source": "httpd-2.4.63-13.el10_2.8.src.rpm",
-        "Repository": "appstream",
+        "Repository": "repo.almalinux.org_vault_10.2_AppStream_x86_64_os_",
         "Summary": "Apache HTTP Server",
         "URL": "https://httpd.apache.org/",
         "License": "Apache-2.0 AND (BSD-3-Clause AND metamail AND HPND-sell-variant AND Spencer-94)",
@@ -18,11 +18,12 @@
         "httpd.x86_64                              2.4.63-4.el10                                   repo.almalinux.org_vault_10.1_AppStream_x86_64_os_",
         "httpd.x86_64                              2.4.63-4.el10_1.2                               repo.almalinux.org_vault_10.1_AppStream_x86_64_os_",
         "httpd.x86_64                              2.4.63-4.el10_1.3                               repo.almalinux.org_vault_10.1_AppStream_x86_64_os_",
-        "httpd.x86_64                              2.4.63-13.el10                                  appstream",
-        "httpd.x86_64                              2.4.63-13.el10_2.1                              appstream",
-        "httpd.x86_64                              2.4.63-13.el10_2.4                              appstream",
-        "httpd.x86_64                              2.4.63-13.el10_2.5                              appstream",
-        "httpd.x86_64                              2.4.63-13.el10_2.6                              appstream",
-        "httpd.x86_64                              2.4.63-13.el10_2.8                              appstream"
+        "httpd.x86_64                              2.4.63-13.el10                                  repo.almalinux.org_vault_10.2_AppStream_x86_64_os_",
+        "httpd.x86_64                              2.4.63-13.el10_2.1                              repo.almalinux.org_vault_10.2_AppStream_x86_64_os_",
+        "httpd.x86_64                              2.4.63-13.el10_2.4                              repo.almalinux.org_vault_10.2_AppStream_x86_64_os_",
+        "httpd.x86_64                              2.4.63-13.el10_2.5                              repo.almalinux.org_vault_10.2_AppStream_x86_64_os_",
+        "httpd.x86_64                              2.4.63-13.el10_2.6                              repo.almalinux.org_vault_10.2_AppStream_x86_64_os_",
+        "httpd.x86_64                              2.4.63-13.el10_2.8                              appstream",
+        "httpd.x86_64                              2.4.63-13.el10_2.8                              repo.almalinux.org_vault_10.2_AppStream_x86_64_os_"
     ]
 }

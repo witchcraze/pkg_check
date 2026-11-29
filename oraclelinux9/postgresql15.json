@@ -2,10 +2,10 @@
     "info": {
         "Name": "postgresql",
         "Version": "15.19",
-        "Release": "1.module+el9.8.0+91043+b3320147",
+        "Release": "1.module+el9.9.0+91112+4e060aac",
         "Architecture": "x86_64",
         "Size": "2.0 M",
-        "Source": "postgresql-15.19-1.module+el9.8.0+91043+b3320147.src.rpm",
+        "Source": "postgresql-15.19-1.module+el9.9.0+91112+4e060aac.src.rpm",
         "Repository": "ol9_appstream",
         "Summary": "PostgreSQL client programs",
         "URL": "http://www.postgresql.org/",
@@ -26,6 +26,7 @@
         "postgresql.x86_64                                  15.17-1.module+el9.7.0+90829+0e33913e                                       ol9_appstream",
         "postgresql.x86_64                                  15.17-1.module+el9.8.0+90855+80cccd7f                                       ol9_appstream",
         "postgresql.x86_64                                  15.18-1.module+el9.8.0+90926+92e334e4                                       ol9_appstream",
-        "postgresql.x86_64                                  15.19-1.module+el9.8.0+91043+b3320147                                       ol9_appstream"
+        "postgresql.x86_64                                  15.19-1.module+el9.8.0+91043+b3320147                                       ol9_appstream",
+        "postgresql.x86_64                                  15.19-1.module+el9.9.0+91112+4e060aac                                       ol9_appstream"
     ]
 }

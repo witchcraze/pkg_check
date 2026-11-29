@@ -3,10 +3,10 @@
         "Name": "nginx",
         "Epoch": "2",
         "Version": "1.26.3",
-        "Release": "9.0.1.module+el9.8.0+91031+6e548d4b.4",
+        "Release": "10.0.3.module+el9.9.0+91156+6491fb89.4",
         "Architecture": "x86_64",
         "Size": "46 k",
-        "Source": "nginx-1.26.3-9.0.1.module+el9.8.0+91031+6e548d4b.4.src.rpm",
+        "Source": "nginx-1.26.3-10.0.3.module+el9.9.0+91156+6491fb89.4.src.rpm",
         "Repository": "ol9_appstream",
         "Summary": "A high performance web server and reverse proxy server",
         "URL": "https://nginx.org",
@@ -22,6 +22,10 @@
         "nginx.x86_64                                  2:1.26.3-9.0.1.module+el9.8.0+90931+68e8e4c5.1                                   ol9_appstream",
         "nginx.x86_64                                  2:1.26.3-9.0.1.module+el9.8.0+90950+a1e882cd.2                                   ol9_appstream",
         "nginx.x86_64                                  2:1.26.3-9.0.1.module+el9.8.0+91002+d4b54b3d.3                                   ol9_appstream",
-        "nginx.x86_64                                  2:1.26.3-9.0.1.module+el9.8.0+91031+6e548d4b.4                                   ol9_appstream"
+        "nginx.x86_64                                  2:1.26.3-9.0.1.module+el9.8.0+91031+6e548d4b.4                                   ol9_appstream",
+        "nginx.x86_64                                  2:1.26.3-10.0.1.module+el9.9.0+91128+8b47ea83.1                                  ol9_appstream",
+        "nginx.x86_64                                  2:1.26.3-10.0.1.module+el9.9.0+91137+c38d8bf2.4                                  ol9_appstream",
+        "nginx.x86_64                                  2:1.26.3-10.0.2.module+el9.9.0+91132+a75313dd.1                                  ol9_appstream",
+        "nginx.x86_64                                  2:1.26.3-10.0.3.module+el9.9.0+91156+6491fb89.4                                  ol9_appstream"
     ]
 }

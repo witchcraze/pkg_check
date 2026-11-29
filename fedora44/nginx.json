@@ -2,12 +2,12 @@
     "info": {
         "Name": "nginx",
         "Epoch": "2",
-        "Version": "1.30.6",
+        "Version": "1.30.7",
         "Release": "2.fc44",
         "Architecture": "x86_64",
-        "Download size": "36.6 KiB",
+        "Download size": "37.2 KiB",
         "Installed size": "123.6 KiB",
-        "Source": "nginx-1.30.6-2.fc44.src.rpm",
+        "Source": "nginx-1.30.7-2.fc44.src.rpm",
         "Repository": "updates",
         "Summary": "A high performance web server and reverse proxy server",
         "URL": "https://nginx.org",
@@ -17,6 +17,6 @@
     },
     "list": [
         "nginx.x86_64 2:1.28.2-1.fc44 fedora",
-        "nginx.x86_64 2:1.30.6-2.fc44 updates"
+        "nginx.x86_64 2:1.30.7-2.fc44 updates"
     ]
 }

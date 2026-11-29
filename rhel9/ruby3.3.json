@@ -1,11 +1,11 @@
 {
     "info": {
         "Name": "ruby",
-        "Version": "3.3.12",
-        "Release": "9.module+el9.8.0+24851+57cc0ffc",
+        "Version": "3.3.14",
+        "Release": "11.module+el9.9.0+25424+8e0bd488",
         "Architecture": "x86_64",
-        "Size": "43 k",
-        "Source": "ruby-3.3.12-9.module+el9.8.0+24851+57cc0ffc.src.rpm",
+        "Size": "44 k",
+        "Source": "ruby-3.3.14-11.module+el9.9.0+25424+8e0bd488.src.rpm",
         "Repository": "rhel-9-for-x86_64-appstream-rpms",
         "Summary": "An interpreter of object-oriented scripting language",
         "URL": "https://www.ruby-lang.org/",
@@ -32,6 +32,10 @@
         "ruby.i686                               3.3.12-8.module+el9.8.0+24568+2bbebe96                              rhel-9-for-x86_64-appstream-rpms",
         "ruby.x86_64                             3.3.12-8.module+el9.8.0+24568+2bbebe96                              rhel-9-for-x86_64-appstream-rpms",
         "ruby.i686                               3.3.12-9.module+el9.8.0+24851+57cc0ffc                              rhel-9-for-x86_64-appstream-rpms",
-        "ruby.x86_64                             3.3.12-9.module+el9.8.0+24851+57cc0ffc                              rhel-9-for-x86_64-appstream-rpms"
+        "ruby.x86_64                             3.3.12-9.module+el9.8.0+24851+57cc0ffc                              rhel-9-for-x86_64-appstream-rpms",
+        "ruby.i686                               3.3.13-10.module+el9.8.0+25291+d44bc40f                             rhel-9-for-x86_64-appstream-rpms",
+        "ruby.x86_64                             3.3.13-10.module+el9.8.0+25291+d44bc40f                             rhel-9-for-x86_64-appstream-rpms",
+        "ruby.i686                               3.3.14-11.module+el9.9.0+25424+8e0bd488                             rhel-9-for-x86_64-appstream-rpms",
+        "ruby.x86_64                             3.3.14-11.module+el9.9.0+25424+8e0bd488                             rhel-9-for-x86_64-appstream-rpms"
     ]
 }

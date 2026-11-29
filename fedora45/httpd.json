@@ -2,12 +2,12 @@
     "info": {
         "Name": "httpd",
         "Epoch": "0",
-        "Version": "2.4.69",
+        "Version": "2.4.71",
         "Release": "1.fc45",
         "Architecture": "x86_64",
         "Download size": "47.1 KiB",
         "Installed size": "56.5 KiB",
-        "Source": "httpd-2.4.69-1.fc45.src.rpm",
+        "Source": "httpd-2.4.71-1.fc45.src.rpm",
         "Repository": "updates",
         "Summary": "Apache HTTP Server",
         "URL": "https://httpd.apache.org/",
@@ -17,6 +17,6 @@
     },
     "list": [
         "httpd.x86_64 2.4.68-7.fc45 fedora",
-        "httpd.x86_64 2.4.69-1.fc45 updates"
+        "httpd.x86_64 2.4.71-1.fc45 updates"
     ]
 }

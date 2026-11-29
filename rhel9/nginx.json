@@ -3,10 +3,10 @@
         "Name": "nginx",
         "Epoch": "2",
         "Version": "1.20.1",
-        "Release": "28.el9_8.6",
+        "Release": "32.el9_9.2",
         "Architecture": "x86_64",
-        "Size": "45 k",
-        "Source": "nginx-1.20.1-28.el9_8.6.src.rpm",
+        "Size": "46 k",
+        "Source": "nginx-1.20.1-32.el9_9.2.src.rpm",
         "Repository": "rhel-9-for-x86_64-appstream-rpms",
         "Summary": "A high performance web server and reverse proxy server",
         "URL": "https://nginx.org",
@@ -31,6 +31,8 @@
         "nginx.x86_64                                      2:1.20.1-28.el9_8.3                                       rhel-9-for-x86_64-appstream-rpms",
         "nginx.x86_64                                      2:1.20.1-28.el9_8.4                                       rhel-9-for-x86_64-appstream-rpms",
         "nginx.x86_64                                      2:1.20.1-28.el9_8.5                                       rhel-9-for-x86_64-appstream-rpms",
-        "nginx.x86_64                                      2:1.20.1-28.el9_8.6                                       rhel-9-for-x86_64-appstream-rpms"
+        "nginx.x86_64                                      2:1.20.1-28.el9_8.6                                       rhel-9-for-x86_64-appstream-rpms",
+        "nginx.x86_64                                      2:1.20.1-32.el9_9.1                                       rhel-9-for-x86_64-appstream-rpms",
+        "nginx.x86_64                                      2:1.20.1-32.el9_9.2                                       rhel-9-for-x86_64-appstream-rpms"
     ]
 }

@@ -1,0 +1,17 @@
+{
+    "info": {
+        "Name": "gcc-toolset-16",
+        "Version": "16.0",
+        "Release": "1.el10",
+        "Architecture": "x86_64",
+        "Size": "14 k",
+        "Source": "gcc-toolset-16-16.0-1.el10.src.rpm",
+        "Repository": "rhel-10-for-x86_64-appstream-rpms",
+        "Summary": "Package that installs gcc-toolset-16",
+        "License": "GPLv2+",
+        "Description": "This is the main package for GCC Toolset 16."
+    },
+    "list": [
+        "gcc-toolset-16.x86_64                                     16.0-1.el10                                      rhel-10-for-x86_64-appstream-rpms"
+    ]
+}

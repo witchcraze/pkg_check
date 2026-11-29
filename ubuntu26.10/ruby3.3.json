@@ -1,26 +1,28 @@
 {
     "show": {
         "Package": "ruby3.3",
-        "Version": "3.3.8-2.2ubuntu4",
+        "Version": "3.3.8-2.2ubuntu4.1",
         "Priority": "optional",
         "Section": "ruby",
         "Origin": "Ubuntu",
         "Maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
         "Original-Maintainer": "Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>",
         "Bugs": "https://bugs.launchpad.net/ubuntu/+filebug",
-        "Installed-Size": "140 kB",
+        "Installed-Size": "141 kB",
         "Depends": "rubygems-integration (>= 1.17.1~), libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libgmp10 (>= 2:6.3.0+dfsg), libruby3.3 (>= 3.3.0~preview1), zlib1g (>= 1:1.1.4)",
         "Recommends": "fonts-lato, libjs-jquery",
         "Homepage": "https://www.ruby-lang.org/",
         "Task": "ubuntustudio-desktop",
         "Download-Size": "49.1 kB",
-        "APT-Sources": "http://archive.ubuntu.com/ubuntu stonking/main amd64 Packages",
+        "APT-Sources": "http://archive.ubuntu.com/ubuntu stonking-updates/main amd64 Packages",
         "Description": "Interpreter of object-oriented scripting language Ruby"
     },
     "list": [
+        "ruby3.3/stonking-updates,stonking-security 3.3.8-2.2ubuntu4.1 amd64",
         "ruby3.3/stonking 3.3.8-2.2ubuntu4 amd64"
     ],
     "changelog": [
+        "ruby3.3 (3.3.8-2.2ubuntu4.1) stonking-security; urgency=medium",
         "ruby3.3 (3.3.8-2.2ubuntu4) stonking; urgency=medium",
         "ruby3.3 (3.3.8-2.2ubuntu3) stonking; urgency=medium",
         "ruby3.3 (3.3.8-2.2ubuntu2) stonking; urgency=medium",
@@ -160,6 +162,7 @@
         "ruby2.0 (2.0.0.247-1) unstable; urgency=low"
     ],
     "publishinghistory": [
+        "3.3.8-2.2ubuntu4.1",
         "3.3.8-2.2ubuntu4",
         "3.3.8-2.2ubuntu3",
         "3.3.8-2.2ubuntu2",

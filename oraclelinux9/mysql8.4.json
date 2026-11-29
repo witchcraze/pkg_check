@@ -1,11 +1,11 @@
 {
     "info": {
         "Name": "mysql",
-        "Version": "8.4.11",
-        "Release": "1.module+el9.8.0+90998+76ddfd45",
+        "Version": "8.4.13",
+        "Release": "1.module+el9.9.0+91130+11d5e9e7",
         "Architecture": "x86_64",
         "Size": "2.5 M",
-        "Source": "mysql-8.4.11-1.module+el9.8.0+90998+76ddfd45.src.rpm",
+        "Source": "mysql-8.4.13-1.module+el9.9.0+91130+11d5e9e7.src.rpm",
         "Repository": "ol9_appstream",
         "Summary": "MySQL client programs and shared libraries",
         "URL": "http://www.mysql.com",
@@ -19,6 +19,7 @@
         "mysql.x86_64                                      8.4.8-1.module+el9.7.0+90850+a687c04f                                        ol9_appstream",
         "mysql.x86_64                                      8.4.8-1.module+el9.8.0+90853+6103fb18                                        ol9_appstream",
         "mysql.x86_64                                      8.4.9-1.module+el9.8.0+90919+3e0d08f6                                        ol9_appstream",
-        "mysql.x86_64                                      8.4.11-1.module+el9.8.0+90998+76ddfd45                                       ol9_appstream"
+        "mysql.x86_64                                      8.4.11-1.module+el9.8.0+90998+76ddfd45                                       ol9_appstream",
+        "mysql.x86_64                                      8.4.13-1.module+el9.9.0+91130+11d5e9e7                                       ol9_appstream"
     ]
 }

@@ -2,10 +2,10 @@
     "info": {
         "Name": "php",
         "Version": "8.0.30",
-        "Release": "8.el9_8.1",
+        "Release": "8.el9_9.2",
         "Architecture": "x86_64",
-        "Size": "14 k",
-        "Source": "php-8.0.30-8.el9_8.1.src.rpm",
+        "Size": "16 k",
+        "Source": "php-8.0.30-8.el9_9.2.src.rpm",
         "Repository": "rhel-9-for-x86_64-appstream-rpms",
         "Summary": "PHP scripting language for creating dynamic web sites",
         "URL": "http://www.php.net/",
@@ -24,6 +24,7 @@
         "php.x86_64                                         8.0.30-5.el9_7                                           rhel-9-for-x86_64-appstream-rpms",
         "php.x86_64                                         8.0.30-6.el9_8                                           rhel-9-for-x86_64-appstream-rpms",
         "php.x86_64                                         8.0.30-8.el9_8                                           rhel-9-for-x86_64-appstream-rpms",
-        "php.x86_64                                         8.0.30-8.el9_8.1                                         rhel-9-for-x86_64-appstream-rpms"
+        "php.x86_64                                         8.0.30-8.el9_8.1                                         rhel-9-for-x86_64-appstream-rpms",
+        "php.x86_64                                         8.0.30-8.el9_9.2                                         rhel-9-for-x86_64-appstream-rpms"
     ]
 }

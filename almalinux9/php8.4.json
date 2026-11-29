@@ -1,0 +1,20 @@
+{
+    "info": {
+        "Name": "php",
+        "Version": "8.4.28",
+        "Release": "1.module_el9.9.0+368+a23ce5eb",
+        "Architecture": "x86_64",
+        "Size": "11 k",
+        "Source": "php-8.4.28-1.module_el9.9.0+368+a23ce5eb.src.rpm",
+        "Repository": "appstream",
+        "Summary": "PHP scripting language for creating dynamic web sites",
+        "URL": "http://www.php.net/",
+        "License": "PHP-3.01 AND Zend-2.0 AND BSD-2-Clause AND MIT AND Apache-1.0 AND NCSA AND BSL-1.0",
+        "Description": "PHP is an HTML-embedded scripting language. PHP attempts to make it"
+    },
+    "list": [
+        "php.x86_64                                       8.4.27-1.module_el9.9.0+340+d5af24ac                                              appstream",
+        "php.x86_64                                       8.4.27-1.module_el9.9.0+362+e3c29387.alma.1                                       appstream",
+        "php.x86_64                                       8.4.28-1.module_el9.9.0+368+a23ce5eb                                              appstream"
+    ]
+}

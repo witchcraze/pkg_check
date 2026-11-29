@@ -1,11 +1,11 @@
 {
     "info": {
         "Name": "php",
-        "Version": "8.3.36",
-        "Release": "1.el10_2",
+        "Version": "8.3.37",
+        "Release": "1.el10_3",
         "Architecture": "x86_64",
-        "Size": "7.8 k",
-        "Source": "php-8.3.36-1.el10_2.src.rpm",
+        "Size": "7.7 k",
+        "Source": "php-8.3.37-1.el10_3.src.rpm",
         "Repository": "appstream",
         "Summary": "PHP scripting language for creating dynamic web sites",
         "URL": "http://www.php.net/",
@@ -17,10 +17,12 @@
         "php.x86_64                              8.3.19-1.el10_0                              dl.rockylinux.org_vault_rocky_10.1_AppStream_x86_64_os_",
         "php.x86_64                              8.3.26-1.el10_1                              dl.rockylinux.org_vault_rocky_10.1_AppStream_x86_64_os_",
         "php.x86_64                              8.3.29-1.el10_1                              dl.rockylinux.org_vault_rocky_10.1_AppStream_x86_64_os_",
-        "php.x86_64                              8.3.29-1.el10_1                              appstream",
-        "php.x86_64                              8.3.31-1.el10_2                              appstream",
-        "php.x86_64                              8.3.32-1.el10_2                              appstream",
-        "php.x86_64                              8.3.33-1.el10_2                              appstream",
-        "php.x86_64                              8.3.36-1.el10_2                              appstream"
+        "php.x86_64                              8.3.29-1.el10_1                              dl.rockylinux.org_vault_rocky_10.2_AppStream_x86_64_os_",
+        "php.x86_64                              8.3.31-1.el10_2                              dl.rockylinux.org_vault_rocky_10.2_AppStream_x86_64_os_",
+        "php.x86_64                              8.3.32-1.el10_2                              dl.rockylinux.org_vault_rocky_10.2_AppStream_x86_64_os_",
+        "php.x86_64                              8.3.33-1.el10_2                              dl.rockylinux.org_vault_rocky_10.2_AppStream_x86_64_os_",
+        "php.x86_64                              8.3.36-1.el10_2                              dl.rockylinux.org_vault_rocky_10.2_AppStream_x86_64_os_",
+        "php.x86_64                              8.3.36-1.el10_2                              appstream",
+        "php.x86_64                              8.3.37-1.el10_3                              appstream"
     ]
 }

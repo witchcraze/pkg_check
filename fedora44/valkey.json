@@ -2,12 +2,12 @@
     "info": {
         "Name": "valkey",
         "Epoch": "0",
-        "Version": "9.0.7",
+        "Version": "9.0.8",
         "Release": "1.fc44",
         "Architecture": "x86_64",
         "Download size": "1.8 MiB",
         "Installed size": "6.3 MiB",
-        "Source": "valkey-9.0.7-1.fc44.src.rpm",
+        "Source": "valkey-9.0.8-1.fc44.src.rpm",
         "Repository": "updates",
         "Summary": "A persistent key-value database",
         "URL": "https://valkey.io",
@@ -17,6 +17,6 @@
     },
     "list": [
         "valkey.x86_64 9.0.3-2.fc44 fedora",
-        "valkey.x86_64 9.0.7-1.fc44 updates"
+        "valkey.x86_64 9.0.8-1.fc44 updates"
     ]
 }

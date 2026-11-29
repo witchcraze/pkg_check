@@ -6,7 +6,7 @@
         "Architecture": "x86_64",
         "Size": "2.7 M",
         "Source": "mysql-8.0.46-1.el9_8.src.rpm",
-        "Repository": "appstream",
+        "Repository": "repo.almalinux.org_vault_9.8_AppStream_x86_64_os_",
         "Summary": "MySQL client programs and shared libraries",
         "URL": "http://www.mysql.com",
         "License": "GPLv2 with exceptions and LGPLv2 and BSD",
@@ -27,8 +27,9 @@
         "mysql.x86_64                                8.0.43-1.el9_6                                 repo.almalinux.org_vault_9.6_AppStream_x86_64_os_",
         "mysql.x86_64                                8.0.43-1.el9_6                                 repo.almalinux.org_vault_9.7_AppStream_x86_64_os_",
         "mysql.x86_64                                8.0.44-1.el9_7                                 repo.almalinux.org_vault_9.7_AppStream_x86_64_os_",
-        "mysql.x86_64                                8.0.45-1.el9_7                                 appstream",
         "mysql.x86_64                                8.0.45-1.el9_7                                 repo.almalinux.org_vault_9.7_AppStream_x86_64_os_",
-        "mysql.x86_64                                8.0.46-1.el9_8                                 appstream"
+        "mysql.x86_64                                8.0.45-1.el9_7                                 repo.almalinux.org_vault_9.8_AppStream_x86_64_os_",
+        "mysql.x86_64                                8.0.46-1.el9_8                                 appstream",
+        "mysql.x86_64                                8.0.46-1.el9_8                                 repo.almalinux.org_vault_9.8_AppStream_x86_64_os_"
     ]
 }

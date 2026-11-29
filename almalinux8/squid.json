@@ -3,10 +3,10 @@
         "Name": "squid",
         "Epoch": "7",
         "Version": "4.15",
-        "Release": "10.module_el8.10.0+4226+89a467c0.12",
+        "Release": "10.module_el8.10.0+4354+d3ed158a.13",
         "Architecture": "x86_64",
-        "Size": "3.4 M",
-        "Source": "squid-4.15-10.module_el8.10.0+4226+89a467c0.12.src.rpm",
+        "Size": "3.3 M",
+        "Source": "squid-4.15-10.module_el8.10.0+4354+d3ed158a.13.src.rpm",
         "Repository": "appstream",
         "Summary": "The Squid proxy caching server",
         "URL": "http://www.squid-cache.org",
@@ -36,6 +36,7 @@
         "squid.x86_64                7:4.15-10.module_el8.10.0+4004+d7b5bd44.6                      appstream",
         "squid.x86_64                7:4.15-10.module_el8.10.0+4055+645078d8.9                      appstream",
         "squid.x86_64                7:4.15-10.module_el8.10.0+4163+e77fcdac.11                     appstream",
-        "squid.x86_64                7:4.15-10.module_el8.10.0+4226+89a467c0.12                     appstream"
+        "squid.x86_64                7:4.15-10.module_el8.10.0+4226+89a467c0.12                     appstream",
+        "squid.x86_64                7:4.15-10.module_el8.10.0+4354+d3ed158a.13                     appstream"
     ]
 }

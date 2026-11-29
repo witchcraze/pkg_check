@@ -145,6 +145,7 @@
         "rabbitmq-server (1.5.0-1) testing; urgency=low"
     ],
     "publishinghistory": [
+        "4.0.5-10ubuntu5.3",
         "4.0.5-10ubuntu5.2",
         "4.0.5-10ubuntu5.1",
         "4.0.5-10ubuntu5",

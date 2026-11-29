@@ -2,10 +2,10 @@
     "info": {
         "Name": "ruby",
         "Version": "2.5.9",
-        "Release": "116.module_el8.10.0+4294+1072b022",
+        "Release": "119.module_el8.10.0+4391+f60b3114",
         "Architecture": "x86_64",
-        "Size": "88 k",
-        "Source": "ruby-2.5.9-116.module_el8.10.0+4294+1072b022.src.rpm",
+        "Size": "89 k",
+        "Source": "ruby-2.5.9-119.module_el8.10.0+4391+f60b3114.src.rpm",
         "Repository": "appstream",
         "Summary": "An interpreter of object-oriented scripting language",
         "URL": "http://ruby-lang.org/",
@@ -48,6 +48,10 @@
         "ruby.i686                    2.5.9-116.module_el8.10.0+4293+d4d7c902                       appstream",
         "ruby.x86_64                  2.5.9-116.module_el8.10.0+4293+d4d7c902                       appstream",
         "ruby.i686                    2.5.9-116.module_el8.10.0+4294+1072b022                       appstream",
-        "ruby.x86_64                  2.5.9-116.module_el8.10.0+4294+1072b022                       appstream"
+        "ruby.x86_64                  2.5.9-116.module_el8.10.0+4294+1072b022                       appstream",
+        "ruby.i686                    2.5.9-118.module_el8.10.0+4387+d8175d34                       appstream",
+        "ruby.x86_64                  2.5.9-118.module_el8.10.0+4387+d8175d34                       appstream",
+        "ruby.i686                    2.5.9-119.module_el8.10.0+4391+f60b3114                       appstream",
+        "ruby.x86_64                  2.5.9-119.module_el8.10.0+4391+f60b3114                       appstream"
     ]
 }

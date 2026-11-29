@@ -2,12 +2,12 @@
     "info": {
         "Name": "golang",
         "Epoch": "0",
-        "Version": "1.26.10",
-        "Release": "1.fc44",
+        "Version": "1.26.11",
+        "Release": "2.fc44",
         "Architecture": "x86_64",
         "Download size": "1.4 MiB",
         "Installed size": "10.3 MiB",
-        "Source": "golang-1.26.10-1.fc44.src.rpm",
+        "Source": "golang-1.26.11-2.fc44.src.rpm",
         "Repository": "updates",
         "Summary": "The Go Programming Language",
         "URL": "https://go.dev",
@@ -17,6 +17,6 @@
     },
     "list": [
         "golang.x86_64 1.26.1-1.fc44  fedora",
-        "golang.x86_64 1.26.10-1.fc44 updates"
+        "golang.x86_64 1.26.11-2.fc44 updates"
     ]
 }

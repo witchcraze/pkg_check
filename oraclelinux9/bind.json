@@ -2,11 +2,11 @@
     "info": {
         "Name": "bind",
         "Epoch": "32",
-        "Version": "9.16.23",
-        "Release": "40.0.1.el9_8.13",
+        "Version": "9.16.50",
+        "Release": "12.0.1.el9_9.1",
         "Architecture": "x86_64",
-        "Size": "542 k",
-        "Source": "bind-9.16.23-40.0.1.el9_8.13.src.rpm",
+        "Size": "552 k",
+        "Source": "bind-9.16.50-12.0.1.el9_9.1.src.rpm",
         "Repository": "ol9_appstream",
         "Summary": "The Berkeley Internet Name Domain (BIND) DNS (Domain Name System) server",
         "URL": "https://www.isc.org/downloads/bind/",
@@ -67,6 +67,10 @@
         "bind.src                                                32:9.16.23-40.0.1.el9_8.12                                             ol9_appstream",
         "bind.x86_64                                             32:9.16.23-40.0.1.el9_8.12                                             ol9_appstream",
         "bind.src                                                32:9.16.23-40.0.1.el9_8.13                                             ol9_appstream",
-        "bind.x86_64                                             32:9.16.23-40.0.1.el9_8.13                                             ol9_appstream"
+        "bind.x86_64                                             32:9.16.23-40.0.1.el9_8.13                                             ol9_appstream",
+        "bind.src                                                32:9.16.50-11.0.1.el9_9                                                ol9_appstream",
+        "bind.x86_64                                             32:9.16.50-11.0.1.el9_9                                                ol9_appstream",
+        "bind.src                                                32:9.16.50-12.0.1.el9_9.1                                              ol9_appstream",
+        "bind.x86_64                                             32:9.16.50-12.0.1.el9_9.1                                              ol9_appstream"
     ]
 }

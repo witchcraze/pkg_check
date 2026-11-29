@@ -2,12 +2,12 @@
     "info": {
         "Name": "dotnet-sdk-8.0",
         "Epoch": "0",
-        "Version": "8.0.132",
+        "Version": "8.0.134",
         "Release": "1.fc44",
         "Architecture": "x86_64",
         "Download size": "70.8 MiB",
-        "Installed size": "232.3 MiB",
-        "Source": "dotnet8.0-8.0.132-1.fc44.src.rpm",
+        "Installed size": "232.4 MiB",
+        "Source": "dotnet8.0-8.0.134-1.fc44.src.rpm",
         "Repository": "updates",
         "Summary": ".NET 8.0 Software Development Kit",
         "URL": "https://github.com/dotnet/",
@@ -17,6 +17,6 @@
     },
     "list": [
         "dotnet-sdk-8.0.x86_64 8.0.125-1.fc44 fedora",
-        "dotnet-sdk-8.0.x86_64 8.0.132-1.fc44 updates"
+        "dotnet-sdk-8.0.x86_64 8.0.134-1.fc44 updates"
     ]
 }

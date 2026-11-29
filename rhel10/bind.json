@@ -3,10 +3,10 @@
         "Name": "bind",
         "Epoch": "32",
         "Version": "9.18.33",
-        "Release": "15.el10_2.14",
+        "Release": "30.el10_3.1",
         "Architecture": "x86_64",
-        "Size": "347 k",
-        "Source": "bind-9.18.33-15.el10_2.14.src.rpm",
+        "Size": "348 k",
+        "Source": "bind-9.18.33-30.el10_3.1.src.rpm",
         "Repository": "rhel-10-for-x86_64-appstream-rpms",
         "Summary": "The Berkeley Internet Name Domain (BIND) DNS (Domain Name System) server",
         "URL": "https://www.isc.org/downloads/bind/",
@@ -26,6 +26,9 @@
         "bind.x86_64                                    32:9.18.33-15.el10_2.11                                     rhel-10-for-x86_64-appstream-rpms",
         "bind.x86_64                                    32:9.18.33-15.el10_2.12                                     rhel-10-for-x86_64-appstream-rpms",
         "bind.x86_64                                    32:9.18.33-15.el10_2.13                                     rhel-10-for-x86_64-appstream-rpms",
-        "bind.x86_64                                    32:9.18.33-15.el10_2.14                                     rhel-10-for-x86_64-appstream-rpms"
+        "bind.x86_64                                    32:9.18.33-15.el10_2.14                                     rhel-10-for-x86_64-appstream-rpms",
+        "bind.x86_64                                    32:9.18.33-29.el10_3                                        rhel-10-for-x86_64-appstream-rpms",
+        "bind.x86_64                                    32:9.18.33-30.el10_3                                        rhel-10-for-x86_64-appstream-rpms",
+        "bind.x86_64                                    32:9.18.33-30.el10_3.1                                      rhel-10-for-x86_64-appstream-rpms"
     ]
 }

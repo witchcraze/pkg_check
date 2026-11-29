@@ -1,11 +1,11 @@
 {
     "info": {
         "Name": "ruby",
-        "Version": "4.0.6",
-        "Release": "35.module+el9.8.0+24852+4534d062",
+        "Version": "4.0.10",
+        "Release": "37.module+el9.9.0+25425+8f45b3b9",
         "Architecture": "x86_64",
         "Size": "48 k",
-        "Source": "ruby-4.0.6-35.module+el9.8.0+24852+4534d062.src.rpm",
+        "Source": "ruby-4.0.10-37.module+el9.9.0+25425+8f45b3b9.src.rpm",
         "Repository": "rhel-9-for-x86_64-appstream-rpms",
         "Summary": "An interpreter of object-oriented scripting language",
         "URL": "https://www.ruby-lang.org/",
@@ -22,6 +22,10 @@
         "ruby.i686                               4.0.6-34.module+el9.8.0+24564+e55418dc                              rhel-9-for-x86_64-appstream-rpms",
         "ruby.x86_64                             4.0.6-34.module+el9.8.0+24564+e55418dc                              rhel-9-for-x86_64-appstream-rpms",
         "ruby.i686                               4.0.6-35.module+el9.8.0+24852+4534d062                              rhel-9-for-x86_64-appstream-rpms",
-        "ruby.x86_64                             4.0.6-35.module+el9.8.0+24852+4534d062                              rhel-9-for-x86_64-appstream-rpms"
+        "ruby.x86_64                             4.0.6-35.module+el9.8.0+24852+4534d062                              rhel-9-for-x86_64-appstream-rpms",
+        "ruby.i686                               4.0.9-36.module+el9.8.0+25290+d0128763                              rhel-9-for-x86_64-appstream-rpms",
+        "ruby.x86_64                             4.0.9-36.module+el9.8.0+25290+d0128763                              rhel-9-for-x86_64-appstream-rpms",
+        "ruby.i686                               4.0.10-37.module+el9.9.0+25425+8f45b3b9                             rhel-9-for-x86_64-appstream-rpms",
+        "ruby.x86_64                             4.0.10-37.module+el9.9.0+25425+8f45b3b9                             rhel-9-for-x86_64-appstream-rpms"
     ]
 }

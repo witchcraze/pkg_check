@@ -1,29 +1,31 @@
 {
     "show": {
         "Package": "nginx",
-        "Version": "1.30.4-7ubuntu1.1",
+        "Version": "1.30.4-7ubuntu1.3",
         "Priority": "optional",
         "Section": "web",
         "Origin": "Ubuntu",
         "Maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
         "Original-Maintainer": "Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.net>",
         "Bugs": "https://bugs.launchpad.net/ubuntu/+filebug",
-        "Installed-Size": "1683 kB",
+        "Installed-Size": "1684 kB",
         "Provides": "httpd, httpd-cgi, nginx-abi-1.30.4-2",
-        "Depends": "nginx-common (= 1.30.4-7ubuntu1.1), libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libpcre2-8-0 (>= 10.22), libssl4 (>= 4.0.0), zlib1g (>= 1:1.1.4)",
+        "Depends": "nginx-common (= 1.30.4-7ubuntu1.3), libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libpcre2-8-0 (>= 10.22), libssl4 (>= 4.0.0), zlib1g (>= 1:1.1.4)",
         "Breaks": "nginx-core (<< 1.22.1-6~), nginx-extras (<< 1.22.1-6~), nginx-light (<< 1.22.1-6~)",
         "Replaces": "nginx-core (<< 1.22.1-6~), nginx-extras (<< 1.22.1-6~), nginx-light (<< 1.22.1-6~)",
         "Homepage": "https://nginx.org",
         "Commands": "nginx",
-        "Download-Size": "639 kB",
+        "Download-Size": "640 kB",
         "APT-Sources": "http://archive.ubuntu.com/ubuntu stonking-updates/main amd64 Packages",
         "Description": "small, powerful, scalable web/proxy server"
     },
     "list": [
-        "nginx/stonking-updates,stonking-security 1.30.4-7ubuntu1.1 amd64",
+        "nginx/stonking-updates,stonking-security 1.30.4-7ubuntu1.3 amd64",
         "nginx/stonking 1.30.4-7ubuntu1 amd64"
     ],
     "changelog": [
+        "nginx (1.30.4-7ubuntu1.3) stonking-security; urgency=medium",
+        "nginx (1.30.4-7ubuntu1.2) stonking-security; urgency=medium",
         "nginx (1.30.4-7ubuntu1.1) stonking-security; urgency=medium",
         "nginx (1.30.4-7ubuntu1) stonking; urgency=low",
         "nginx (1.30.4-7) unstable; urgency=medium",
@@ -386,6 +388,8 @@
         "nginx (0.4.2-1) unstable; urgency=low"
     ],
     "publishinghistory": [
+        "1.30.4-7ubuntu1.3",
+        "1.30.4-7ubuntu1.2",
         "1.30.4-7ubuntu1.1",
         "1.30.4-7ubuntu1",
         "1.30.4-5ubuntu1",

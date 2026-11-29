@@ -2,11 +2,11 @@
     "info": {
         "Name": "java-21-openjdk",
         "Epoch": "1",
-        "Version": "21.0.13.0.9",
+        "Version": "21.0.13.1.2",
         "Release": "1.2.0.1.el10",
         "Architecture": "x86_64",
-        "Size": "417 k",
-        "Source": "java-21-openjdk-21.0.13.0.9-1.2.0.1.el10.src.rpm",
+        "Size": "422 k",
+        "Source": "java-21-openjdk-21.0.13.1.2-1.2.0.1.el10.src.rpm",
         "Repository": "ol10_appstream",
         "Summary": "OpenJDK 21 Runtime Environment",
         "URL": "http://openjdk.java.net/",
@@ -34,7 +34,11 @@
         "java-21-openjdk.x86_64                                      1:21.0.11.0.10-2.0.1.el10_2                                       ol10_appstream",
         "java-21-openjdk.src                                         1:21.0.12.1.1-1.2.0.1.el10                                        ol10_appstream",
         "java-21-openjdk.x86_64                                      1:21.0.12.1.1-1.2.0.1.el10                                        ol10_appstream",
+        "java-21-openjdk.src                                         1:21.0.12.1.1-2.1.0.1.el10                                        ol10_appstream",
+        "java-21-openjdk.x86_64                                      1:21.0.12.1.1-2.1.0.1.el10                                        ol10_appstream",
         "java-21-openjdk.src                                         1:21.0.13.0.9-1.2.0.1.el10                                        ol10_appstream",
-        "java-21-openjdk.x86_64                                      1:21.0.13.0.9-1.2.0.1.el10                                        ol10_appstream"
+        "java-21-openjdk.x86_64                                      1:21.0.13.0.9-1.2.0.1.el10                                        ol10_appstream",
+        "java-21-openjdk.src                                         1:21.0.13.1.2-1.2.0.1.el10                                        ol10_appstream",
+        "java-21-openjdk.x86_64                                      1:21.0.13.1.2-1.2.0.1.el10                                        ol10_appstream"
     ]
 }

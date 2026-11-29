@@ -2,12 +2,12 @@
     "info": {
         "Name": "nodejs24",
         "Epoch": "1",
-        "Version": "24.18.0",
+        "Version": "24.22.3",
         "Release": "1.fc44",
         "Architecture": "x86_64",
-        "Download size": "70.9 KiB",
-        "Installed size": "317.3 KiB",
-        "Source": "nodejs24-24.18.0-1.fc44.src.rpm",
+        "Download size": "74.9 KiB",
+        "Installed size": "322.1 KiB",
+        "Source": "nodejs24-24.22.3-1.fc44.src.rpm",
         "Repository": "updates",
         "Summary": "JavaScript runtime",
         "URL": "https://nodejs.org",
@@ -17,6 +17,6 @@
     },
     "list": [
         "nodejs24.x86_64 1:24.13.1-1.fc44 fedora",
-        "nodejs24.x86_64 1:24.18.0-1.fc44 updates"
+        "nodejs24.x86_64 1:24.22.3-1.fc44 updates"
     ]
 }

@@ -461,6 +461,7 @@
         "bind9 (1:9.1.0-1) unstable; urgency=low"
     ],
     "publishinghistory": [
+        "1:9.18.50-0ubuntu0.22.04.1",
         "1:9.18.39-0ubuntu0.22.04.8",
         "1:9.18.39-0ubuntu0.22.04.7",
         "1:9.18.39-0ubuntu0.22.04.6",

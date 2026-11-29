@@ -2,10 +2,10 @@
     "info": {
         "Name": "nodejs",
         "Epoch": "1",
-        "Version": "24.21.0",
-        "Release": "1.0.1.module+el9.8.0+91091+c060d8b4",
+        "Version": "26.12.1",
+        "Release": "2.module+el9.9.0+91127+c966be51",
         "Architecture": "src",
-        "Size": "102 M",
+        "Size": "111 M",
         "Source": "None",
         "Repository": "ol9_appstream",
         "Summary": "JavaScript runtime",
@@ -87,6 +87,7 @@
         "nodejs.src                                     1:22.23.2-1.module+el9.8.0+91010+e0f4f255                                       ol9_appstream",
         "nodejs.src                                     1:22.23.2-2.module+el9.8.0+91062+a7d6b802                                       ol9_appstream",
         "nodejs.src                                     1:22.23.2-2.0.1.module+el9.8.0+91084+6a4a26be                                   ol9_appstream",
+        "nodejs.src                                     1:22.23.2-2.0.1.module+el9.8.0+91110+558b6b61                                   ol9_appstream",
         "nodejs.src                                     1:24.4.1-6.module+el9.7.0+90686+6eedad4d                                        ol9_appstream",
         "nodejs.src                                     1:24.4.1-7.module+el9.7.0+90708+1a6713ab                                        ol9_appstream",
         "nodejs.src                                     1:24.11.1-2.module+el9.7.0+90730+edf704f1                                       ol9_appstream",
@@ -98,6 +99,10 @@
         "nodejs.src                                     1:24.19.0-1.module+el9.8.0+91009+5d530ccd                                       ol9_appstream",
         "nodejs.src                                     1:24.21.0-1.module+el9.8.0+91053+65d3e6aa                                       ol9_appstream",
         "nodejs.src                                     1:24.21.0-1.0.1.module+el9.8.0+91083+7bce9ac0                                   ol9_appstream",
-        "nodejs.src                                     1:24.21.0-1.0.1.module+el9.8.0+91091+c060d8b4                                   ol9_appstream"
+        "nodejs.src                                     1:24.21.0-1.0.1.module+el9.8.0+91091+c060d8b4                                   ol9_appstream",
+        "nodejs.src                                     1:24.21.0-1.0.1.module+el9.8.0+91109+154e6434                                   ol9_appstream",
+        "nodejs.src                                     1:26.1.0-1.module+el9.9.0+91050+907f3e3e                                        ol9_appstream",
+        "nodejs.src                                     1:26.8.2-1.module+el9.9.0+91111+206fa2c1                                        ol9_appstream",
+        "nodejs.src                                     1:26.12.1-2.module+el9.9.0+91127+c966be51                                       ol9_appstream"
     ]
 }

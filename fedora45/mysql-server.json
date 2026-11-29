@@ -2,13 +2,13 @@
     "info": {
         "Name": "mysql-server",
         "Epoch": "0",
-        "Version": "9.7.2",
-        "Release": "1.fc45",
+        "Version": "9.7.4",
+        "Release": "3.fc45",
         "Architecture": "x86_64",
         "Download size": "21.7 MiB",
-        "Installed size": "125.5 MiB",
-        "Source": "mysql9.7-9.7.2-1.fc45.src.rpm",
-        "Repository": "fedora",
+        "Installed size": "125.7 MiB",
+        "Source": "mysql9.7-9.7.4-3.fc45.src.rpm",
+        "Repository": "updates",
         "Summary": "The MySQL server and related files",
         "URL": "http://www.mysql.com",
         "License": "GPL-2.0-only AND ( GPL-2.0-only WITH Universal-FOSS-exception-1.0 ) AND GPL-2.0-or-later AND ( LGPL-2.0-only WITH Universal-FOSS-exception-1.0 ) AND ( GPL-3.0-or-later WITH Bison-exception-2.2 ) AND ( GPL-2.0-only OR BSD-2-Clause ) AND BSD-2-Clause AND BSL-1.0 AND Apache-2.0 AND MIT",
@@ -16,6 +16,7 @@
         "Vendor": "Fedora Project"
     },
     "list": [
-        "mysql-server.x86_64 9.7.2-1.fc45 fedora"
+        "mysql-server.x86_64 9.7.2-1.fc45 fedora",
+        "mysql-server.x86_64 9.7.4-3.fc45 updates"
     ]
 }

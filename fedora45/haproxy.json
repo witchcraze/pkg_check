@@ -2,12 +2,12 @@
     "info": {
         "Name": "haproxy",
         "Epoch": "0",
-        "Version": "3.4.7",
+        "Version": "3.4.8",
         "Release": "1.fc45",
         "Architecture": "x86_64",
         "Download size": "3.6 MiB",
         "Installed size": "11.1 MiB",
-        "Source": "haproxy-3.4.7-1.fc45.src.rpm",
+        "Source": "haproxy-3.4.8-1.fc45.src.rpm",
         "Repository": "updates",
         "Summary": "Reliable, high-performance TCP/HTTP load-balancing reverse proxy",
         "URL": "https://www.haproxy.org/",
@@ -17,6 +17,6 @@
     },
     "list": [
         "haproxy.x86_64 3.4.5-1.fc45 fedora",
-        "haproxy.x86_64 3.4.7-1.fc45 updates"
+        "haproxy.x86_64 3.4.8-1.fc45 updates"
     ]
 }

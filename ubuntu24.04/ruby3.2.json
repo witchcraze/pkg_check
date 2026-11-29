@@ -1,26 +1,27 @@
 {
     "show": {
         "Package": "ruby3.2",
-        "Version": "3.2.3-1ubuntu0.24.04.8",
+        "Version": "3.2.3-1ubuntu0.24.04.9",
         "Priority": "optional",
         "Section": "ruby",
         "Origin": "Ubuntu",
         "Maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
         "Original-Maintainer": "Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>",
         "Bugs": "https://bugs.launchpad.net/ubuntu/+filebug",
-        "Installed-Size": "143 kB",
+        "Installed-Size": "144 kB",
         "Depends": "rubygems-integration (>= 1.17.1~), libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libgmp10 (>= 2:6.3.0+dfsg), libruby3.2 (>= 3.2.0~preview1), zlib1g (>= 1:1.1.4)",
         "Recommends": "fonts-lato, libjs-jquery",
         "Homepage": "https://www.ruby-lang.org/",
-        "Download-Size": "50.7 kB",
+        "Download-Size": "50.9 kB",
         "APT-Sources": "http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages",
         "Description": "Interpreter of object-oriented scripting language Ruby"
     },
     "list": [
-        "ruby3.2/noble-updates,noble-security 3.2.3-1ubuntu0.24.04.8 amd64",
+        "ruby3.2/noble-updates,noble-security 3.2.3-1ubuntu0.24.04.9 amd64",
         "ruby3.2/noble 3.2.3-1build3 amd64"
     ],
     "changelog": [
+        "ruby3.2 (3.2.3-1ubuntu0.24.04.9) noble-security; urgency=medium",
         "ruby3.2 (3.2.3-1ubuntu0.24.04.8) noble-security; urgency=medium",
         "ruby3.2 (3.2.3-1ubuntu0.24.04.7) noble-security; urgency=medium",
         "ruby3.2 (3.2.3-1ubuntu0.24.04.6) noble-security; urgency=medium",
@@ -134,6 +135,7 @@
         "ruby2.0 (2.0.0.247-1) unstable; urgency=low"
     ],
     "publishinghistory": [
+        "3.2.3-1ubuntu0.24.04.9",
         "3.2.3-1ubuntu0.24.04.8",
         "3.2.3-1ubuntu0.24.04.7",
         "3.2.3-1ubuntu0.24.04.6",

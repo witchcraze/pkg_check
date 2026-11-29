@@ -1,11 +1,11 @@
 {
     "info": {
         "Name": "python3.12",
-        "Version": "3.12.15",
+        "Version": "3.12.16",
         "Release": "2.el8_10",
         "Architecture": "x86_64",
         "Size": "32 k",
-        "Source": "python3.12-3.12.15-2.el8_10.src.rpm",
+        "Source": "python3.12-3.12.16-2.el8_10.src.rpm",
         "Repository": "rhel-8-for-x86_64-appstream-rpms",
         "Summary": "Version 3.12 of the Python interpreter",
         "URL": "https://www.python.org/",
@@ -29,6 +29,7 @@
         "python3.12.x86_64                                     3.12.13-3.el8_10                                      rhel-8-for-x86_64-appstream-rpms",
         "python3.12.x86_64                                     3.12.14-1.el8_10                                      rhel-8-for-x86_64-appstream-rpms",
         "python3.12.x86_64                                     3.12.14-2.el8_10                                      rhel-8-for-x86_64-appstream-rpms",
-        "python3.12.x86_64                                     3.12.15-2.el8_10                                      rhel-8-for-x86_64-appstream-rpms"
+        "python3.12.x86_64                                     3.12.15-2.el8_10                                      rhel-8-for-x86_64-appstream-rpms",
+        "python3.12.x86_64                                     3.12.16-2.el8_10                                      rhel-8-for-x86_64-appstream-rpms"
     ]
 }

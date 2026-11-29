@@ -3,10 +3,10 @@
         "Name": "nginx",
         "Epoch": "1",
         "Version": "1.24.0",
-        "Release": "7.module_el9+1340+77d2f868",
+        "Release": "10.module_el9+1462+f1a80f8d",
         "Architecture": "x86_64",
         "Size": "33 k",
-        "Source": "nginx-1.24.0-7.module_el9+1340+77d2f868.src.rpm",
+        "Source": "nginx-1.24.0-10.module_el9+1462+f1a80f8d.src.rpm",
         "Repository": "appstream",
         "Summary": "A high performance web server and reverse proxy server",
         "URL": "https://nginx.org",
@@ -14,8 +14,9 @@
         "Description": "Nginx is a web server and a reverse proxy server for HTTP, SMTP, POP3 and"
     },
     "list": [
-        "nginx.x86_64            1:1.24.0-1.module_el9+833+e1ad0c2b             appstream",
-        "nginx.x86_64            1:1.24.0-4.module_el9+1087+9adf8b0f            appstream",
-        "nginx.x86_64            1:1.24.0-7.module_el9+1340+77d2f868            appstream"
+        "nginx.x86_64           1:1.24.0-1.module_el9+833+e1ad0c2b              appstream",
+        "nginx.x86_64           1:1.24.0-4.module_el9+1087+9adf8b0f             appstream",
+        "nginx.x86_64           1:1.24.0-7.module_el9+1340+77d2f868             appstream",
+        "nginx.x86_64           1:1.24.0-10.module_el9+1462+f1a80f8d            appstream"
     ]
 }

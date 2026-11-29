@@ -1,11 +1,11 @@
 {
     "info": {
         "Name": "php",
-        "Version": "8.3.36",
-        "Release": "1.module+el9.8.0+40396+4e680bb7",
+        "Version": "8.3.37",
+        "Release": "1.module+el9.9.0+40496+4cbfb9f5",
         "Architecture": "x86_64",
-        "Size": "8.1 k",
-        "Source": "php-8.3.36-1.module+el9.8.0+40396+4e680bb7.src.rpm",
+        "Size": "8.2 k",
+        "Source": "php-8.3.37-1.module+el9.9.0+40496+4cbfb9f5.src.rpm",
         "Repository": "appstream",
         "Summary": "PHP scripting language for creating dynamic web sites",
         "URL": "http://www.php.net/",
@@ -13,14 +13,17 @@
         "Description": "PHP is an HTML-embedded scripting language. PHP attempts to make it"
     },
     "list": [
-        "php.x86_64                   8.3.19-1.module+el9.6.0+32042+808943ae                   dl.rockylinux.org_vault_rocky_9.6_AppStream_x86_64_os_",
-        "php.x86_64                   8.3.19-1.module+el9.7.0+40005+715283ec                   dl.rockylinux.org_vault_rocky_9.7_AppStream_x86_64_os_",
-        "php.x86_64                   8.3.26-1.module+el9.7.0+40049+21bbec6b                   dl.rockylinux.org_vault_rocky_9.7_AppStream_x86_64_os_",
-        "php.x86_64                   8.3.29-1.module+el9.7.0+40074+b1038bdd                   dl.rockylinux.org_vault_rocky_9.7_AppStream_x86_64_os_",
-        "php.x86_64                   8.3.29-1.module+el9.7.0+40074+b1038bdd                   appstream",
-        "php.x86_64                   8.3.31-2.module+el9.8.0+40202+ce8fade8                   appstream",
-        "php.x86_64                   8.3.32-1.module+el9.8.0+40268+95fe8e53                   appstream",
-        "php.x86_64                   8.3.33-1.module+el9.8.0+40285+1bc4c2b4                   appstream",
-        "php.x86_64                   8.3.36-1.module+el9.8.0+40396+4e680bb7                   appstream"
+        "php.x86_64                 8.3.19-1.module+el9.6.0+32042+808943ae                     dl.rockylinux.org_vault_rocky_9.6_AppStream_x86_64_os_",
+        "php.x86_64                 8.3.19-1.module+el9.7.0+40005+715283ec                     dl.rockylinux.org_vault_rocky_9.7_AppStream_x86_64_os_",
+        "php.x86_64                 8.3.26-1.module+el9.7.0+40049+21bbec6b                     dl.rockylinux.org_vault_rocky_9.7_AppStream_x86_64_os_",
+        "php.x86_64                 8.3.29-1.module+el9.7.0+40074+b1038bdd                     dl.rockylinux.org_vault_rocky_9.7_AppStream_x86_64_os_",
+        "php.x86_64                 8.3.29-1.module+el9.7.0+40074+b1038bdd                     dl.rockylinux.org_vault_rocky_9.8_AppStream_x86_64_os_",
+        "php.x86_64                 8.3.31-2.module+el9.8.0+40202+ce8fade8                     dl.rockylinux.org_vault_rocky_9.8_AppStream_x86_64_os_",
+        "php.x86_64                 8.3.32-1.module+el9.8.0+40268+95fe8e53                     dl.rockylinux.org_vault_rocky_9.8_AppStream_x86_64_os_",
+        "php.x86_64                 8.3.33-1.module+el9.8.0+40285+1bc4c2b4                     dl.rockylinux.org_vault_rocky_9.8_AppStream_x86_64_os_",
+        "php.x86_64                 8.3.36-1.module+el9.8.0+40396+4e680bb7                     dl.rockylinux.org_vault_rocky_9.8_AppStream_x86_64_os_",
+        "php.x86_64                 8.3.36-1.module+el9.8.0+40396+4e680bb7                     appstream",
+        "php.x86_64                 8.3.36-1.module+el9.9.0+40475+972eba12.0.1                 appstream",
+        "php.x86_64                 8.3.37-1.module+el9.9.0+40496+4cbfb9f5                     appstream"
     ]
 }

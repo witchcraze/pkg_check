@@ -2,12 +2,12 @@
     "info": {
         "Name": "php",
         "Epoch": "0",
-        "Version": "8.5.12",
+        "Version": "8.5.13",
         "Release": "1.fc44",
         "Architecture": "x86_64",
         "Download size": "12.6 KiB",
         "Installed size": "0.0   B",
-        "Source": "php-8.5.12-1.fc44.src.rpm",
+        "Source": "php-8.5.13-1.fc44.src.rpm",
         "Repository": "updates",
         "Summary": "PHP scripting language for creating dynamic web sites",
         "URL": "http://www.php.net/",
@@ -17,6 +17,6 @@
     },
     "list": [
         "php.x86_64 8.5.4-1.fc44  fedora",
-        "php.x86_64 8.5.12-1.fc44 updates"
+        "php.x86_64 8.5.13-1.fc44 updates"
     ]
 }

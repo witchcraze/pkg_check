@@ -3,10 +3,10 @@
         "Name": "bind9.18",
         "Epoch": "32",
         "Version": "9.18.29",
-        "Release": "14.el9_8.12",
+        "Release": "29.el9_9.1",
         "Architecture": "x86_64",
         "Size": "519 k",
-        "Source": "bind9.18-9.18.29-14.el9_8.12.src.rpm",
+        "Source": "bind9.18-9.18.29-29.el9_9.1.src.rpm",
         "Repository": "appstream",
         "Summary": "The Berkeley Internet Name Domain (BIND) DNS (Domain Name System) server",
         "URL": "https://www.isc.org/downloads/bind/",
@@ -20,12 +20,13 @@
         "bind9.18.x86_64                        32:9.18.29-4.el9_6                             dl.rockylinux.org_vault_rocky_9.6_AppStream_x86_64_os_",
         "bind9.18.x86_64                        32:9.18.29-5.el9_7.2                           dl.rockylinux.org_vault_rocky_9.7_AppStream_x86_64_os_",
         "bind9.18.x86_64                        32:9.18.29-5.el9_7.4                           dl.rockylinux.org_vault_rocky_9.7_AppStream_x86_64_os_",
-        "bind9.18.x86_64                        32:9.18.29-14.el9_8.1                          appstream",
-        "bind9.18.x86_64                        32:9.18.29-14.el9_8.2                          appstream",
-        "bind9.18.x86_64                        32:9.18.29-14.el9_8.8                          appstream",
-        "bind9.18.x86_64                        32:9.18.29-14.el9_8.9                          appstream",
-        "bind9.18.x86_64                        32:9.18.29-14.el9_8.10                         appstream",
-        "bind9.18.x86_64                        32:9.18.29-14.el9_8.11                         appstream",
-        "bind9.18.x86_64                        32:9.18.29-14.el9_8.12                         appstream"
+        "bind9.18.x86_64                        32:9.18.29-14.el9_8.1                          dl.rockylinux.org_vault_rocky_9.8_AppStream_x86_64_os_",
+        "bind9.18.x86_64                        32:9.18.29-14.el9_8.2                          dl.rockylinux.org_vault_rocky_9.8_AppStream_x86_64_os_",
+        "bind9.18.x86_64                        32:9.18.29-14.el9_8.8                          dl.rockylinux.org_vault_rocky_9.8_AppStream_x86_64_os_",
+        "bind9.18.x86_64                        32:9.18.29-14.el9_8.9                          dl.rockylinux.org_vault_rocky_9.8_AppStream_x86_64_os_",
+        "bind9.18.x86_64                        32:9.18.29-14.el9_8.10                         dl.rockylinux.org_vault_rocky_9.8_AppStream_x86_64_os_",
+        "bind9.18.x86_64                        32:9.18.29-14.el9_8.11                         dl.rockylinux.org_vault_rocky_9.8_AppStream_x86_64_os_",
+        "bind9.18.x86_64                        32:9.18.29-14.el9_8.12                         dl.rockylinux.org_vault_rocky_9.8_AppStream_x86_64_os_",
+        "bind9.18.x86_64                        32:9.18.29-29.el9_9.1                          appstream"
     ]
 }

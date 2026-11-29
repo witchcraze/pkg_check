@@ -3,10 +3,10 @@
         "Name": "nodejs",
         "Epoch": "1",
         "Version": "24.22.1",
-        "Release": "1.module+el8.10.0+25218+d9e131cb",
+        "Release": "2.module+el8.10.0+25293+7b33a103",
         "Architecture": "x86_64",
         "Size": "71 k",
-        "Source": "nodejs-24.22.1-1.module+el8.10.0+25218+d9e131cb.src.rpm",
+        "Source": "nodejs-24.22.1-2.module+el8.10.0+25293+7b33a103.src.rpm",
         "Repository": "rhel-8-for-x86_64-appstream-rpms",
         "Summary": "JavaScript runtime",
         "URL": "https://nodejs.org",
@@ -23,6 +23,7 @@
         "nodejs.x86_64                          1:24.18.0-3.module+el8.10.0+24639+56878497                           rhel-8-for-x86_64-appstream-rpms",
         "nodejs.x86_64                          1:24.19.0-1.module+el8.10.0+24711+b610b202                           rhel-8-for-x86_64-appstream-rpms",
         "nodejs.x86_64                          1:24.21.0-1.module+el8.10.0+24927+ed3d907a                           rhel-8-for-x86_64-appstream-rpms",
-        "nodejs.x86_64                          1:24.22.1-1.module+el8.10.0+25218+d9e131cb                           rhel-8-for-x86_64-appstream-rpms"
+        "nodejs.x86_64                          1:24.22.1-1.module+el8.10.0+25218+d9e131cb                           rhel-8-for-x86_64-appstream-rpms",
+        "nodejs.x86_64                          1:24.22.1-2.module+el8.10.0+25293+7b33a103                           rhel-8-for-x86_64-appstream-rpms"
     ]
 }

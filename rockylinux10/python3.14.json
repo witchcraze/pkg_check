@@ -1,11 +1,11 @@
 {
     "info": {
         "Name": "python3.14",
-        "Version": "3.14.8",
-        "Release": "1.el10_2",
+        "Version": "3.14.10",
+        "Release": "1.el10_3",
         "Architecture": "x86_64",
         "Size": "29 k",
-        "Source": "python3.14-3.14.8-1.el10_2.src.rpm",
+        "Source": "python3.14-3.14.10-1.el10_3.src.rpm",
         "Repository": "appstream",
         "Summary": "Version 3.14 of the Python interpreter",
         "URL": "https://www.python.org/",
@@ -13,10 +13,12 @@
         "Description": "Python 3.14 is an accessible, high-level, dynamically typed, interpreted"
     },
     "list": [
-        "python3.14.x86_64                                                3.14.4-2.el10_2                                                   appstream",
-        "python3.14.x86_64                                                3.14.5-1.el10_2                                                   appstream",
-        "python3.14.x86_64                                                3.14.5-1.el10_2.1                                                 appstream",
-        "python3.14.x86_64                                                3.14.7-2.el10_2                                                   appstream",
-        "python3.14.x86_64                                                3.14.8-1.el10_2                                                   appstream"
+        "python3.14.x86_64                         3.14.4-2.el10_2                            dl.rockylinux.org_vault_rocky_10.2_AppStream_x86_64_os_",
+        "python3.14.x86_64                         3.14.5-1.el10_2                            dl.rockylinux.org_vault_rocky_10.2_AppStream_x86_64_os_",
+        "python3.14.x86_64                         3.14.5-1.el10_2.1                          dl.rockylinux.org_vault_rocky_10.2_AppStream_x86_64_os_",
+        "python3.14.x86_64                         3.14.7-2.el10_2                            dl.rockylinux.org_vault_rocky_10.2_AppStream_x86_64_os_",
+        "python3.14.x86_64                         3.14.8-1.el10_2                            dl.rockylinux.org_vault_rocky_10.2_AppStream_x86_64_os_",
+        "python3.14.x86_64                         3.14.8-1.el10_2                            appstream",
+        "python3.14.x86_64                         3.14.10-1.el10_3                           appstream"
     ]
 }

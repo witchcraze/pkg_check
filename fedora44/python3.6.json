@@ -3,11 +3,11 @@
         "Name": "python3.6",
         "Epoch": "0",
         "Version": "3.6.15",
-        "Release": "58.fc44",
+        "Release": "60.fc44",
         "Architecture": "x86_64",
-        "Download size": "26.0 KiB",
+        "Download size": "25.6 KiB",
         "Installed size": "26.6 KiB",
-        "Source": "python3.6-3.6.15-58.fc44.src.rpm",
+        "Source": "python3.6-3.6.15-60.fc44.src.rpm",
         "Repository": "updates",
         "Summary": "Version 3.6 of the Python interpreter",
         "URL": "https://www.python.org/",
@@ -18,7 +18,7 @@
     "list": [
         "python3.6.i686   3.6.15-55.fc44 fedora",
         "python3.6.x86_64 3.6.15-55.fc44 fedora",
-        "python3.6.i686   3.6.15-58.fc44 updates",
-        "python3.6.x86_64 3.6.15-58.fc44 updates"
+        "python3.6.i686   3.6.15-60.fc44 updates",
+        "python3.6.x86_64 3.6.15-60.fc44 updates"
     ]
 }

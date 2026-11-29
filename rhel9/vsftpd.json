@@ -2,10 +2,10 @@
     "info": {
         "Name": "vsftpd",
         "Version": "3.0.5",
-        "Release": "8.el9",
+        "Release": "10.el9",
         "Architecture": "x86_64",
         "Size": "174 k",
-        "Source": "vsftpd-3.0.5-8.el9.src.rpm",
+        "Source": "vsftpd-3.0.5-10.el9.src.rpm",
         "Repository": "rhel-9-for-x86_64-appstream-rpms",
         "Summary": "Very Secure Ftp Daemon",
         "URL": "https://security.appspot.com/vsftpd.html",
@@ -18,6 +18,7 @@
         "vsftpd.x86_64                                        3.0.5-5.el9                                            rhel-9-for-x86_64-appstream-rpms",
         "vsftpd.x86_64                                        3.0.5-6.el9                                            rhel-9-for-x86_64-appstream-rpms",
         "vsftpd.x86_64                                        3.0.5-6.el9_7.2                                        rhel-9-for-x86_64-appstream-rpms",
-        "vsftpd.x86_64                                        3.0.5-8.el9                                            rhel-9-for-x86_64-appstream-rpms"
+        "vsftpd.x86_64                                        3.0.5-8.el9                                            rhel-9-for-x86_64-appstream-rpms",
+        "vsftpd.x86_64                                        3.0.5-10.el9                                           rhel-9-for-x86_64-appstream-rpms"
     ]
 }

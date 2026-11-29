@@ -1,10 +1,10 @@
 {
     "info": {
         "Name": "php",
-        "Version": "8.3.36",
-        "Release": "1.module+el9.8.0+91082+c865dc1a",
+        "Version": "8.4.27",
+        "Release": "1.module+el9.9.0+91126+f4f032cf",
         "Architecture": "src",
-        "Size": "12 M",
+        "Size": "13 M",
         "Source": "None",
         "Repository": "ol9_appstream",
         "Summary": "PHP scripting language for creating dynamic web sites",
@@ -50,6 +50,7 @@
         "php.src                                          8.2.32-1.module+el9.8.0+90965+26b10baf                                        ol9_appstream",
         "php.src                                          8.2.33-1.module+el9.8.0+91011+f8b4d4c5                                        ol9_appstream",
         "php.src                                          8.2.35-1.module+el9.8.0+91079+4ad1bd7f                                        ol9_appstream",
+        "php.src                                          8.2.36-1.module+el9.9.0+91144+6432c33b                                        ol9_appstream",
         "php.src                                          8.3.15-1.module+el9.6.0+90525+5083e899                                        ol9_appstream",
         "php.src                                          8.3.19-1.module+el9.6.0+90584+da8065b7                                        ol9_appstream",
         "php.src                                          8.3.26-1.module+el9.4.0+90734+c13c2ce3                                        ol9_appstream",
@@ -58,6 +59,9 @@
         "php.src                                          8.3.31-2.module+el9.8.0+90908+d0714450                                        ol9_appstream",
         "php.src                                          8.3.32-1.module+el9.8.0+90982+92b8b4c7                                        ol9_appstream",
         "php.src                                          8.3.33-1.module+el9.8.0+90999+cab3fe12                                        ol9_appstream",
-        "php.src                                          8.3.36-1.module+el9.8.0+91082+c865dc1a                                        ol9_appstream"
+        "php.src                                          8.3.36-1.module+el9.8.0+91082+c865dc1a                                        ol9_appstream",
+        "php.src                                          8.3.37-1.module+el9.9.0+91143+5768a75d                                        ol9_appstream",
+        "php.src                                          8.4.24-1.module+el9.9.0+91052+a6a262e6                                        ol9_appstream",
+        "php.src                                          8.4.27-1.module+el9.9.0+91126+f4f032cf                                        ol9_appstream"
     ]
 }

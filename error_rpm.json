@@ -403,6 +403,9 @@
             "gcc-toolset-15": [
                 "kojiPackages"
             ],
+            "gcc-toolset-16": [
+                "kojiPackages"
+            ],
             "gcc-toolset-9": [
                 "kojiPackages"
             ],
@@ -556,6 +559,9 @@
             "nodejs24": [
                 "kojiPackages"
             ],
+            "nodejs26": [
+                "kojiPackages"
+            ],
             "perl5.24": [
                 "kojiPackages"
             ],
@@ -642,6 +648,9 @@
             "dotnet-sdk-10.0": [
                 "kojiPackages"
             ],
+            "dotnet-sdk-11.0": [
+                "kojiPackages"
+            ],
             "dotnet-sdk-6.0": [
                 "kojiPackages"
             ],
@@ -667,6 +676,9 @@
                 "kojiPackages"
             ],
             "gcc-toolset-15": [
+                "kojiPackages"
+            ],
+            "gcc-toolset-16": [
                 "kojiPackages"
             ],
             "golang": [
@@ -789,6 +801,9 @@
             "nodejs24": [
                 "kojiPackages"
             ],
+            "nodejs26": [
+                "kojiPackages"
+            ],
             "php8.1": [
                 "kojiPackages"
             ],
@@ -796,6 +811,9 @@
                 "kojiPackages"
             ],
             "php8.3": [
+                "kojiPackages"
+            ],
+            "php8.4": [
                 "kojiPackages"
             ],
             "postgresql15": [
@@ -830,6 +848,9 @@
             "dotnet-sdk-10.0": [
                 "kojiPackages"
             ],
+            "dotnet-sdk-11.0": [
+                "kojiPackages"
+            ],
             "dotnet-sdk-8.0": [
                 "kojiPackages"
             ],
@@ -840,6 +861,9 @@
                 "kojiPackages"
             ],
             "gcc-toolset-15": [
+                "kojiPackages"
+            ],
+            "gcc-toolset-16": [
                 "kojiPackages"
             ],
             "golang": [
@@ -885,6 +909,9 @@
                 "kojiPackages"
             ],
             "nodejs24": [
+                "kojiPackages"
+            ],
+            "nodejs26": [
                 "kojiPackages"
             ],
             "openssl": [

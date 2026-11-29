@@ -3,10 +3,10 @@
         "Name": "squid",
         "Epoch": "7",
         "Version": "5.5",
-        "Release": "26.el9_8",
+        "Release": "27.el9_9.1",
         "Architecture": "x86_64",
         "Size": "3.3 M",
-        "Source": "squid-5.5-26.el9_8.src.rpm",
+        "Source": "squid-5.5-27.el9_9.1.src.rpm",
         "Repository": "appstream",
         "Summary": "The Squid proxy caching server",
         "URL": "http://www.squid-cache.org",
@@ -34,6 +34,7 @@
         "squid.x86_64                               7:5.5-22.el9_7.1                                repo.almalinux.org_vault_9.7_AppStream_x86_64_os_",
         "squid.x86_64                               7:5.5-22.el9_7.2                                repo.almalinux.org_vault_9.7_AppStream_x86_64_os_",
         "squid.x86_64                               7:5.5-22.el9_7.4                                repo.almalinux.org_vault_9.7_AppStream_x86_64_os_",
-        "squid.x86_64                               7:5.5-26.el9_8                                  appstream"
+        "squid.x86_64                               7:5.5-26.el9_8                                  repo.almalinux.org_vault_9.8_AppStream_x86_64_os_",
+        "squid.x86_64                               7:5.5-27.el9_9.1                                appstream"
     ]
 }

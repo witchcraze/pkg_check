@@ -2,13 +2,13 @@
     "info": {
         "Name": "python3",
         "Epoch": "0",
-        "Version": "3.15.0",
+        "Version": "3.15.2",
         "Release": "1.fc45",
         "Architecture": "x86_64",
-        "Download size": "27.5 KiB",
+        "Download size": "27.9 KiB",
         "Installed size": "28.7 KiB",
-        "Source": "python3.15-3.15.0-1.fc45.src.rpm",
-        "Repository": "fedora",
+        "Source": "python3.15-3.15.2-1.fc45.src.rpm",
+        "Repository": "updates",
         "Summary": "Python 3.15 interpreter",
         "URL": "https://www.python.org/",
         "License": "Python-2.0.1",
@@ -17,6 +17,8 @@
     },
     "list": [
         "python3.i686   3.15.0-1.fc45 fedora",
-        "python3.x86_64 3.15.0-1.fc45 fedora"
+        "python3.x86_64 3.15.0-1.fc45 fedora",
+        "python3.i686   3.15.2-1.fc45 updates",
+        "python3.x86_64 3.15.2-1.fc45 updates"
     ]
 }
