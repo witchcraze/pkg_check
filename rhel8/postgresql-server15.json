@@ -1,11 +1,11 @@
 {
     "info": {
         "Name": "postgresql-server",
-        "Version": "15.19",
-        "Release": "1.module+el8.10.0+24831+9c841e4e",
+        "Version": "15.20",
+        "Release": "1.module+el8.10.0+25456+87ef3d09",
         "Architecture": "x86_64",
-        "Size": "6.2 M",
-        "Source": "postgresql-15.19-1.module+el8.10.0+24831+9c841e4e.src.rpm",
+        "Size": "6.3 M",
+        "Source": "postgresql-15.20-1.module+el8.10.0+25456+87ef3d09.src.rpm",
         "Repository": "rhel-8-for-x86_64-appstream-rpms",
         "Summary": "The programs needed to create and run a PostgreSQL server",
         "URL": "http://www.postgresql.org/",
@@ -24,6 +24,7 @@
         "postgresql-server.x86_64                       15.15-1.module+el8.10.0+23782+2d6b2a31                       rhel-8-for-x86_64-appstream-rpms",
         "postgresql-server.x86_64                       15.17-1.module+el8.10.0+24043+d28c3b3f                       rhel-8-for-x86_64-appstream-rpms",
         "postgresql-server.x86_64                       15.18-1.module+el8.10.0+24361+29e043a0                       rhel-8-for-x86_64-appstream-rpms",
-        "postgresql-server.x86_64                       15.19-1.module+el8.10.0+24831+9c841e4e                       rhel-8-for-x86_64-appstream-rpms"
+        "postgresql-server.x86_64                       15.19-1.module+el8.10.0+24831+9c841e4e                       rhel-8-for-x86_64-appstream-rpms",
+        "postgresql-server.x86_64                       15.20-1.module+el8.10.0+25456+87ef3d09                       rhel-8-for-x86_64-appstream-rpms"
     ]
 }

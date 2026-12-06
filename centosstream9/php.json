@@ -2,10 +2,10 @@
     "info": {
         "Name": "php",
         "Version": "8.0.30",
-        "Release": "9.el9",
+        "Release": "10.el9",
         "Architecture": "x86_64",
-        "Size": "7.2 k",
-        "Source": "php-8.0.30-9.el9.src.rpm",
+        "Size": "8.4 k",
+        "Source": "php-8.0.30-10.el9.src.rpm",
         "Repository": "appstream",
         "Summary": "PHP scripting language for creating dynamic web sites",
         "URL": "http://www.php.net/",
@@ -13,10 +13,10 @@
         "Description": "PHP is an HTML-embedded scripting language. PHP attempts to make it"
     },
     "list": [
-        "php.x86_64                        8.0.30-5.el9                         appstream",
         "php.x86_64                        8.0.30-6.el9                         appstream",
         "php.x86_64                        8.0.30-7.el9                         appstream",
         "php.x86_64                        8.0.30-8.el9                         appstream",
-        "php.x86_64                        8.0.30-9.el9                         appstream"
+        "php.x86_64                        8.0.30-9.el9                         appstream",
+        "php.x86_64                        8.0.30-10.el9                        appstream"
     ]
 }

@@ -2,10 +2,10 @@
     "info": {
         "Name": "haproxy",
         "Version": "2.8.14",
-        "Release": "3.el9_8.2",
+        "Release": "4.el9_9.1",
         "Architecture": "x86_64",
         "Size": "2.6 M",
-        "Source": "haproxy-2.8.14-3.el9_8.2.src.rpm",
+        "Source": "haproxy-2.8.14-4.el9_9.1.src.rpm",
         "Repository": "ol9_appstream",
         "Summary": "HAProxy reverse proxy for high availability environments",
         "URL": "http://www.haproxy.org/",
@@ -36,6 +36,8 @@
         "haproxy.src                                                   2.8.14-3.el9                                                     ol9_appstream",
         "haproxy.x86_64                                                2.8.14-3.el9                                                     ol9_appstream",
         "haproxy.src                                                   2.8.14-3.el9_8.2                                                 ol9_appstream",
-        "haproxy.x86_64                                                2.8.14-3.el9_8.2                                                 ol9_appstream"
+        "haproxy.x86_64                                                2.8.14-3.el9_8.2                                                 ol9_appstream",
+        "haproxy.src                                                   2.8.14-4.el9_9.1                                                 ol9_appstream",
+        "haproxy.x86_64                                                2.8.14-4.el9_9.1                                                 ol9_appstream"
     ]
 }

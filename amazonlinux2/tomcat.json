@@ -2,7 +2,7 @@
     "info": {
         "Name": "tomcat",
         "Arch": "noarch",
-        "Version": "9.0.123",
+        "Version": "9.0.124",
         "Release": "1.amzn2.0.1",
         "Size": "92 k",
         "Repo": "amzn2extra-tomcat9/2/x86_64",
@@ -66,6 +66,7 @@
         "tomcat.noarch                                            9.0.120-1.amzn2.0.1                                              amzn2extra-tomcat9",
         "tomcat.noarch                                            9.0.121-1.amzn2.0.1                                              amzn2extra-tomcat9",
         "tomcat.noarch                                            9.0.122-1.amzn2.0.1                                              amzn2extra-tomcat9",
-        "tomcat.noarch                                            9.0.123-1.amzn2.0.1                                              amzn2extra-tomcat9"
+        "tomcat.noarch                                            9.0.123-1.amzn2.0.1                                              amzn2extra-tomcat9",
+        "tomcat.noarch                                            9.0.124-1.amzn2.0.1                                              amzn2extra-tomcat9"
     ]
 }

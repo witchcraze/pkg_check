@@ -2,10 +2,10 @@
     "info": {
         "Name": "postgresql",
         "Version": "12.22",
-        "Release": "12.module+el8.10.0+40365+aa239922",
+        "Release": "13.module+el8.10.0+40528+f549eb63",
         "Architecture": "x86_64",
         "Size": "1.5 M",
-        "Source": "postgresql-12.22-12.module+el8.10.0+40365+aa239922.src.rpm",
+        "Source": "postgresql-12.22-13.module+el8.10.0+40528+f549eb63.src.rpm",
         "Repository": "appstream",
         "Summary": "PostgreSQL client programs",
         "URL": "http://www.postgresql.org/",
@@ -36,6 +36,7 @@
         "postgresql.x86_64               12.22-7.module+el8.10.0+40221+63654815                appstream",
         "postgresql.x86_64               12.22-9.module+el8.10.0+40272+1a01806b                appstream",
         "postgresql.x86_64               12.22-10.module+el8.10.0+40333+409bd81c               appstream",
-        "postgresql.x86_64               12.22-12.module+el8.10.0+40365+aa239922               appstream"
+        "postgresql.x86_64               12.22-12.module+el8.10.0+40365+aa239922               appstream",
+        "postgresql.x86_64               12.22-13.module+el8.10.0+40528+f549eb63               appstream"
     ]
 }

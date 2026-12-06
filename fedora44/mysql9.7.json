@@ -2,12 +2,12 @@
     "info": {
         "Name": "mysql9.7",
         "Epoch": "0",
-        "Version": "9.7.4",
-        "Release": "3.fc44",
+        "Version": "9.7.4.1",
+        "Release": "1.fc44",
         "Architecture": "x86_64",
         "Download size": "2.4 MiB",
         "Installed size": "52.0 MiB",
-        "Source": "mysql9.7-9.7.4-3.fc44.src.rpm",
+        "Source": "mysql9.7-9.7.4.1-1.fc44.src.rpm",
         "Repository": "updates",
         "Summary": "MySQL client programs and shared libraries",
         "URL": "http://www.mysql.com",
@@ -16,6 +16,6 @@
         "Vendor": "Fedora Project"
     },
     "list": [
-        "mysql9.7.x86_64 9.7.4-3.fc44 updates"
+        "mysql9.7.x86_64 9.7.4.1-1.fc44 updates"
     ]
 }

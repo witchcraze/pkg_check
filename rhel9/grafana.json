@@ -2,10 +2,10 @@
     "info": {
         "Name": "grafana",
         "Version": "10.2.6",
-        "Release": "24.el9_9.12",
+        "Release": "24.el9_9.13",
         "Architecture": "x86_64",
         "Size": "114 M",
-        "Source": "grafana-10.2.6-24.el9_9.12.src.rpm",
+        "Source": "grafana-10.2.6-24.el9_9.13.src.rpm",
         "Repository": "rhel-9-for-x86_64-appstream-rpms",
         "Summary": "Metrics dashboard and graph editor",
         "URL": "https://grafana.org",
@@ -53,6 +53,7 @@
         "grafana.x86_64                                      10.2.6-24.el9_9.6                                       rhel-9-for-x86_64-appstream-rpms",
         "grafana.x86_64                                      10.2.6-24.el9_9.8                                       rhel-9-for-x86_64-appstream-rpms",
         "grafana.x86_64                                      10.2.6-24.el9_9.9                                       rhel-9-for-x86_64-appstream-rpms",
-        "grafana.x86_64                                      10.2.6-24.el9_9.12                                      rhel-9-for-x86_64-appstream-rpms"
+        "grafana.x86_64                                      10.2.6-24.el9_9.12                                      rhel-9-for-x86_64-appstream-rpms",
+        "grafana.x86_64                                      10.2.6-24.el9_9.13                                      rhel-9-for-x86_64-appstream-rpms"
     ]
 }

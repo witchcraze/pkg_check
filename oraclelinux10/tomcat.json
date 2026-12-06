@@ -2,10 +2,10 @@
     "info": {
         "Name": "tomcat",
         "Epoch": "1",
-        "Version": "10.1.49",
-        "Release": "5.el10_2",
+        "Version": "10.1.61",
+        "Release": "1.el10_3",
         "Architecture": "src",
-        "Size": "10 M",
+        "Size": "7.5 M",
         "Source": "None",
         "Repository": "ol10_appstream",
         "Summary": "Apache Servlet/JSP Engine, RI for Servlet 6.0/JSP 3.1 API",
@@ -31,6 +31,8 @@
         "tomcat.noarch                                              1:10.1.49-4.el10_2                                                 ol10_appstream",
         "tomcat.src                                                 1:10.1.49-4.el10_2                                                 ol10_appstream",
         "tomcat.noarch                                              1:10.1.49-5.el10_2                                                 ol10_appstream",
-        "tomcat.src                                                 1:10.1.49-5.el10_2                                                 ol10_appstream"
+        "tomcat.src                                                 1:10.1.49-5.el10_2                                                 ol10_appstream",
+        "tomcat.noarch                                              1:10.1.61-1.el10_3                                                 ol10_appstream",
+        "tomcat.src                                                 1:10.1.61-1.el10_3                                                 ol10_appstream"
     ]
 }

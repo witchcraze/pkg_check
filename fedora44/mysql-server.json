@@ -2,12 +2,12 @@
     "info": {
         "Name": "mysql-server",
         "Epoch": "0",
-        "Version": "8.4.13",
-        "Release": "2.fc44",
+        "Version": "8.4.13.1",
+        "Release": "1.fc44",
         "Architecture": "x86_64",
         "Download size": "19.2 MiB",
         "Installed size": "114.6 MiB",
-        "Source": "mysql8.4-8.4.13-2.fc44.src.rpm",
+        "Source": "mysql8.4-8.4.13.1-1.fc44.src.rpm",
         "Repository": "updates",
         "Summary": "The MySQL server and related files",
         "URL": "http://www.mysql.com",
@@ -16,7 +16,7 @@
         "Vendor": "Fedora Project"
     },
     "list": [
-        "mysql-server.x86_64 8.4.8-2.fc44  fedora",
-        "mysql-server.x86_64 8.4.13-2.fc44 updates"
+        "mysql-server.x86_64 8.4.8-2.fc44    fedora",
+        "mysql-server.x86_64 8.4.13.1-1.fc44 updates"
     ]
 }

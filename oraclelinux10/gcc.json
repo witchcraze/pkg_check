@@ -2,10 +2,10 @@
     "info": {
         "Name": "gcc",
         "Version": "14.4.1",
-        "Release": "3.0.1.el10",
+        "Release": "5.0.1.el10_3",
         "Architecture": "x86_64",
         "Size": "38 M",
-        "Source": "gcc-14.4.1-3.0.1.el10.src.rpm",
+        "Source": "gcc-14.4.1-5.0.1.el10_3.src.rpm",
         "Repository": "ol10_appstream",
         "Summary": "Various compilers (C, C++, Objective-C, ...)",
         "URL": "http://gcc.gnu.org",
@@ -28,6 +28,9 @@
         "gcc.src                                                 14.4.1-3.0.1.el10                                                ol10_baseos_latest",
         "gcc.src                                                 14.4.1-3.0.1.el10                                                ol10_appstream",
         "gcc.src                                                 14.4.1-3.0.1.el10                                                ol10_u3_baseos_base",
-        "gcc.x86_64                                              14.4.1-3.0.1.el10                                                ol10_appstream"
+        "gcc.x86_64                                              14.4.1-3.0.1.el10                                                ol10_appstream",
+        "gcc.src                                                 14.4.1-5.0.1.el10_3                                              ol10_baseos_latest",
+        "gcc.src                                                 14.4.1-5.0.1.el10_3                                              ol10_appstream",
+        "gcc.x86_64                                              14.4.1-5.0.1.el10_3                                              ol10_appstream"
     ]
 }

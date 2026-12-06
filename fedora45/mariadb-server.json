@@ -2,13 +2,13 @@
     "info": {
         "Name": "mariadb-server",
         "Epoch": "3",
-        "Version": "12.3.2",
-        "Release": "101.fc45",
+        "Version": "12.3.4",
+        "Release": "4.fc45",
         "Architecture": "x86_64",
-        "Download size": "12.1 MiB",
-        "Installed size": "80.4 MiB",
-        "Source": "mariadb12.3-12.3.2-101.fc45.src.rpm",
-        "Repository": "fedora",
+        "Download size": "12.3 MiB",
+        "Installed size": "81.5 MiB",
+        "Source": "mariadb12.3-12.3.4-4.fc45.src.rpm",
+        "Repository": "updates",
         "Summary": "MariaDB server and related files",
         "URL": "https://mariadb.org",
         "License": "( GPL-2.0-only OR Apache-2.0 ) AND ( GPL-2.0-or-later OR Apache-2.0 ) AND BSD-2-Clause AND BSD-3-Clause AND CC-BY-4.0 AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-or-later AND ( GPL-3.0-or-later WITH Bison-exception-2.2 ) AND LGPL-2.0-only AND LGPL-2.0-or-later AND LGPL-2.1-only AND LGPL-2.1-or-later AND OpenSSL AND MIT AND OFL-1.1 AND CC0-1.0 AND PHP-3.0 AND PHP-3.01 AND zlib AND dtoa AND FSFAP AND blessing AND Info-ZIP AND Boehm-GC",
@@ -16,6 +16,7 @@
         "Vendor": "Fedora Project"
     },
     "list": [
-        "mariadb-server.x86_64 3:12.3.2-101.fc45 fedora"
+        "mariadb-server.x86_64 3:12.3.2-101.fc45 fedora",
+        "mariadb-server.x86_64 3:12.3.4-4.fc45   updates"
     ]
 }

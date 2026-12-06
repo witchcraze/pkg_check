@@ -2,10 +2,10 @@
     "info": {
         "Name": "postgresql-server",
         "Version": "12.22",
-        "Release": "12.module+el8.10.0+91045+f9258fff",
+        "Release": "13.module+el8.10.0+91175+f29b498c",
         "Architecture": "x86_64",
         "Size": "5.6 M",
-        "Source": "postgresql-12.22-12.module+el8.10.0+91045+f9258fff.src.rpm",
+        "Source": "postgresql-12.22-13.module+el8.10.0+91175+f29b498c.src.rpm",
         "Repository": "ol8_appstream",
         "Summary": "The programs needed to create and run a PostgreSQL server",
         "URL": "http://www.postgresql.org/",
@@ -32,6 +32,7 @@
         "postgresql-server.x86_64                              12.22-6.0.1.module+el8.10.0+90836+a10460a5                               ol8_appstream",
         "postgresql-server.x86_64                              12.22-6.0.1.module+el8.10.0+90932+f6d78e3c                               ol8_appstream",
         "postgresql-server.x86_64                              12.22-10.0.1.module+el8.10.0+91042+87bee92d                              ol8_appstream",
-        "postgresql-server.x86_64                              12.22-12.module+el8.10.0+91045+f9258fff                                  ol8_appstream"
+        "postgresql-server.x86_64                              12.22-12.module+el8.10.0+91045+f9258fff                                  ol8_appstream",
+        "postgresql-server.x86_64                              12.22-13.module+el8.10.0+91175+f29b498c                                  ol8_appstream"
     ]
 }

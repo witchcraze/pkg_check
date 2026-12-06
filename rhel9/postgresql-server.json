@@ -2,10 +2,10 @@
     "info": {
         "Name": "postgresql-server",
         "Version": "13.23",
-        "Release": "9.el9_9",
+        "Release": "11.el9_9",
         "Architecture": "x86_64",
         "Size": "5.8 M",
-        "Source": "postgresql-13.23-9.el9_9.src.rpm",
+        "Source": "postgresql-13.23-11.el9_9.src.rpm",
         "Repository": "rhel-9-for-x86_64-appstream-rpms",
         "Summary": "The programs needed to create and run a PostgreSQL server",
         "URL": "http://www.postgresql.org/",
@@ -29,6 +29,7 @@
         "postgresql-server.x86_64                                   13.23-3.el9_8                                    rhel-9-for-x86_64-appstream-rpms",
         "postgresql-server.x86_64                                   13.23-5.el9_8                                    rhel-9-for-x86_64-appstream-rpms",
         "postgresql-server.x86_64                                   13.23-6.el9_8                                    rhel-9-for-x86_64-appstream-rpms",
-        "postgresql-server.x86_64                                   13.23-9.el9_9                                    rhel-9-for-x86_64-appstream-rpms"
+        "postgresql-server.x86_64                                   13.23-9.el9_9                                    rhel-9-for-x86_64-appstream-rpms",
+        "postgresql-server.x86_64                                   13.23-11.el9_9                                   rhel-9-for-x86_64-appstream-rpms"
     ]
 }

@@ -1,11 +1,11 @@
 {
     "info": {
         "Name": "postgresql-server",
-        "Version": "16.15",
-        "Release": "2.el10_3",
+        "Version": "16.16",
+        "Release": "1.el10_3",
         "Architecture": "x86_64",
         "Size": "7.1 M",
-        "Source": "postgresql16-16.15-2.el10_3.src.rpm",
+        "Source": "postgresql16-16.16-1.el10_3.src.rpm",
         "Repository": "rhel-10-for-x86_64-appstream-rpms",
         "Summary": "The programs needed to create and run a PostgreSQL server",
         "URL": "http://www.postgresql.org/",
@@ -22,6 +22,7 @@
         "postgresql-server.x86_64                                  16.13-1.el10_2                                   rhel-10-for-x86_64-appstream-rpms",
         "postgresql-server.x86_64                                  16.14-1.el10_2                                   rhel-10-for-x86_64-appstream-rpms",
         "postgresql-server.x86_64                                  16.15-1.el10_2                                   rhel-10-for-x86_64-appstream-rpms",
-        "postgresql-server.x86_64                                  16.15-2.el10_3                                   rhel-10-for-x86_64-appstream-rpms"
+        "postgresql-server.x86_64                                  16.15-2.el10_3                                   rhel-10-for-x86_64-appstream-rpms",
+        "postgresql-server.x86_64                                  16.16-1.el10_3                                   rhel-10-for-x86_64-appstream-rpms"
     ]
 }

@@ -2,19 +2,19 @@
     "info": {
         "Name": "python3",
         "Version": "3.12.16",
-        "Release": "2.el10_3",
+        "Release": "3.el10_3",
         "Architecture": "x86_64",
         "Size": "31 k",
-        "Source": "python3.12-3.12.16-2.el10_3.src.rpm",
+        "Source": "python3.12-3.12.16-3.el10_3.src.rpm",
         "Repository": "@System",
-        "From repo": "dc7f4d5e964c4d67b4642fa3f390ce56",
+        "From repo": "baseos",
         "Summary": "Python 3.12 interpreter",
         "URL": "https://www.python.org/",
         "License": "Python-2.0.1",
         "Description": "Python 3.12 is an accessible, high-level, dynamically typed, interpreted"
     },
     "list": [
-        "python3.x86_64                            3.12.16-2.el10_3                              @dc7f4d5e964c4d67b4642fa3f390ce56",
+        "python3.x86_64                            3.12.16-3.el10_3                              @baseos",
         "python3.x86_64                            3.12.9-2.el10_0                               dl.rockylinux.org_vault_rocky_10.0_BaseOS_x86_64_os_",
         "python3.x86_64                            3.12.9-2.el10_0.1                             dl.rockylinux.org_vault_rocky_10.0_BaseOS_x86_64_os_",
         "python3.x86_64                            3.12.9-2.el10_0.2                             dl.rockylinux.org_vault_rocky_10.0_BaseOS_x86_64_os_",
@@ -31,6 +31,7 @@
         "python3.x86_64                            3.12.13-2.el10_2.1                            dl.rockylinux.org_vault_rocky_10.2_BaseOS_x86_64_os_",
         "python3.x86_64                            3.12.14-1.el10_2                              dl.rockylinux.org_vault_rocky_10.2_BaseOS_x86_64_os_",
         "python3.x86_64                            3.12.15-1.el10_2                              dl.rockylinux.org_vault_rocky_10.2_BaseOS_x86_64_os_",
-        "python3.x86_64                            3.12.16-2.el10_3                              baseos"
+        "python3.x86_64                            3.12.16-2.el10_3                              baseos",
+        "python3.x86_64                            3.12.16-3.el10_3                              baseos"
     ]
 }

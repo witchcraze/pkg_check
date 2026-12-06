@@ -1,11 +1,11 @@
 {
     "info": {
         "Name": "postgresql-server",
-        "Version": "15.19",
-        "Release": "1.module_el8.10.0+4287+eeacefcc",
+        "Version": "15.20",
+        "Release": "1.module_el8.10.0+4403+f7369de9",
         "Architecture": "x86_64",
-        "Size": "6.2 M",
-        "Source": "postgresql-15.19-1.module_el8.10.0+4287+eeacefcc.src.rpm",
+        "Size": "6.3 M",
+        "Source": "postgresql-15.20-1.module_el8.10.0+4403+f7369de9.src.rpm",
         "Repository": "appstream",
         "Summary": "The programs needed to create and run a PostgreSQL server",
         "URL": "http://www.postgresql.org/",
@@ -27,6 +27,7 @@
         "postgresql-server.x86_64            15.15-1.module_el8.10.0+4098+1f4e965c                  appstream",
         "postgresql-server.x86_64            15.17-1.module_el8.10.0+4127+dc6e3c5c                  appstream",
         "postgresql-server.x86_64            15.18-1.module_el8.10.0+4195+4569d728                  appstream",
-        "postgresql-server.x86_64            15.19-1.module_el8.10.0+4287+eeacefcc                  appstream"
+        "postgresql-server.x86_64            15.19-1.module_el8.10.0+4287+eeacefcc                  appstream",
+        "postgresql-server.x86_64            15.20-1.module_el8.10.0+4403+f7369de9                  appstream"
     ]
 }

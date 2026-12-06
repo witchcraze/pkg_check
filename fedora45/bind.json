@@ -3,11 +3,11 @@
         "Name": "bind",
         "Epoch": "32",
         "Version": "9.18.51^git20261102.973d8646",
-        "Release": "1.fc45",
+        "Release": "43.fc45",
         "Architecture": "x86_64",
-        "Download size": "342.9 KiB",
-        "Installed size": "894.8 KiB",
-        "Source": "bind-9.18.51^git20261102.973d8646-1.fc45.src.rpm",
+        "Download size": "340.7 KiB",
+        "Installed size": "892.1 KiB",
+        "Source": "bind-9.18.51^git20261102.973d8646-43.fc45.src.rpm",
         "Repository": "updates",
         "Summary": "The Berkeley Internet Name Domain (BIND) DNS (Domain Name System) server",
         "URL": "https://www.isc.org/downloads/bind/",
@@ -16,7 +16,7 @@
         "Vendor": "Fedora Project"
     },
     "list": [
-        "bind.x86_64 32:9.18.50-35.fc45                     fedora",
-        "bind.x86_64 32:9.18.51^git20261102.973d8646-1.fc45 updates"
+        "bind.x86_64 32:9.18.50-35.fc45                      fedora",
+        "bind.x86_64 32:9.18.51^git20261102.973d8646-43.fc45 updates"
     ]
 }

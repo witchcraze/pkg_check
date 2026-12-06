@@ -2,11 +2,11 @@
     "info": {
         "Name": "nodejs24",
         "Epoch": "1",
-        "Version": "24.21.0",
-        "Release": "1.0.2.el10_2",
+        "Version": "24.22.3",
+        "Release": "1.el10_3",
         "Architecture": "x86_64",
-        "Size": "78 k",
-        "Source": "nodejs24-24.21.0-1.0.2.el10_2.src.rpm",
+        "Size": "79 k",
+        "Source": "nodejs24-24.22.3-1.el10_3.src.rpm",
         "Repository": "ol10_appstream",
         "Summary": "JavaScript runtime",
         "URL": "https://nodejs.org",
@@ -37,6 +37,10 @@
         "nodejs24.src                                               1:24.21.0-1.0.1.el10_2                                             ol10_appstream",
         "nodejs24.x86_64                                            1:24.21.0-1.0.1.el10_2                                             ol10_appstream",
         "nodejs24.src                                               1:24.21.0-1.0.2.el10_2                                             ol10_appstream",
-        "nodejs24.x86_64                                            1:24.21.0-1.0.2.el10_2                                             ol10_appstream"
+        "nodejs24.x86_64                                            1:24.21.0-1.0.2.el10_2                                             ol10_appstream",
+        "nodejs24.src                                               1:24.22.1-3.0.1.el10_2                                             ol10_appstream",
+        "nodejs24.x86_64                                            1:24.22.1-3.0.1.el10_2                                             ol10_appstream",
+        "nodejs24.src                                               1:24.22.3-1.el10_3                                                 ol10_appstream",
+        "nodejs24.x86_64                                            1:24.22.3-1.el10_3                                                 ol10_appstream"
     ]
 }

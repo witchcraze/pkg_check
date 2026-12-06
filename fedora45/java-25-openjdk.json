@@ -2,12 +2,12 @@
     "info": {
         "Name": "java-25-openjdk",
         "Epoch": "1",
-        "Version": "25.0.5.0.8",
-        "Release": "3.1.fc45",
+        "Version": "25.0.5.1.2",
+        "Release": "1.1.fc45",
         "Architecture": "x86_64",
-        "Download size": "373.7 KiB",
-        "Installed size": "960.5 KiB",
-        "Source": "java-25-openjdk-25.0.5.0.8-3.1.fc45.src.rpm",
+        "Download size": "374.0 KiB",
+        "Installed size": "961.0 KiB",
+        "Source": "java-25-openjdk-25.0.5.1.2-1.1.fc45.src.rpm",
         "Repository": "updates",
         "Summary": "OpenJDK 25 Runtime Environment",
         "URL": "http://openjdk.java.net/",
@@ -17,6 +17,6 @@
     },
     "list": [
         "java-25-openjdk.x86_64 1:25.0.4.1.1-1.1.fc45 fedora",
-        "java-25-openjdk.x86_64 1:25.0.5.0.8-3.1.fc45 updates"
+        "java-25-openjdk.x86_64 1:25.0.5.1.2-1.1.fc45 updates"
     ]
 }

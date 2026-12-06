@@ -58,10 +58,16 @@
             ]
         },
         "13": {
+            "nginx": [
+                "apt-get changelog"
+            ],
             "openjdk-21-jdk": [
                 "apt-get changelog"
             ],
             "openjdk-25-jdk": [
+                "apt-get changelog"
+            ],
+            "openssl": [
                 "apt-get changelog"
             ],
             "ruby3.3": [

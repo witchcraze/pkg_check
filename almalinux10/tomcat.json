@@ -2,12 +2,12 @@
     "info": {
         "Name": "tomcat",
         "Epoch": "1",
-        "Version": "10.1.49",
-        "Release": "5.el10_2.alma.1",
+        "Version": "10.1.61",
+        "Release": "1.el10_3.alma.1",
         "Architecture": "noarch",
-        "Size": "102 k",
-        "Source": "tomcat-10.1.49-5.el10_2.alma.1.src.rpm",
-        "Repository": "repo.almalinux.org_vault_10.2_AppStream_x86_64_os_",
+        "Size": "104 k",
+        "Source": "tomcat-10.1.61-1.el10_3.alma.1.src.rpm",
+        "Repository": "appstream",
         "Summary": "Apache Servlet/JSP Engine, RI for Servlet 6.0/JSP 3.1 API",
         "URL": "http://tomcat.apache.org/",
         "License": "Apache-2.0",
@@ -21,6 +21,7 @@
         "tomcat.noarch                         1:10.1.49-3.el10_2.alma.1                           repo.almalinux.org_vault_10.2_AppStream_x86_64_os_",
         "tomcat.noarch                         1:10.1.49-4.el10_2.alma.1                           repo.almalinux.org_vault_10.2_AppStream_x86_64_os_",
         "tomcat.noarch                         1:10.1.49-5.el10_2.alma.1                           appstream",
-        "tomcat.noarch                         1:10.1.49-5.el10_2.alma.1                           repo.almalinux.org_vault_10.2_AppStream_x86_64_os_"
+        "tomcat.noarch                         1:10.1.49-5.el10_2.alma.1                           repo.almalinux.org_vault_10.2_AppStream_x86_64_os_",
+        "tomcat.noarch                         1:10.1.61-1.el10_3.alma.1                           appstream"
     ]
 }
