@@ -1,7 +1,7 @@
 {
     "show": {
         "Package": "gcc-14",
-        "Version": "14.2.0-4ubuntu2~24.04.1",
+        "Version": "14.2.0-4ubuntu2~24.04.2",
         "Priority": "optional",
         "Section": "universe/devel",
         "Origin": "Ubuntu",
@@ -10,20 +10,22 @@
         "Bugs": "https://bugs.launchpad.net/ubuntu/+filebug",
         "Installed-Size": "622 kB",
         "Provides": "c-compiler",
-        "Depends": "gcc-14-x86-64-linux-gnu (= 14.2.0-4ubuntu2~24.04.1), gcc-14-base (= 14.2.0-4ubuntu2~24.04.1), cpp-14 (= 14.2.0-4ubuntu2~24.04.1), binutils (>= 2.39)",
+        "Depends": "gcc-14-x86-64-linux-gnu (= 14.2.0-4ubuntu2~24.04.2), gcc-14-base (= 14.2.0-4ubuntu2~24.04.2), cpp-14 (= 14.2.0-4ubuntu2~24.04.2), binutils (>= 2.39)",
         "Recommends": "libc6-dev (>= 2.13-0ubuntu6)",
         "Suggests": "gcc-14-multilib, gcc-14-doc (>= 14), gcc-14-locales (>= 14)",
         "Replaces": "cpp-14 (<< 7.1.1-8)",
         "Homepage": "http://gcc.gnu.org/",
         "Download-Size": "522 kB",
-        "APT-Sources": "http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages",
+        "APT-Sources": "http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages",
         "Description": "GNU C compiler"
     },
     "list": [
-        "gcc-14/noble-updates,noble-security 14.2.0-4ubuntu2~24.04.1 amd64",
+        "gcc-14/noble-security 14.2.0-4ubuntu2~24.04.2 amd64",
+        "gcc-14/noble-updates 14.2.0-4ubuntu2~24.04.1 amd64",
         "gcc-14/noble 14-20240412-0ubuntu1 amd64"
     ],
     "changelog": [
+        "gcc-14 (14.2.0-4ubuntu2~24.04.2) noble-security; urgency=medium",
         "gcc-14 (14.2.0-4ubuntu2~24.04.1) noble; urgency=medium",
         "gcc-14 (14.2.0-4ubuntu2~24.04) noble-proposed; urgency=medium",
         "gcc-14 (14.2.0-4ubuntu2) oracular; urgency=medium",
@@ -1315,6 +1317,7 @@
         "gcc (2.7.2.1-3) unstable; urgency=low"
     ],
     "publishinghistory": [
+        "14.2.0-4ubuntu2~24.04.2",
         "14.2.0-4ubuntu2~24.04.1",
         "14.2.0-4ubuntu2~24.04",
         "14-20240412-0ubuntu1",

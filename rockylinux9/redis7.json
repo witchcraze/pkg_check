@@ -1,12 +1,12 @@
 {
     "info": {
         "Name": "redis",
-        "Version": "7.2.16",
-        "Release": "1.module+el9.8.0+40315+e15874a8",
+        "Version": "7.2.17",
+        "Release": "1.module+el9.9.0+40531+da1c13d3",
         "Architecture": "x86_64",
         "Size": "1.6 M",
-        "Source": "redis-7.2.16-1.module+el9.8.0+40315+e15874a8.src.rpm",
-        "Repository": "dl.rockylinux.org_vault_rocky_9.8_AppStream_x86_64_os_",
+        "Source": "redis-7.2.17-1.module+el9.9.0+40531+da1c13d3.src.rpm",
+        "Repository": "appstream",
         "Summary": "A persistent key-value database",
         "URL": "https://redis.io",
         "License": "BSD-3-Clause AND BSD-2-Clause AND MIT AND BSL-1.0",
@@ -27,6 +27,7 @@
         "redis.x86_64                  7.2.11-2.module+el9.7.0+40085+98656c02                  dl.rockylinux.org_vault_rocky_9.8_AppStream_x86_64_os_",
         "redis.x86_64                  7.2.14-1.module+el9.8.0+40207+e2014501                  dl.rockylinux.org_vault_rocky_9.8_AppStream_x86_64_os_",
         "redis.x86_64                  7.2.16-1.module+el9.8.0+40315+e15874a8                  dl.rockylinux.org_vault_rocky_9.8_AppStream_x86_64_os_",
-        "redis.x86_64                  7.2.16-1.module+el9.8.0+40315+e15874a8                  appstream"
+        "redis.x86_64                  7.2.16-1.module+el9.8.0+40315+e15874a8                  appstream",
+        "redis.x86_64                  7.2.17-1.module+el9.9.0+40531+da1c13d3                  appstream"
     ]
 }

@@ -1,0 +1,18 @@
+{
+    "info": {
+        "Name": "postgresql19",
+        "Version": "19.0",
+        "Release": "1.amzn2023.0.1",
+        "Architecture": "x86_64",
+        "Size": "2.1 M",
+        "Source": "postgresql19-19.0-1.amzn2023.0.1.src.rpm",
+        "Repository": "amazonlinux",
+        "Summary": "PostgreSQL client programs",
+        "URL": "http://www.postgresql.org/",
+        "License": "PostgreSQL",
+        "Description": "PostgreSQL is an advanced Object-Relational database management system (DBMS)."
+    },
+    "list": [
+        "postgresql19.x86_64               19.0-1.amzn2023.0.1                amazonlinux"
+    ]
+}

@@ -2,12 +2,12 @@
     "info": {
         "Name": "nodejs22",
         "Epoch": "1",
-        "Version": "22.23.1",
-        "Release": "2.fc44",
+        "Version": "22.23.4",
+        "Release": "5.fc44",
         "Architecture": "x86_64",
-        "Download size": "70.8 KiB",
-        "Installed size": "304.5 KiB",
-        "Source": "nodejs22-22.23.1-2.fc44.src.rpm",
+        "Download size": "71.6 KiB",
+        "Installed size": "304.9 KiB",
+        "Source": "nodejs22-22.23.4-5.fc44.src.rpm",
         "Repository": "updates",
         "Summary": "JavaScript runtime",
         "URL": "https://nodejs.org",
@@ -18,7 +18,7 @@
     "list": [
         "nodejs22.i686   1:22.22.0-7.fc44 fedora",
         "nodejs22.x86_64 1:22.22.0-7.fc44 fedora",
-        "nodejs22.i686   1:22.23.1-2.fc44 updates",
-        "nodejs22.x86_64 1:22.23.1-2.fc44 updates"
+        "nodejs22.i686   1:22.23.4-5.fc44 updates",
+        "nodejs22.x86_64 1:22.23.4-5.fc44 updates"
     ]
 }

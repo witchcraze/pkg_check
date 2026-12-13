@@ -1,26 +1,27 @@
 {
     "show": {
         "Package": "varnish",
-        "Version": "5.2.1-1ubuntu0.1+esm1",
+        "Version": "5.2.1-1ubuntu0.1+esm2",
         "Priority": "optional",
         "Section": "web",
         "Maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
         "Original-Maintainer": "Varnish Package Maintainers <pkg-varnish-devel@lists.alioth.debian.org>",
-        "Installed-Size": "2062 kB",
+        "Installed-Size": "2067 kB",
         "Provides": "varnishabi-6.1, varnishabi-strict-67e562482",
         "Depends": "libc6 (>= 2.25), libedit2 (>= 2.11-20080614), libjemalloc1 (>= 2.1.1), libncurses5 (>= 6), libpcre3, libtinfo5 (>= 6), libvarnishapi1 (>= 5.2.0), adduser, gcc, libc6-dev | libc6.1-dev | libc-dev, lsb-base",
         "Suggests": "varnish-doc",
         "Replaces": "libvarnishapi1 (<< 3.0.0-5)",
-        "Download-Size": "708 kB",
+        "Download-Size": "709 kB",
         "APT-Sources": "https://esm.ubuntu.com/apps/ubuntu bionic-apps-security/main amd64 Packages",
         "Description": "state of the art, high-performance web accelerator"
     },
     "list": [
-        "varnish/bionic-apps-security 5.2.1-1ubuntu0.1+esm1 amd64",
+        "varnish/bionic-apps-security 5.2.1-1ubuntu0.1+esm2 amd64",
         "varnish/bionic-updates,bionic-security 5.2.1-1ubuntu0.1 amd64",
         "varnish/bionic 5.2.1-1 amd64"
     ],
     "changelog": [
+        "varnish (5.2.1-1ubuntu0.1+esm2) bionic-security; urgency=medium",
         "varnish (5.2.1-1ubuntu0.1+esm1) bionic-security; urgency=medium",
         "varnish (5.2.1-1ubuntu0.1) bionic-security; urgency=medium",
         "varnish (5.2.1-1) unstable; urgency=medium",
@@ -29,8 +30,7 @@
         "varnish (5.0.0-7) unstable; urgency=medium",
         "varnish (5.0.0-6) unstable; urgency=medium",
         "varnish (5.0.0-5) unstable; urgency=medium",
-        "varnish (5.0.0-4) unstable; urgency=medium",
-        "varnish (5.0.0-3) unstable; urgency=medium"
+        "varnish (5.0.0-4) unstable; urgency=medium"
     ],
     "publishinghistory": []
 }

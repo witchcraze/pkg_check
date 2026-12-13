@@ -1,15 +1,15 @@
 {
     "show": {
         "Package": "python3.10",
-        "Version": "3.10.12-1~22.04.18",
+        "Version": "3.10.12-1~22.04.19",
         "Priority": "important",
         "Section": "python",
         "Origin": "Ubuntu",
         "Maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
         "Original-Maintainer": "Matthias Klose <doko@debian.org>",
         "Bugs": "https://bugs.launchpad.net/ubuntu/+filebug",
-        "Installed-Size": "651 kB",
-        "Depends": "python3.10-minimal (= 3.10.12-1~22.04.18), libpython3.10-stdlib (= 3.10.12-1~22.04.18), media-types | mime-support",
+        "Installed-Size": "652 kB",
+        "Depends": "python3.10-minimal (= 3.10.12-1~22.04.19), libpython3.10-stdlib (= 3.10.12-1~22.04.19), media-types | mime-support",
         "Suggests": "python3.10-venv, python3.10-doc, binutils",
         "Breaks": "python3-all (<< 3.6.5~rc1-1), python3-dev (<< 3.6.5~rc1-1), python3-venv (<< 3.6.5-2)",
         "Task": "minimal, server-minimal",
@@ -18,10 +18,11 @@
         "Description": "Interactive high-level object-oriented language (version 3.10)"
     },
     "list": [
-        "python3.10/jammy-updates,jammy-security 3.10.12-1~22.04.18 amd64",
+        "python3.10/jammy-updates,jammy-security 3.10.12-1~22.04.19 amd64",
         "python3.10/jammy 3.10.4-3 amd64"
     ],
     "changelog": [
+        "python3.10 (3.10.12-1~22.04.19) jammy-security; urgency=medium",
         "python3.10 (3.10.12-1~22.04.18) jammy-security; urgency=medium",
         "python3.10 (3.10.12-1~22.04.17) jammy; urgency=medium",
         "python3.10 (3.10.12-1~22.04.16) jammy-security; urgency=medium",
@@ -534,6 +535,7 @@
         "python2 (2.0-1) unstable; urgency=low"
     ],
     "publishinghistory": [
+        "3.10.12-1~22.04.19",
         "3.10.12-1~22.04.18",
         "3.10.12-1~22.04.17",
         "3.10.12-1~22.04.16",

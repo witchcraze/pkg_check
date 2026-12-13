@@ -2,13 +2,13 @@
     "info": {
         "Name": "nodejs26",
         "Epoch": "1",
-        "Version": "26.3.1",
-        "Release": "5.fc45",
+        "Version": "26.12.1",
+        "Release": "2.fc45",
         "Architecture": "x86_64",
-        "Download size": "83.2 KiB",
-        "Installed size": "332.1 KiB",
-        "Source": "nodejs26-26.3.1-5.fc45.src.rpm",
-        "Repository": "fedora",
+        "Download size": "90.4 KiB",
+        "Installed size": "323.0 KiB",
+        "Source": "nodejs26-26.12.1-2.fc45.src.rpm",
+        "Repository": "updates",
         "Summary": "JavaScript runtime",
         "URL": "https://nodejs.org",
         "License": "Apache-2.0 AND Artistic-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BlueOak-1.0.0 AND CC-BY-3.0 AND CC0-1.0 AND ISC AND MIT",
@@ -16,6 +16,7 @@
         "Vendor": "Fedora Project"
     },
     "list": [
-        "nodejs26.x86_64 1:26.3.1-5.fc45 fedora"
+        "nodejs26.x86_64 1:26.3.1-5.fc45  fedora",
+        "nodejs26.x86_64 1:26.12.1-2.fc45 updates"
     ]
 }

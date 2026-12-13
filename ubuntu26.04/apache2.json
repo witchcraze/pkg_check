@@ -1,29 +1,31 @@
 {
     "show": {
         "Package": "apache2",
-        "Version": "2.4.66-2ubuntu2.9",
+        "Version": "2.4.66-2ubuntu2.10",
         "Priority": "optional",
         "Section": "web",
         "Origin": "Ubuntu",
         "Maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
         "Original-Maintainer": "Debian Apache Maintainers <debian-apache@lists.debian.org>",
         "Bugs": "https://bugs.launchpad.net/ubuntu/+filebug",
-        "Installed-Size": "473 kB",
+        "Installed-Size": "474 kB",
         "Provides": "httpd, httpd-cgi",
-        "Depends": "apache2-bin (= 2.4.66-2ubuntu2.9), apache2-data (= 2.4.66-2ubuntu2.9), apache2-utils (= 2.4.66-2ubuntu2.9), media-types, procps, perl:any",
+        "Depends": "apache2-bin (= 2.4.66-2ubuntu2.10), apache2-data (= 2.4.66-2ubuntu2.10), apache2-utils (= 2.4.66-2ubuntu2.10), media-types, procps, perl:any",
         "Recommends": "ssl-cert",
         "Suggests": "apache2-doc, apache2-suexec-pristine | apache2-suexec-custom, ufw, www-browser",
         "Homepage": "https://httpd.apache.org/",
         "Task": "lamp-server",
-        "Download-Size": "102 kB",
-        "APT-Sources": "http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages",
+        "Download-Size": "103 kB",
+        "APT-Sources": "http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages",
         "Description": "Apache HTTP Server"
     },
     "list": [
-        "apache2/resolute-updates,resolute-security 2.4.66-2ubuntu2.9 amd64",
+        "apache2/resolute-security 2.4.66-2ubuntu2.10 amd64",
+        "apache2/resolute-updates 2.4.66-2ubuntu2.9 amd64",
         "apache2/resolute 2.4.66-2ubuntu2 amd64"
     ],
     "changelog": [
+        "apache2 (2.4.66-2ubuntu2.10) resolute-security; urgency=medium",
         "apache2 (2.4.66-2ubuntu2.9) resolute-security; urgency=medium",
         "apache2 (2.4.66-2ubuntu2.8) resolute-security; urgency=medium",
         "apache2 (2.4.66-2ubuntu2.7) resolute-security; urgency=medium",
@@ -506,6 +508,7 @@
         "apache2 (2.0.18-1) unstable; urgency=low"
     ],
     "publishinghistory": [
+        "2.4.66-2ubuntu2.10",
         "2.4.66-2ubuntu2.9",
         "2.4.66-2ubuntu2.8",
         "2.4.66-2ubuntu2.7",

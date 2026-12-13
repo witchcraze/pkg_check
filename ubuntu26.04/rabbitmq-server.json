@@ -1,10 +1,11 @@
 {
     "show": {
         "Package": "rabbitmq-server",
-        "Version": "4.0.5-10ubuntu5.2",
+        "Version": "4.0.5-10ubuntu5.3",
         "Priority": "extra",
         "Section": "net",
         "Origin": "Ubuntu",
+        "Phased-Update-Percentage": "90",
         "Maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
         "Original-Maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
         "Bugs": "https://bugs.launchpad.net/ubuntu/+filebug",
@@ -17,10 +18,12 @@
         "Description": "AMQP server written in Erlang"
     },
     "list": [
-        "rabbitmq-server/resolute-updates,resolute-security 4.0.5-10ubuntu5.2 all",
+        "rabbitmq-server/resolute-updates 4.0.5-10ubuntu5.3 all",
+        "rabbitmq-server/resolute-security 4.0.5-10ubuntu5.2 all",
         "rabbitmq-server/resolute 4.0.5-10ubuntu5 all"
     ],
     "changelog": [
+        "rabbitmq-server (4.0.5-10ubuntu5.3) resolute; urgency=medium",
         "rabbitmq-server (4.0.5-10ubuntu5.2) resolute-security; urgency=medium",
         "rabbitmq-server (4.0.5-10ubuntu5.1) resolute-security; urgency=medium",
         "rabbitmq-server (4.0.5-10ubuntu5) resolute; urgency=medium",

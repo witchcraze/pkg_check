@@ -2,7 +2,7 @@
     "info": {
         "Name": "python3.9",
         "Version": "3.9.25",
-        "Release": "17.0.1.el9_9",
+        "Release": "17.0.1.el9_9.1",
         "Architecture": "src",
         "Size": "20 M",
         "Source": "None",
@@ -88,6 +88,8 @@
         "python3.9.src                                            3.9.25-16.0.1.el9_9                                              ol9_baseos_latest",
         "python3.9.src                                            3.9.25-16.0.1.el9_9                                              ol9_appstream",
         "python3.9.src                                            3.9.25-17.0.1.el9_9                                              ol9_baseos_latest",
-        "python3.9.src                                            3.9.25-17.0.1.el9_9                                              ol9_appstream"
+        "python3.9.src                                            3.9.25-17.0.1.el9_9                                              ol9_appstream",
+        "python3.9.src                                            3.9.25-17.0.1.el9_9.1                                            ol9_baseos_latest",
+        "python3.9.src                                            3.9.25-17.0.1.el9_9.1                                            ol9_appstream"
     ]
 }

@@ -1,11 +1,11 @@
 {
     "info": {
         "Name": "python3.15",
-        "Version": "3.15.2",
-        "Release": "1.amzn2023.0.2",
+        "Version": "3.15.3",
+        "Release": "1.amzn2023.0.1",
         "Architecture": "x86_64",
         "Size": "28 k",
-        "Source": "python3.15-3.15.2-1.amzn2023.0.2.src.rpm",
+        "Source": "python3.15-3.15.3-1.amzn2023.0.1.src.rpm",
         "Repository": "amazonlinux",
         "Summary": "Version 3.15 of the Python interpreter",
         "URL": "https://www.python.org/",
@@ -13,6 +13,8 @@
         "Description": "Python 3.15 is an accessible, high-level, dynamically typed, interpreted"
     },
     "list": [
-        "python3.15.x86_64               3.15.2-1.amzn2023.0.2                amazonlinux"
+        "python3.15.x86_64               3.15.2-1.amzn2023.0.2                amazonlinux",
+        "python3.15.x86_64               3.15.2-1.amzn2023.0.3                amazonlinux",
+        "python3.15.x86_64               3.15.3-1.amzn2023.0.1                amazonlinux"
     ]
 }

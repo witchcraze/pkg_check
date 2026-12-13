@@ -354,6 +354,7 @@
         "ssleay (0.6.4-1) unstable; urgency=low"
     ],
     "publishinghistory": [
+        "3.0.13-0ubuntu3.19",
         "3.0.13-0ubuntu3.18",
         "3.0.13-0ubuntu3.17",
         "3.0.13-0ubuntu3.16",

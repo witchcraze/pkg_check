@@ -2,11 +2,11 @@
     "info": {
         "Name": "httpd",
         "Version": "2.4.63",
-        "Release": "13.el10_2.8",
+        "Release": "13.el10_3.9",
         "Architecture": "x86_64",
         "Size": "49 k",
-        "Source": "httpd-2.4.63-13.el10_2.8.src.rpm",
-        "Repository": "dl.rockylinux.org_vault_rocky_10.2_AppStream_x86_64_os_",
+        "Source": "httpd-2.4.63-13.el10_3.9.src.rpm",
+        "Repository": "appstream",
         "Summary": "Apache HTTP Server",
         "URL": "https://httpd.apache.org/",
         "License": "Apache-2.0 AND (BSD-3-Clause AND metamail AND HPND-sell-variant AND Spencer-94)",
@@ -24,6 +24,7 @@
         "httpd.x86_64                           2.4.63-13.el10_2.5                            dl.rockylinux.org_vault_rocky_10.2_AppStream_x86_64_os_",
         "httpd.x86_64                           2.4.63-13.el10_2.6                            dl.rockylinux.org_vault_rocky_10.2_AppStream_x86_64_os_",
         "httpd.x86_64                           2.4.63-13.el10_2.8                            dl.rockylinux.org_vault_rocky_10.2_AppStream_x86_64_os_",
-        "httpd.x86_64                           2.4.63-13.el10_2.8                            appstream"
+        "httpd.x86_64                           2.4.63-13.el10_2.8                            appstream",
+        "httpd.x86_64                           2.4.63-13.el10_3.9                            appstream"
     ]
 }
