@@ -2,10 +2,10 @@
     "info": {
         "Name": "redis",
         "Version": "6.2.24",
-        "Release": "1.module+el8.10.0+40313+282db117",
+        "Release": "3.module+el8.10.0+40545+431a06e4",
         "Architecture": "x86_64",
         "Size": "1.2 M",
-        "Source": "redis-6.2.24-1.module+el8.10.0+40313+282db117.src.rpm",
+        "Source": "redis-6.2.24-3.module+el8.10.0+40545+431a06e4.src.rpm",
         "Repository": "appstream",
         "Summary": "A persistent key-value database",
         "URL": "https://redis.io",
@@ -27,6 +27,8 @@
         "redis.x86_64                 6.2.19-1.module+el8.10.0+2013+383ef3e1                   appstream",
         "redis.x86_64                 6.2.20-1.module+el8.10.0+2081+450a296c                   appstream",
         "redis.x86_64                 6.2.22-1.module+el8.10.0+40211+0d1d5c90                  appstream",
-        "redis.x86_64                 6.2.24-1.module+el8.10.0+40313+282db117                  appstream"
+        "redis.x86_64                 6.2.24-1.module+el8.10.0+40313+282db117                  appstream",
+        "redis.x86_64                 6.2.24-2.module+el8.10.0+40533+89a63048                  appstream",
+        "redis.x86_64                 6.2.24-3.module+el8.10.0+40545+431a06e4                  appstream"
     ]
 }

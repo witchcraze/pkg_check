@@ -1,11 +1,11 @@
 {
     "info": {
         "Name": "golang",
-        "Version": "1.26.11",
-        "Release": "1.module_el8.10.0+4389+49cc7ce2",
+        "Version": "1.27.5",
+        "Release": "1.module_el8.10.0+4411+6e246bd1",
         "Architecture": "x86_64",
         "Size": "1.5 M",
-        "Source": "golang-1.26.11-1.module_el8.10.0+4389+49cc7ce2.src.rpm",
+        "Source": "golang-1.27.5-1.module_el8.10.0+4411+6e246bd1.src.rpm",
         "Repository": "appstream",
         "Summary": "The Go Programming Language",
         "URL": "http://golang.org/",
@@ -53,6 +53,7 @@
         "golang.x86_64                   1.26.5-1.module_el8.10.0+4223+bd807c2e                     appstream",
         "golang.x86_64                   1.26.7-1.module_el8.10.0+4264+117c8fc2                     appstream",
         "golang.x86_64                   1.26.10-1.module_el8.10.0+4307+6e4cbc60                    appstream",
-        "golang.x86_64                   1.26.11-1.module_el8.10.0+4389+49cc7ce2                    appstream"
+        "golang.x86_64                   1.26.11-1.module_el8.10.0+4389+49cc7ce2                    appstream",
+        "golang.x86_64                   1.27.5-1.module_el8.10.0+4411+6e246bd1                     appstream"
     ]
 }

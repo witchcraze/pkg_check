@@ -1,11 +1,11 @@
 {
     "info": {
         "Name": "golang",
-        "Version": "1.26.11",
-        "Release": "1.module+el8.10.0+25386+b281b585",
+        "Version": "1.27.5",
+        "Release": "1.module+el8.10.0+25591+db9aa48d",
         "Architecture": "x86_64",
         "Size": "1.5 M",
-        "Source": "golang-1.26.11-1.module+el8.10.0+25386+b281b585.src.rpm",
+        "Source": "golang-1.27.5-1.module+el8.10.0+25591+db9aa48d.src.rpm",
         "Repository": "rhel-8-for-x86_64-appstream-rpms",
         "Summary": "The Go Programming Language",
         "URL": "http://golang.org/",
@@ -64,6 +64,7 @@
         "golang.x86_64                           1.26.5-1.module+el8.10.0+24506+6809f2d9                             rhel-8-for-x86_64-appstream-rpms",
         "golang.x86_64                           1.26.7-1.module+el8.10.0+24751+b3673b3e                             rhel-8-for-x86_64-appstream-rpms",
         "golang.x86_64                           1.26.10-1.module+el8.10.0+25107+6b50279c                            rhel-8-for-x86_64-appstream-rpms",
-        "golang.x86_64                           1.26.11-1.module+el8.10.0+25386+b281b585                            rhel-8-for-x86_64-appstream-rpms"
+        "golang.x86_64                           1.26.11-1.module+el8.10.0+25386+b281b585                            rhel-8-for-x86_64-appstream-rpms",
+        "golang.x86_64                           1.27.5-1.module+el8.10.0+25591+db9aa48d                             rhel-8-for-x86_64-appstream-rpms"
     ]
 }

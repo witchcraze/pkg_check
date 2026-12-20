@@ -2,10 +2,10 @@
     "info": {
         "Name": "grafana",
         "Version": "10.2.6",
-        "Release": "24.el9_9.13",
+        "Release": "24.el9_9.14",
         "Architecture": "x86_64",
         "Size": "112 M",
-        "Source": "grafana-10.2.6-24.el9_9.13.src.rpm",
+        "Source": "grafana-10.2.6-24.el9_9.14.src.rpm",
         "Repository": "appstream",
         "Summary": "Metrics dashboard and graph editor",
         "URL": "https://grafana.org",
@@ -48,6 +48,7 @@
         "grafana.x86_64                           10.2.6-24.el9_9.8                                 appstream",
         "grafana.x86_64                           10.2.6-24.el9_9.9                                 appstream",
         "grafana.x86_64                           10.2.6-24.el9_9.12                                appstream",
-        "grafana.x86_64                           10.2.6-24.el9_9.13                                appstream"
+        "grafana.x86_64                           10.2.6-24.el9_9.13                                appstream",
+        "grafana.x86_64                           10.2.6-24.el9_9.14                                appstream"
     ]
 }

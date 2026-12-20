@@ -2,10 +2,10 @@
     "info": {
         "Name": "httpd",
         "Version": "2.4.37",
-        "Release": "65.module_el8.10.0+4409+62f892d0.14",
+        "Release": "65.module_el8.10.0+4412+04d2de33.14",
         "Architecture": "x86_64",
         "Size": "1.4 M",
-        "Source": "httpd-2.4.37-65.module_el8.10.0+4409+62f892d0.14.src.rpm",
+        "Source": "httpd-2.4.37-65.module_el8.10.0+4412+04d2de33.14.src.rpm",
         "Repository": "appstream",
         "Summary": "Apache HTTP Server",
         "URL": "https://httpd.apache.org/",
@@ -46,6 +46,7 @@
         "httpd.x86_64                 2.4.37-65.module_el8.10.0+4270+e5f13fdb.10                    appstream",
         "httpd.x86_64                 2.4.37-65.module_el8.10.0+4295+280de5aa.10                    appstream",
         "httpd.x86_64                 2.4.37-65.module_el8.10.0+4332+2bef2e0d.13                    appstream",
-        "httpd.x86_64                 2.4.37-65.module_el8.10.0+4409+62f892d0.14                    appstream"
+        "httpd.x86_64                 2.4.37-65.module_el8.10.0+4409+62f892d0.14                    appstream",
+        "httpd.x86_64                 2.4.37-65.module_el8.10.0+4412+04d2de33.14                    appstream"
     ]
 }

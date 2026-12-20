@@ -16,11 +16,11 @@
         "Replaces": "cpp-14 (<< 7.1.1-8)",
         "Homepage": "http://gcc.gnu.org/",
         "Download-Size": "564 kB",
-        "APT-Sources": "http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages",
+        "APT-Sources": "http://archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages",
         "Description": "GNU C compiler"
     },
     "list": [
-        "gcc-14/resolute-security 14.3.0-14ubuntu1.1 amd64",
+        "gcc-14/resolute-updates,resolute-security 14.3.0-14ubuntu1.1 amd64",
         "gcc-14/resolute 14.3.0-14ubuntu1 amd64"
     ],
     "changelog": [

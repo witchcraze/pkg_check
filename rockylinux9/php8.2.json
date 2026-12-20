@@ -1,11 +1,11 @@
 {
     "info": {
         "Name": "php",
-        "Version": "8.2.36",
-        "Release": "1.module+el9.9.0+40497+fc6e1567",
+        "Version": "8.2.37",
+        "Release": "1.module+el9.9.0+40546+9f916491",
         "Architecture": "x86_64",
-        "Size": "7.7 k",
-        "Source": "php-8.2.36-1.module+el9.9.0+40497+fc6e1567.src.rpm",
+        "Size": "7.8 k",
+        "Source": "php-8.2.37-1.module+el9.9.0+40546+9f916491.src.rpm",
         "Repository": "appstream",
         "Summary": "PHP scripting language for creating dynamic web sites",
         "URL": "http://www.php.net/",
@@ -26,6 +26,7 @@
         "php.x86_64                 8.2.35-1.module+el9.8.0+40395+2f706e64                     dl.rockylinux.org_vault_rocky_9.8_AppStream_x86_64_os_",
         "php.x86_64                 8.2.35-1.module+el9.8.0+40395+2f706e64                     appstream",
         "php.x86_64                 8.2.35-1.module+el9.9.0+40474+554e1069.0.1                 appstream",
-        "php.x86_64                 8.2.36-1.module+el9.9.0+40497+fc6e1567                     appstream"
+        "php.x86_64                 8.2.36-1.module+el9.9.0+40497+fc6e1567                     appstream",
+        "php.x86_64                 8.2.37-1.module+el9.9.0+40546+9f916491                     appstream"
     ]
 }

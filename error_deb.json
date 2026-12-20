@@ -58,10 +58,10 @@
             ]
         },
         "13": {
-            "apache2": [
+            "openjdk-25-jdk": [
                 "apt-get changelog"
             ],
-            "openjdk-25-jdk": [
+            "php8.4": [
                 "apt-get changelog"
             ]
         }

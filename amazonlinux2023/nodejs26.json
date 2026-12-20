@@ -2,11 +2,11 @@
     "info": {
         "Name": "nodejs26",
         "Epoch": "1",
-        "Version": "26.14.0",
+        "Version": "26.15.0",
         "Release": "1.amzn2023.0.1",
         "Architecture": "x86_64",
         "Size": "74 k",
-        "Source": "nodejs26-26.14.0-1.amzn2023.0.1.src.rpm",
+        "Source": "nodejs26-26.15.0-1.amzn2023.0.1.src.rpm",
         "Repository": "amazonlinux",
         "Summary": "JavaScript runtime",
         "URL": "http://nodejs.org/",
@@ -14,6 +14,7 @@
         "Description": "Node.js is a platform built on Chrome's JavaScript runtime"
     },
     "list": [
-        "nodejs26.x86_64               1:26.14.0-1.amzn2023.0.1               amazonlinux"
+        "nodejs26.x86_64               1:26.14.0-1.amzn2023.0.1               amazonlinux",
+        "nodejs26.x86_64               1:26.15.0-1.amzn2023.0.1               amazonlinux"
     ]
 }

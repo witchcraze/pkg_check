@@ -1,11 +1,11 @@
 {
     "info": {
         "Name": "dotnet",
-        "Version": "11.0.100",
-        "Release": "1.amzn2023.0.2",
+        "Version": "11.0.101",
+        "Release": "1.amzn2023.0.1",
         "Architecture": "x86_64",
         "Size": "12 k",
-        "Source": "dotnet11.0-11.0.100-1.amzn2023.0.2.src.rpm",
+        "Source": "dotnet11.0-11.0.101-1.amzn2023.0.1.src.rpm",
         "Repository": "amazonlinux",
         "Summary": ".NET CLI tools and runtime",
         "URL": "https://github.com/dotnet/",
@@ -68,6 +68,7 @@
         "dotnet.x86_64                10.0.113-1.amzn2023.0.1                 amazonlinux",
         "dotnet.x86_64                10.0.114-1.amzn2023.0.1                 amazonlinux",
         "dotnet.x86_64                10.0.115-1.amzn2023.0.1                 amazonlinux",
-        "dotnet.x86_64                11.0.100-1.amzn2023.0.2                 amazonlinux"
+        "dotnet.x86_64                11.0.100-1.amzn2023.0.2                 amazonlinux",
+        "dotnet.x86_64                11.0.101-1.amzn2023.0.1                 amazonlinux"
     ]
 }

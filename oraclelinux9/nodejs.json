@@ -2,10 +2,10 @@
     "info": {
         "Name": "nodejs",
         "Epoch": "1",
-        "Version": "26.13.1",
-        "Release": "1.module+el9.9.0+91162+7924e108",
+        "Version": "26.15.0",
+        "Release": "1.module+el9.9.0+91194+e48da3d1",
         "Architecture": "src",
-        "Size": "113 M",
+        "Size": "114 M",
         "Source": "None",
         "Repository": "ol9_appstream",
         "Summary": "JavaScript runtime",
@@ -106,6 +106,7 @@
         "nodejs.src                                     1:26.1.0-1.module+el9.9.0+91050+907f3e3e                                        ol9_appstream",
         "nodejs.src                                     1:26.8.2-1.module+el9.9.0+91111+206fa2c1                                        ol9_appstream",
         "nodejs.src                                     1:26.12.1-2.module+el9.9.0+91127+c966be51                                       ol9_appstream",
-        "nodejs.src                                     1:26.13.1-1.module+el9.9.0+91162+7924e108                                       ol9_appstream"
+        "nodejs.src                                     1:26.13.1-1.module+el9.9.0+91162+7924e108                                       ol9_appstream",
+        "nodejs.src                                     1:26.15.0-1.module+el9.9.0+91194+e48da3d1                                       ol9_appstream"
     ]
 }

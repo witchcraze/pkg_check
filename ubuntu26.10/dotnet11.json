@@ -12,12 +12,11 @@
         "Breaks": "dotnet6 (<< 6.0.111~)",
         "Homepage": "https://dot.net",
         "Download-Size": "20.5 kB",
-        "APT-Sources": "http://security.ubuntu.com/ubuntu stonking-security/universe amd64 Packages",
+        "APT-Sources": "http://archive.ubuntu.com/ubuntu stonking-updates/universe amd64 Packages",
         "Description": ".NET CLI tools and runtime"
     },
     "list": [
-        "dotnet11/stonking-security 11.0.101-11.0.1-0ubuntu1~26.10.1 amd64",
-        "dotnet11/stonking-updates 11.0.100-11.0.0-0ubuntu1~26.10.1 amd64",
+        "dotnet11/stonking-updates,stonking-security 11.0.101-11.0.1-0ubuntu1~26.10.1 amd64",
         "dotnet11/stonking 11.0.100-11.0.0~rc1-0ubuntu1 amd64"
     ],
     "changelog": [

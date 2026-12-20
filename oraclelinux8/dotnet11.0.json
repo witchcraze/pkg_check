@@ -1,10 +1,10 @@
 {
     "info": {
         "Name": "dotnet11.0",
-        "Version": "11.0.100",
+        "Version": "11.0.101",
         "Release": "1.0.1.el8_10",
         "Architecture": "src",
-        "Size": "462 M",
+        "Size": "466 M",
         "Source": "None",
         "Repository": "ol8_appstream",
         "Summary": ".NET 11.0 Runtime and SDK",
@@ -14,6 +14,7 @@
     },
     "list": [
         "dotnet11.0.src                                     11.0.100~rc.3.26522.148-0.12.0.1.el8_10                                     ol8_appstream",
-        "dotnet11.0.src                                     11.0.100-1.0.1.el8_10                                                       ol8_appstream"
+        "dotnet11.0.src                                     11.0.100-1.0.1.el8_10                                                       ol8_appstream",
+        "dotnet11.0.src                                     11.0.101-1.0.1.el8_10                                                       ol8_appstream"
     ]
 }

@@ -1,11 +1,11 @@
 {
     "info": {
         "Name": "dotnet-sdk-11.0",
-        "Version": "11.0.100",
-        "Release": "1.amzn2023.0.2",
+        "Version": "11.0.101",
+        "Release": "1.amzn2023.0.1",
         "Architecture": "x86_64",
         "Size": "122 M",
-        "Source": "dotnet11.0-11.0.100-1.amzn2023.0.2.src.rpm",
+        "Source": "dotnet11.0-11.0.101-1.amzn2023.0.1.src.rpm",
         "Repository": "amazonlinux",
         "Summary": ".NET 11.0 Software Development Kit",
         "URL": "https://github.com/dotnet/",
@@ -13,6 +13,7 @@
         "Description": "The .NET SDK is a collection of command line applications to"
     },
     "list": [
-        "dotnet-sdk-11.0.x86_64            11.0.100-1.amzn2023.0.2            amazonlinux"
+        "dotnet-sdk-11.0.x86_64            11.0.100-1.amzn2023.0.2            amazonlinux",
+        "dotnet-sdk-11.0.x86_64            11.0.101-1.amzn2023.0.1            amazonlinux"
     ]
 }

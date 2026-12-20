@@ -1,11 +1,11 @@
 {
     "info": {
         "Name": "redis",
-        "Version": "7.2.16",
-        "Release": "1.module+el9.8.0+24745+654dcf03",
+        "Version": "7.2.17",
+        "Release": "2.module+el9.9.0+25596+a5288d0a",
         "Architecture": "x86_64",
         "Size": "1.6 M",
-        "Source": "redis-7.2.16-1.module+el9.8.0+24745+654dcf03.src.rpm",
+        "Source": "redis-7.2.17-2.module+el9.9.0+25596+a5288d0a.src.rpm",
         "Repository": "rhel-9-for-x86_64-appstream-rpms",
         "Summary": "A persistent key-value database",
         "URL": "https://redis.io",
@@ -23,6 +23,8 @@
         "redis.x86_64                             7.2.11-1.module+el9.7.0+23559+d075163a                             rhel-9-for-x86_64-appstream-rpms",
         "redis.x86_64                             7.2.11-2.module+el9.7.0+23876+8f2ceeaf                             rhel-9-for-x86_64-appstream-rpms",
         "redis.x86_64                             7.2.14-1.module+el9.8.0+24327+41ceb644                             rhel-9-for-x86_64-appstream-rpms",
-        "redis.x86_64                             7.2.16-1.module+el9.8.0+24745+654dcf03                             rhel-9-for-x86_64-appstream-rpms"
+        "redis.x86_64                             7.2.16-1.module+el9.8.0+24745+654dcf03                             rhel-9-for-x86_64-appstream-rpms",
+        "redis.x86_64                             7.2.17-1.module+el9.9.0+25497+7e518b6b                             rhel-9-for-x86_64-appstream-rpms",
+        "redis.x86_64                             7.2.17-2.module+el9.9.0+25596+a5288d0a                             rhel-9-for-x86_64-appstream-rpms"
     ]
 }

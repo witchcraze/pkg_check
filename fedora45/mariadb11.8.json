@@ -3,11 +3,11 @@
         "Name": "mariadb11.8",
         "Epoch": "3",
         "Version": "11.8.10",
-        "Release": "1.fc45",
+        "Release": "3.fc45",
         "Architecture": "x86_64",
         "Download size": "1.9 MiB",
         "Installed size": "28.3 MiB",
-        "Source": "mariadb11.8-11.8.10-1.fc45.src.rpm",
+        "Source": "mariadb11.8-11.8.10-3.fc45.src.rpm",
         "Repository": "updates",
         "Summary": "A very fast and robust SQL database server",
         "URL": "http://mariadb.org",
@@ -17,6 +17,6 @@
     },
     "list": [
         "mariadb11.8.x86_64 3:11.8.8-101.fc45 fedora",
-        "mariadb11.8.x86_64 3:11.8.10-1.fc45  updates"
+        "mariadb11.8.x86_64 3:11.8.10-3.fc45  updates"
     ]
 }

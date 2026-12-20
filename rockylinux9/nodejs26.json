@@ -2,11 +2,11 @@
     "info": {
         "Name": "nodejs",
         "Epoch": "1",
-        "Version": "26.13.1",
-        "Release": "1.module+el9.9.0+40521+c9da606b",
+        "Version": "26.15.0",
+        "Release": "1.module+el9.9.0+40550+52fca713",
         "Architecture": "x86_64",
-        "Size": "92 k",
-        "Source": "nodejs-26.13.1-1.module+el9.9.0+40521+c9da606b.src.rpm",
+        "Size": "93 k",
+        "Source": "nodejs-26.15.0-1.module+el9.9.0+40550+52fca713.src.rpm",
         "Repository": "appstream",
         "Summary": "JavaScript runtime",
         "URL": "https://nodejs.org",
@@ -15,6 +15,7 @@
     },
     "list": [
         "nodejs.x86_64                                      1:26.12.1-2.module+el9.9.0+40425+093712cc                                       appstream",
-        "nodejs.x86_64                                      1:26.13.1-1.module+el9.9.0+40521+c9da606b                                       appstream"
+        "nodejs.x86_64                                      1:26.13.1-1.module+el9.9.0+40521+c9da606b                                       appstream",
+        "nodejs.x86_64                                      1:26.15.0-1.module+el9.9.0+40550+52fca713                                       appstream"
     ]
 }

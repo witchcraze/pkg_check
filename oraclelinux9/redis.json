@@ -1,8 +1,8 @@
 {
     "info": {
         "Name": "redis",
-        "Version": "7.2.16",
-        "Release": "1.0.1.module+el9.8.0+91028+45c54649",
+        "Version": "7.2.17",
+        "Release": "2.0.1.module+el9.9.0+91192+04e63dcd",
         "Architecture": "src",
         "Size": "4.5 M",
         "Source": "None",
@@ -47,6 +47,8 @@
         "redis.src                                       7.2.11-1.0.1.module+el9.7.0+90709+dc2ec98a                                     ol9_appstream",
         "redis.src                                       7.2.11-2.0.1.module+el9.7.0+90806+2f80a718                                     ol9_appstream",
         "redis.src                                       7.2.14-1.0.1.module+el9.8.0+90920+b17784e3                                     ol9_appstream",
-        "redis.src                                       7.2.16-1.0.1.module+el9.8.0+91028+45c54649                                     ol9_appstream"
+        "redis.src                                       7.2.16-1.0.1.module+el9.8.0+91028+45c54649                                     ol9_appstream",
+        "redis.src                                       7.2.17-1.0.1.module+el9.9.0+91181+735e7d95                                     ol9_appstream",
+        "redis.src                                       7.2.17-2.0.1.module+el9.9.0+91192+04e63dcd                                     ol9_appstream"
     ]
 }

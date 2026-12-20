@@ -1,8 +1,8 @@
 {
     "info": {
         "Name": "php",
-        "Version": "8.4.27",
-        "Release": "1.module+el9.9.0+91126+f4f032cf",
+        "Version": "8.4.29",
+        "Release": "1.module+el9.9.0+91196+1e9dccc5",
         "Architecture": "src",
         "Size": "13 M",
         "Source": "None",
@@ -64,6 +64,8 @@
         "php.src                                          8.3.36-1.module+el9.8.0+91082+c865dc1a                                        ol9_appstream",
         "php.src                                          8.3.37-1.module+el9.9.0+91143+5768a75d                                        ol9_appstream",
         "php.src                                          8.4.24-1.module+el9.9.0+91052+a6a262e6                                        ol9_appstream",
-        "php.src                                          8.4.27-1.module+el9.9.0+91126+f4f032cf                                        ol9_appstream"
+        "php.src                                          8.4.27-1.module+el9.9.0+91126+f4f032cf                                        ol9_appstream",
+        "php.src                                          8.4.28-1.module+el9.9.0+91178+ae24289e                                        ol9_appstream",
+        "php.src                                          8.4.29-1.module+el9.9.0+91196+1e9dccc5                                        ol9_appstream"
     ]
 }

@@ -1,11 +1,11 @@
 {
     "info": {
         "Name": "dotnet-sdk-11.0",
-        "Version": "11.0.100",
+        "Version": "11.0.101",
         "Release": "1.el9_9",
         "Architecture": "x86_64",
-        "Size": "124 M",
-        "Source": "dotnet11.0-11.0.100-1.el9_9.src.rpm",
+        "Size": "123 M",
+        "Source": "dotnet11.0-11.0.101-1.el9_9.src.rpm",
         "Repository": "rhel-9-for-x86_64-appstream-rpms",
         "Summary": ".NET 11.0 Software Development Kit",
         "URL": "https://github.com/dotnet/",
@@ -16,6 +16,7 @@
         "dotnet-sdk-11.0.x86_64                         11.0.100~preview.6.26359.118-0.7.el9                         rhel-9-for-x86_64-appstream-rpms",
         "dotnet-sdk-11.0.x86_64                         11.0.100~rc.2.26504.105-0.11.el9_9                           rhel-9-for-x86_64-appstream-rpms",
         "dotnet-sdk-11.0.x86_64                         11.0.100~rc.3.26522.148-0.12.el9_9                           rhel-9-for-x86_64-appstream-rpms",
-        "dotnet-sdk-11.0.x86_64                         11.0.100-1.el9_9                                             rhel-9-for-x86_64-appstream-rpms"
+        "dotnet-sdk-11.0.x86_64                         11.0.100-1.el9_9                                             rhel-9-for-x86_64-appstream-rpms",
+        "dotnet-sdk-11.0.x86_64                         11.0.101-1.el9_9                                             rhel-9-for-x86_64-appstream-rpms"
     ]
 }

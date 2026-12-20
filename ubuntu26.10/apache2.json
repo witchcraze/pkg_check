@@ -16,12 +16,11 @@
         "Homepage": "https://httpd.apache.org/",
         "Task": "lamp-server",
         "Download-Size": "104 kB",
-        "APT-Sources": "http://security.ubuntu.com/ubuntu stonking-security/main amd64 Packages",
+        "APT-Sources": "http://archive.ubuntu.com/ubuntu stonking-updates/main amd64 Packages",
         "Description": "Apache HTTP Server"
     },
     "list": [
-        "apache2/stonking-security 2.4.68-1ubuntu6.3 amd64",
-        "apache2/stonking-updates 2.4.68-1ubuntu6.2 amd64",
+        "apache2/stonking-updates,stonking-security 2.4.68-1ubuntu6.3 amd64",
         "apache2/stonking 2.4.68-1ubuntu4 amd64"
     ],
     "changelog": [
@@ -519,6 +518,7 @@
         "apache2 (2.0.18-1) unstable; urgency=low"
     ],
     "publishinghistory": [
+        "2.4.68-1ubuntu6.4",
         "2.4.68-1ubuntu6.3",
         "2.4.68-1ubuntu6.2",
         "2.4.68-1ubuntu6.1",

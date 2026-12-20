@@ -2,11 +2,11 @@
     "info": {
         "Name": "nodejs",
         "Epoch": "1",
-        "Version": "22.23.5",
-        "Release": "1.module+el9.9.0+25405+f3e7a8c4",
+        "Version": "22.24.0",
+        "Release": "1.module+el9.9.0+25595+ae26689d",
         "Architecture": "x86_64",
         "Size": "2.3 M",
-        "Source": "nodejs-22.23.5-1.module+el9.9.0+25405+f3e7a8c4.src.rpm",
+        "Source": "nodejs-22.24.0-1.module+el9.9.0+25595+ae26689d.src.rpm",
         "Repository": "rhel-9-for-x86_64-appstream-rpms",
         "Summary": "JavaScript runtime",
         "URL": "http://nodejs.org/",
@@ -31,6 +31,7 @@
         "nodejs.x86_64                           1:22.23.2-1.module+el9.8.0+24709+804d6b5b                           rhel-9-for-x86_64-appstream-rpms",
         "nodejs.x86_64                           1:22.23.2-2.module+el9.8.0+24958+80b2ac6e                           rhel-9-for-x86_64-appstream-rpms",
         "nodejs.x86_64                           1:22.23.4-2.module+el9.8.0+25286+62e50b69                           rhel-9-for-x86_64-appstream-rpms",
-        "nodejs.x86_64                           1:22.23.5-1.module+el9.9.0+25405+f3e7a8c4                           rhel-9-for-x86_64-appstream-rpms"
+        "nodejs.x86_64                           1:22.23.5-1.module+el9.9.0+25405+f3e7a8c4                           rhel-9-for-x86_64-appstream-rpms",
+        "nodejs.x86_64                           1:22.24.0-1.module+el9.9.0+25595+ae26689d                           rhel-9-for-x86_64-appstream-rpms"
     ]
 }

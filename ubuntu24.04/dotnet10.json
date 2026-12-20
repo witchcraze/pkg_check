@@ -12,12 +12,11 @@
         "Breaks": "dotnet6 (<< 6.0.111~)",
         "Homepage": "https://dot.net",
         "Download-Size": "21.3 kB",
-        "APT-Sources": "http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages",
+        "APT-Sources": "http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages",
         "Description": ".NET CLI tools and runtime"
     },
     "list": [
-        "dotnet10/noble-security 10.0.116-10.0.16-0ubuntu1~24.04.1 amd64",
-        "dotnet10/noble-updates 10.0.115-10.0.15-0ubuntu1~24.04.1 amd64"
+        "dotnet10/noble-updates,noble-security 10.0.116-10.0.16-0ubuntu1~24.04.1 amd64"
     ],
     "changelog": [
         "dotnet10 (10.0.116-10.0.16-0ubuntu1~24.04.1) noble-security; urgency=medium",

@@ -2,10 +2,10 @@
     "info": {
         "Name": "ruby",
         "Version": "2.5.9",
-        "Release": "114.module+el8.10.0+91146+5b4feace",
+        "Release": "119.module+el8.10.0+91184+fa068f3a",
         "Architecture": "x86_64",
-        "Size": "87 k",
-        "Source": "ruby-2.5.9-114.module+el8.10.0+91146+5b4feace.src.rpm",
+        "Size": "89 k",
+        "Source": "ruby-2.5.9-119.module+el8.10.0+91184+fa068f3a.src.rpm",
         "Repository": "ol8_appstream",
         "Summary": "An interpreter of object-oriented scripting language",
         "URL": "http://ruby-lang.org/",
@@ -44,6 +44,8 @@
         "ruby.i686                                      2.5.9-114.module+el8.10.0+91057+c9074c35                                        ol8_appstream",
         "ruby.x86_64                                    2.5.9-114.module+el8.10.0+91057+c9074c35                                        ol8_appstream",
         "ruby.i686                                      2.5.9-114.module+el8.10.0+91146+5b4feace                                        ol8_appstream",
-        "ruby.x86_64                                    2.5.9-114.module+el8.10.0+91146+5b4feace                                        ol8_appstream"
+        "ruby.x86_64                                    2.5.9-114.module+el8.10.0+91146+5b4feace                                        ol8_appstream",
+        "ruby.i686                                      2.5.9-119.module+el8.10.0+91184+fa068f3a                                        ol8_appstream",
+        "ruby.x86_64                                    2.5.9-119.module+el8.10.0+91184+fa068f3a                                        ol8_appstream"
     ]
 }

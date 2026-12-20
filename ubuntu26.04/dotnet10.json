@@ -12,12 +12,11 @@
         "Breaks": "dotnet6 (<< 6.0.111~)",
         "Homepage": "https://dot.net",
         "Download-Size": "21.3 kB",
-        "APT-Sources": "http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages",
+        "APT-Sources": "http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages",
         "Description": ".NET CLI tools and runtime"
     },
     "list": [
-        "dotnet10/resolute-security 10.0.116-10.0.16-0ubuntu1~26.04.1 amd64",
-        "dotnet10/resolute-updates 10.0.115-10.0.15-0ubuntu1~26.04.1 amd64",
+        "dotnet10/resolute-updates,resolute-security 10.0.116-10.0.16-0ubuntu1~26.04.1 amd64",
         "dotnet10/resolute 10.0.105-10.0.5-0ubuntu1 amd64"
     ],
     "changelog": [

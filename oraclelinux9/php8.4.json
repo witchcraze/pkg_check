@@ -1,11 +1,11 @@
 {
     "info": {
         "Name": "php",
-        "Version": "8.4.27",
-        "Release": "1.module+el9.9.0+91126+f4f032cf",
+        "Version": "8.4.29",
+        "Release": "1.module+el9.9.0+91196+1e9dccc5",
         "Architecture": "x86_64",
-        "Size": "11 k",
-        "Source": "php-8.4.27-1.module+el9.9.0+91126+f4f032cf.src.rpm",
+        "Size": "10 k",
+        "Source": "php-8.4.29-1.module+el9.9.0+91196+1e9dccc5.src.rpm",
         "Repository": "ol9_appstream",
         "Summary": "PHP scripting language for creating dynamic web sites",
         "URL": "http://www.php.net/",
@@ -14,6 +14,8 @@
     },
     "list": [
         "php.x86_64                                       8.4.24-1.module+el9.9.0+91052+a6a262e6                                        ol9_appstream",
-        "php.x86_64                                       8.4.27-1.module+el9.9.0+91126+f4f032cf                                        ol9_appstream"
+        "php.x86_64                                       8.4.27-1.module+el9.9.0+91126+f4f032cf                                        ol9_appstream",
+        "php.x86_64                                       8.4.28-1.module+el9.9.0+91178+ae24289e                                        ol9_appstream",
+        "php.x86_64                                       8.4.29-1.module+el9.9.0+91196+1e9dccc5                                        ol9_appstream"
     ]
 }

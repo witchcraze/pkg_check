@@ -16,12 +16,11 @@
         "Replaces": "cpp-14 (<< 7.1.1-8)",
         "Homepage": "http://gcc.gnu.org/",
         "Download-Size": "522 kB",
-        "APT-Sources": "http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages",
+        "APT-Sources": "http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages",
         "Description": "GNU C compiler"
     },
     "list": [
-        "gcc-14/noble-security 14.2.0-4ubuntu2~24.04.2 amd64",
-        "gcc-14/noble-updates 14.2.0-4ubuntu2~24.04.1 amd64",
+        "gcc-14/noble-updates,noble-security 14.2.0-4ubuntu2~24.04.2 amd64",
         "gcc-14/noble 14-20240412-0ubuntu1 amd64"
     ],
     "changelog": [
